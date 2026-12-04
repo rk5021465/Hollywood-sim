@@ -15,7 +15,7 @@ func setup(_args: Dictionary) -> void:
 	UI.full(shade)
 	add_child(shade)
 
-	var hero := Assets.background("main_menu_peter")
+	var hero := Assets.background("main_menu_nexa_night")
 	if hero:
 		var tr := TextureRect.new()
 		tr.texture = hero
