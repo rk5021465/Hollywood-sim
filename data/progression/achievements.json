@@ -156,6 +156,99 @@
    "req": {
     "flag": "grand_champion"
    }
+  },
+  "planet_explorer": {
+   "name": "Planet Explorer",
+   "desc": "Defeat 5 planet bosses.",
+   "req": {
+    "planets": 5
+   },
+   "reward": {
+    "coins": 20000
+   }
+  },
+  "world_walker": {
+   "name": "World Walker",
+   "desc": "Defeat 25 planet bosses.",
+   "req": {
+    "planets": 25
+   },
+   "title": "world_walker"
+  },
+  "hundred_worlds": {
+   "name": "Master of the Hundred Worlds",
+   "desc": "Defeat 100 planet bosses.",
+   "req": {
+    "planets": 100
+   },
+   "title": "hundred_worlds"
+  },
+  "crew_leader": {
+   "name": "Crew Leader",
+   "desc": "Recruit 3 crew members.",
+   "req": {
+    "crew": 3
+   }
+  },
+  "full_crew": {
+   "name": "Full House",
+   "desc": "Recruit 10 crew members.",
+   "req": {
+    "crew": 10
+   },
+   "title": "dawnbreaker"
+  },
+  "restorer": {
+   "name": "Restorer",
+   "desc": "Restore powers to 10,000 citizens.",
+   "req": {
+    "restored": 10000
+   },
+   "title": "light_of_nexa"
+  },
+  "builder": {
+   "name": "Builder of Nexa",
+   "desc": "Build 5 facilities.",
+   "req": {
+    "facilities": 5
+   }
+  },
+  "zero_slayer": {
+   "name": "Zero Falls",
+   "desc": "Defeat Zero.",
+   "req": {
+    "flag": "zero_defeated"
+   },
+   "title": "liberator"
+  },
+  "family": {
+   "name": "Family",
+   "desc": "Rescue your father.",
+   "req": {
+    "flag": "father_rescued"
+   }
+  },
+  "parent": {
+   "name": "Parent",
+   "desc": "Welcome Aria into the world.",
+   "req": {
+    "flag": "aria_born"
+   }
+  },
+  "transcendent_end": {
+   "name": "Transcendent",
+   "desc": "Complete chapter 100.",
+   "req": {
+    "flag": "chapter_100"
+   },
+   "title": "keeper"
+  },
+  "armoury": {
+   "name": "Armoury",
+   "desc": "Own 5 weapons.",
+   "req": {
+    "weapons": 5
+   }
   }
  },
  "titles": {
@@ -251,6 +344,52 @@
    "bonus": {
     "strength": 5,
     "durability": 5
+   }
+  },
+  "world_walker": {
+   "name": "World Walker",
+   "desc": "25 worlds conquered.",
+   "bonus": {
+    "speed": 15
+   }
+  },
+  "hundred_worlds": {
+   "name": "Master of the Hundred Worlds",
+   "desc": "Every world knows your name.",
+   "bonus": {
+    "strength": 50,
+    "energy": 50
+   }
+  },
+  "dawnbreaker": {
+   "name": "Dawnbreaker",
+   "desc": "Leader of a legendary crew.",
+   "bonus": {
+    "power_mastery": 15
+   }
+  },
+  "light_of_nexa": {
+   "name": "Light of Nexa",
+   "desc": "Restored the powerless.",
+   "bonus": {
+    "energy": 20
+   }
+  },
+  "liberator": {
+   "name": "Liberator of Nexa",
+   "desc": "Defeated Zero.",
+   "bonus": {
+    "strength": 20,
+    "durability": 20
+   }
+  },
+  "keeper": {
+   "name": "Keeper of the System",
+   "desc": "Chapter 100 complete.",
+   "bonus": {
+    "strength": 100,
+    "energy": 100,
+    "power_mastery": 100
    }
   }
  }

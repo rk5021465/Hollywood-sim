@@ -1,0 +1,88 @@
+{
+ "scenes": [
+  {
+   "id": "c87",
+   "title": "Peter vs the Null Sovereign",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 87\nPeter vs the Null Sovereign"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "null_sovereign",
+     "e": "sad",
+     "t": "Let me end the pain, child."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Pain ends. People don't have to."
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "label",
+     "name": "retry21"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "null_sovereign",
+     "win": "win21",
+     "lose": "lose21",
+     "replay": "win21",
+     "allies": [
+      "father",
+      "bruce",
+      "john",
+      "mother"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose21"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry21"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win21"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win21"
+    },
+    {
+     "s": "narrator",
+     "t": "The Sovereign falls to her knees, the stars returning one by one behind her."
+    }
+   ],
+   "next": "c88",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c86"
+   },
+   "hint": "Train and eat before the final battle."
+  }
+ ]
+}

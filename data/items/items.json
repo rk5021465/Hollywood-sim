@@ -549,6 +549,950 @@
    "cat": "collectible",
    "price": 0,
    "desc": "Found in the park. Probably not magic."
+  },
+  "ore_iron": {
+   "name": "Iron Ore",
+   "cat": "material",
+   "price": 80,
+   "desc": "Crafting and rebuilding material."
+  },
+  "ore_star": {
+   "name": "Star Ore",
+   "cat": "material",
+   "price": 400,
+   "desc": "Crafting and rebuilding material."
+  },
+  "crystal_shard": {
+   "name": "Crystal Shard",
+   "cat": "material",
+   "price": 300,
+   "desc": "Crafting and rebuilding material."
+  },
+  "ember_core": {
+   "name": "Ember Core",
+   "cat": "material",
+   "price": 350,
+   "desc": "Crafting and rebuilding material."
+  },
+  "frost_gem": {
+   "name": "Frost Gem",
+   "cat": "material",
+   "price": 350,
+   "desc": "Crafting and rebuilding material."
+  },
+  "storm_cell": {
+   "name": "Storm Cell",
+   "cat": "material",
+   "price": 350,
+   "desc": "Crafting and rebuilding material."
+  },
+  "void_dust": {
+   "name": "Void Dust",
+   "cat": "material",
+   "price": 600,
+   "desc": "Crafting and rebuilding material."
+  },
+  "ancient_relic": {
+   "name": "Ancient Relic",
+   "cat": "material",
+   "price": 900,
+   "desc": "Crafting and rebuilding material."
+  },
+  "tech_chip": {
+   "name": "Tech Chip",
+   "cat": "material",
+   "price": 300,
+   "desc": "Crafting and rebuilding material."
+  },
+  "life_seed": {
+   "name": "Life Seed",
+   "cat": "material",
+   "price": 300,
+   "desc": "Crafting and rebuilding material."
+  },
+  "shadow_essence": {
+   "name": "Shadow Essence",
+   "cat": "material",
+   "price": 700,
+   "desc": "Crafting and rebuilding material."
+  },
+  "quirk_core": {
+   "name": "Quirk Core",
+   "cat": "material",
+   "price": 500,
+   "desc": "Crafting and rebuilding material."
+  },
+  "warden_key": {
+   "name": "Warden Key",
+   "cat": "material",
+   "price": 0,
+   "desc": "Crafting and rebuilding material."
+  },
+  "data_shard": {
+   "name": "Zero Data Shard",
+   "cat": "material",
+   "price": 0,
+   "desc": "Crafting and rebuilding material."
+  },
+  "concord_sigil": {
+   "name": "Concord Sigil",
+   "cat": "material",
+   "price": 0,
+   "desc": "Crafting and rebuilding material."
+  },
+  "food_moon_tea": {
+   "name": "Moon Tea",
+   "cat": "consumable",
+   "price": 40,
+   "desc": "Food. +60 Energy",
+   "use": {
+    "energy": 60
+   },
+   "food": true
+  },
+  "food_cosmic_candy": {
+   "name": "Cosmic Candy",
+   "cat": "consumable",
+   "price": 30,
+   "desc": "Food. +40 Energy",
+   "use": {
+    "energy": 40
+   },
+   "food": true
+  },
+  "food_star_soup": {
+   "name": "Star Soup",
+   "cat": "consumable",
+   "price": 90,
+   "desc": "Food. +300 HP, +40 Energy",
+   "use": {
+    "hp": 300,
+    "energy": 40
+   },
+   "food": true
+  },
+  "food_crystal_fruit": {
+   "name": "Crystal Fruit",
+   "cat": "consumable",
+   "price": 150,
+   "desc": "Food. +500 HP",
+   "use": {
+    "hp": 500
+   },
+   "food": true
+  },
+  "food_galaxy_burger": {
+   "name": "Nexa Galaxy Burger",
+   "cat": "consumable",
+   "price": 120,
+   "desc": "Food. +400 HP, +60 Energy",
+   "use": {
+    "hp": 400,
+    "energy": 60
+   },
+   "food": true
+  },
+  "food_soft_drink": {
+   "name": "Soft Drink",
+   "cat": "consumable",
+   "price": 15,
+   "desc": "Food. +20 Energy",
+   "use": {
+    "energy": 20
+   },
+   "food": true
+  },
+  "food_juice": {
+   "name": "Fresh Juice",
+   "cat": "consumable",
+   "price": 20,
+   "desc": "Food. +30 Energy",
+   "use": {
+    "energy": 30
+   },
+   "food": true
+  },
+  "food_coffee": {
+   "name": "Coffee",
+   "cat": "consumable",
+   "price": 25,
+   "desc": "Food. +45 Energy",
+   "use": {
+    "energy": 45
+   },
+   "food": true
+  },
+  "food_snacks": {
+   "name": "Snack Mix",
+   "cat": "consumable",
+   "price": 15,
+   "desc": "Food. +25 Energy",
+   "use": {
+    "energy": 25
+   },
+   "food": true
+  },
+  "food_milkshake": {
+   "name": "Milkshake",
+   "cat": "consumable",
+   "price": 35,
+   "desc": "Food. +40 Energy",
+   "use": {
+    "energy": 40
+   },
+   "food": true
+  },
+  "food_pani_puri": {
+   "name": "Pani Puri",
+   "cat": "consumable",
+   "price": 30,
+   "desc": "Food. +35 Energy",
+   "use": {
+    "energy": 35
+   },
+   "food": true
+  },
+  "food_dinner_meal": {
+   "name": "Steak Dinner",
+   "cat": "consumable",
+   "price": 140,
+   "desc": "Food. +400 HP",
+   "use": {
+    "hp": 400
+   },
+   "food": true
+  },
+  "food_lunch_thali": {
+   "name": "Lunch Thali",
+   "cat": "consumable",
+   "price": 80,
+   "desc": "Food. +250 HP, +40 Energy",
+   "use": {
+    "hp": 250,
+    "energy": 40
+   },
+   "food": true
+  },
+  "food_breakfast": {
+   "name": "Full Breakfast",
+   "cat": "consumable",
+   "price": 60,
+   "desc": "Food. +150 HP, +50 Energy",
+   "use": {
+    "hp": 150,
+    "energy": 50
+   },
+   "food": true
+  },
+  "food_vegetables": {
+   "name": "Fresh Vegetables",
+   "cat": "consumable",
+   "price": 30,
+   "desc": "Food. +80 HP",
+   "use": {
+    "hp": 80
+   },
+   "food": true
+  },
+  "food_fruits": {
+   "name": "Fruit Bowl",
+   "cat": "consumable",
+   "price": 30,
+   "desc": "Food. +80 HP, +20 Energy",
+   "use": {
+    "hp": 80,
+    "energy": 20
+   },
+   "food": true
+  },
+  "food_cookies": {
+   "name": "Cookies & Milk",
+   "cat": "consumable",
+   "price": 25,
+   "desc": "Food. +30 Energy",
+   "use": {
+    "energy": 30
+   },
+   "food": true
+  },
+  "food_chocolate": {
+   "name": "Chocolate",
+   "cat": "consumable",
+   "price": 20,
+   "desc": "Food. +30 Energy",
+   "use": {
+    "energy": 30
+   },
+   "food": true
+  },
+  "food_ice_cream": {
+   "name": "Ice Cream Sundae",
+   "cat": "consumable",
+   "price": 35,
+   "desc": "Food. +35 Energy",
+   "use": {
+    "energy": 35
+   },
+   "food": true
+  },
+  "food_donuts": {
+   "name": "Donuts",
+   "cat": "consumable",
+   "price": 25,
+   "desc": "Food. +30 Energy",
+   "use": {
+    "energy": 30
+   },
+   "food": true
+  },
+  "food_cake": {
+   "name": "Chocolate Cake",
+   "cat": "consumable",
+   "price": 45,
+   "desc": "Food. +45 Energy",
+   "use": {
+    "energy": 45
+   },
+   "food": true
+  },
+  "food_pasta": {
+   "name": "Creamy Pasta",
+   "cat": "consumable",
+   "price": 70,
+   "desc": "Food. +200 HP",
+   "use": {
+    "hp": 200
+   },
+   "food": true
+  },
+  "food_biryani": {
+   "name": "Biryani",
+   "cat": "consumable",
+   "price": 90,
+   "desc": "Food. +280 HP, +30 Energy",
+   "use": {
+    "hp": 280,
+    "energy": 30
+   },
+   "food": true
+  },
+  "food_fried_rice": {
+   "name": "Egg Fried Rice",
+   "cat": "consumable",
+   "price": 60,
+   "desc": "Food. +180 HP",
+   "use": {
+    "hp": 180
+   },
+   "food": true
+  },
+  "food_sushi": {
+   "name": "Sushi Platter",
+   "cat": "consumable",
+   "price": 110,
+   "desc": "Food. +300 HP",
+   "use": {
+    "hp": 300
+   },
+   "food": true
+  },
+  "food_ramen": {
+   "name": "Sakura Ramen",
+   "cat": "consumable",
+   "price": 60,
+   "desc": "Food. +200 HP, +30 Energy",
+   "use": {
+    "hp": 200,
+    "energy": 30
+   },
+   "food": true
+  },
+  "food_noodles": {
+   "name": "Stir-fry Noodles",
+   "cat": "consumable",
+   "price": 55,
+   "desc": "Food. +170 HP",
+   "use": {
+    "hp": 170
+   },
+   "food": true
+  },
+  "food_fried_chicken": {
+   "name": "Fried Chicken Bucket",
+   "cat": "consumable",
+   "price": 85,
+   "desc": "Food. +260 HP",
+   "use": {
+    "hp": 260
+   },
+   "food": true
+  },
+  "food_fries": {
+   "name": "French Fries",
+   "cat": "consumable",
+   "price": 25,
+   "desc": "Food. +25 Energy",
+   "use": {
+    "energy": 25
+   },
+   "food": true
+  },
+  "food_sandwich": {
+   "name": "Club Sandwich",
+   "cat": "consumable",
+   "price": 40,
+   "desc": "Food. +120 HP",
+   "use": {
+    "hp": 120
+   },
+   "food": true
+  },
+  "food_burger": {
+   "name": "Classic Burger",
+   "cat": "consumable",
+   "price": 50,
+   "desc": "Food. +160 HP",
+   "use": {
+    "hp": 160
+   },
+   "food": true
+  },
+  "food_pizza": {
+   "name": "Pepperoni Pizza",
+   "cat": "consumable",
+   "price": 80,
+   "desc": "Food. +240 HP",
+   "use": {
+    "hp": 240
+   },
+   "food": true
+  },
+  "wpn_training_sword": {
+   "name": "Training Sword",
+   "cat": "weapon",
+   "price": 300,
+   "desc": "Sword • Common",
+   "slot": "weapon",
+   "stats": {
+    "strength": 2
+   },
+   "weapon_skill": {
+    "name": "Clean Cut",
+    "power": 1.4,
+    "energy": 6,
+    "cooldown": 1,
+    "effect": "none"
+   },
+   "rarity": "common",
+   "weapon_type": "Sword",
+   "upgrade_material": "ore_iron",
+   "unique": true
+  },
+  "wpn_steel_katana": {
+   "name": "Steel Katana",
+   "cat": "weapon",
+   "price": 1500,
+   "desc": "Sword • Uncommon",
+   "slot": "weapon",
+   "stats": {
+    "strength": 5,
+    "agility": 2
+   },
+   "weapon_skill": {
+    "name": "Iaido Draw",
+    "power": 1.8,
+    "energy": 10,
+    "cooldown": 2,
+    "effect": "pierce"
+   },
+   "rarity": "uncommon",
+   "weapon_type": "Sword",
+   "upgrade_material": "ore_iron",
+   "unique": true
+  },
+  "wpn_twin_fangs": {
+   "name": "Twin Fangs",
+   "cat": "weapon",
+   "price": 1800,
+   "desc": "Dual blades • Uncommon",
+   "slot": "weapon",
+   "stats": {
+    "strength": 3,
+    "agility": 5
+   },
+   "weapon_skill": {
+    "name": "Fang Dance",
+    "power": 0.8,
+    "energy": 12,
+    "cooldown": 2,
+    "effect": "multi"
+   },
+   "rarity": "uncommon",
+   "weapon_type": "Dual blades",
+   "upgrade_material": "ore_iron",
+   "unique": true
+  },
+  "wpn_iron_greatsword": {
+   "name": "Iron Greatsword",
+   "cat": "weapon",
+   "price": 2200,
+   "desc": "Greatsword • Uncommon",
+   "slot": "weapon",
+   "stats": {
+    "strength": 9,
+    "speed": -2
+   },
+   "weapon_skill": {
+    "name": "Cleaver",
+    "power": 2.2,
+    "energy": 14,
+    "cooldown": 3,
+    "effect": "stun",
+    "value": 0.3
+   },
+   "rarity": "uncommon",
+   "weapon_type": "Greatsword",
+   "upgrade_material": "ore_iron",
+   "unique": true
+  },
+  "wpn_hunter_spear": {
+   "name": "Hunter's Spear",
+   "cat": "weapon",
+   "price": 1600,
+   "desc": "Spear • Uncommon",
+   "slot": "weapon",
+   "stats": {
+    "strength": 4,
+    "speed": 3
+   },
+   "weapon_skill": {
+    "name": "Long Thrust",
+    "power": 1.7,
+    "energy": 8,
+    "cooldown": 1,
+    "effect": "pierce"
+   },
+   "rarity": "uncommon",
+   "weapon_type": "Spear",
+   "upgrade_material": "ore_iron",
+   "unique": true
+  },
+  "wpn_shadow_dagger": {
+   "name": "Shadow Dagger",
+   "cat": "weapon",
+   "price": 5000,
+   "desc": "Dagger • Rare",
+   "slot": "weapon",
+   "stats": {
+    "agility": 8,
+    "speed": 4
+   },
+   "weapon_skill": {
+    "name": "Backstab",
+    "power": 2.4,
+    "energy": 12,
+    "cooldown": 2,
+    "effect": "pierce"
+   },
+   "rarity": "rare",
+   "weapon_type": "Dagger",
+   "upgrade_material": "shadow_essence",
+   "unique": true
+  },
+  "wpn_storm_bow": {
+   "name": "Storm Bow",
+   "cat": "weapon",
+   "price": 6000,
+   "desc": "Bow • Rare",
+   "slot": "weapon",
+   "stats": {
+    "agility": 6,
+    "energy": 6
+   },
+   "weapon_skill": {
+    "name": "Thunder Volley",
+    "power": 0.9,
+    "energy": 16,
+    "cooldown": 3,
+    "effect": "multi"
+   },
+   "rarity": "rare",
+   "weapon_type": "Bow",
+   "upgrade_material": "storm_cell",
+   "unique": true
+  },
+  "wpn_ember_blade": {
+   "name": "Ember Blade",
+   "cat": "weapon",
+   "price": 7000,
+   "desc": "Sword • Rare",
+   "slot": "weapon",
+   "stats": {
+    "strength": 10,
+    "energy": 4
+   },
+   "weapon_skill": {
+    "name": "Flame Arc",
+    "power": 2.3,
+    "energy": 14,
+    "cooldown": 2,
+    "effect": "none"
+   },
+   "rarity": "rare",
+   "weapon_type": "Sword",
+   "upgrade_material": "ember_core",
+   "unique": true
+  },
+  "wpn_frost_glaive": {
+   "name": "Frost Glaive",
+   "cat": "weapon",
+   "price": 7000,
+   "desc": "Spear • Rare",
+   "slot": "weapon",
+   "stats": {
+    "strength": 7,
+    "durability": 6
+   },
+   "weapon_skill": {
+    "name": "Glacier Sweep",
+    "power": 1.9,
+    "energy": 14,
+    "cooldown": 2,
+    "effect": "stun",
+    "value": 0.35
+   },
+   "rarity": "rare",
+   "weapon_type": "Spear",
+   "upgrade_material": "frost_gem",
+   "unique": true
+  },
+  "wpn_plasma_pistol": {
+   "name": "Plasma Pistol",
+   "cat": "weapon",
+   "price": 8000,
+   "desc": "Energy weapon • Rare",
+   "slot": "weapon",
+   "stats": {
+    "agility": 4,
+    "energy": 8
+   },
+   "weapon_skill": {
+    "name": "Overcharge Shot",
+    "power": 2.5,
+    "energy": 18,
+    "cooldown": 2,
+    "effect": "pierce"
+   },
+   "rarity": "rare",
+   "weapon_type": "Energy weapon",
+   "upgrade_material": "tech_chip",
+   "unique": true
+  },
+  "wpn_crystal_staff": {
+   "name": "Crystal Staff",
+   "cat": "weapon",
+   "price": 7500,
+   "desc": "Magical • Rare",
+   "slot": "weapon",
+   "stats": {
+    "energy": 12,
+    "intelligence": 6
+   },
+   "weapon_skill": {
+    "name": "Prism Lance",
+    "power": 2.4,
+    "energy": 16,
+    "cooldown": 2,
+    "effect": "drain",
+    "value": 0.3
+   },
+   "rarity": "rare",
+   "weapon_type": "Magical",
+   "upgrade_material": "crystal_shard",
+   "unique": true
+  },
+  "wpn_gravity_hammer": {
+   "name": "Gravity Hammer",
+   "cat": "weapon",
+   "price": 18000,
+   "desc": "Advanced tech • Epic",
+   "slot": "weapon",
+   "stats": {
+    "strength": 18,
+    "durability": 6
+   },
+   "weapon_skill": {
+    "name": "Singularity Smash",
+    "power": 3.0,
+    "energy": 22,
+    "cooldown": 3,
+    "effect": "stun",
+    "value": 0.5
+   },
+   "rarity": "epic",
+   "weapon_type": "Advanced tech",
+   "upgrade_material": "tech_chip",
+   "unique": true
+  },
+  "wpn_nano_blades": {
+   "name": "Nano Twinblades",
+   "cat": "weapon",
+   "price": 20000,
+   "desc": "Dual blades • Epic",
+   "slot": "weapon",
+   "stats": {
+    "agility": 16,
+    "speed": 10
+   },
+   "weapon_skill": {
+    "name": "Nano Storm",
+    "power": 1.1,
+    "energy": 22,
+    "cooldown": 3,
+    "effect": "multi"
+   },
+   "rarity": "epic",
+   "weapon_type": "Dual blades",
+   "upgrade_material": "tech_chip",
+   "unique": true
+  },
+  "wpn_void_scythe": {
+   "name": "Void Scythe",
+   "cat": "weapon",
+   "price": 26000,
+   "desc": "Magical • Epic",
+   "slot": "weapon",
+   "stats": {
+    "strength": 14,
+    "power_mastery": 12
+   },
+   "weapon_skill": {
+    "name": "Reap",
+    "power": 3.2,
+    "energy": 24,
+    "cooldown": 3,
+    "effect": "drain",
+    "value": 0.5
+   },
+   "rarity": "epic",
+   "weapon_type": "Magical",
+   "upgrade_material": "void_dust",
+   "unique": true
+  },
+  "wpn_sunlance": {
+   "name": "Sunlance Rifle",
+   "cat": "weapon",
+   "price": 24000,
+   "desc": "Energy weapon • Epic",
+   "slot": "weapon",
+   "stats": {
+    "energy": 18,
+    "agility": 8
+   },
+   "weapon_skill": {
+    "name": "Solar Beam",
+    "power": 3.4,
+    "energy": 26,
+    "cooldown": 3,
+    "effect": "pierce"
+   },
+   "rarity": "epic",
+   "weapon_type": "Energy weapon",
+   "upgrade_material": "ore_star",
+   "unique": true
+  },
+  "wpn_warden_greatblade": {
+   "name": "Warden Greatblade",
+   "cat": "weapon",
+   "price": 60000,
+   "desc": "Greatsword • Legendary",
+   "slot": "weapon",
+   "stats": {
+    "strength": 30,
+    "durability": 15
+   },
+   "weapon_skill": {
+    "name": "Warden's Judgement",
+    "power": 4.0,
+    "energy": 30,
+    "cooldown": 3,
+    "effect": "stun",
+    "value": 0.6
+   },
+   "rarity": "legendary",
+   "weapon_type": "Greatsword",
+   "upgrade_material": "ancient_relic",
+   "unique": true
+  },
+  "wpn_monarch_blade": {
+   "name": "Monarch's Blade",
+   "cat": "weapon",
+   "price": 80000,
+   "desc": "Sword • Legendary",
+   "slot": "weapon",
+   "stats": {
+    "strength": 25,
+    "power_mastery": 25
+   },
+   "weapon_skill": {
+    "name": "Shadow Monarch Cut",
+    "power": 4.2,
+    "energy": 30,
+    "cooldown": 3,
+    "effect": "summon"
+   },
+   "rarity": "legendary",
+   "weapon_type": "Sword",
+   "upgrade_material": "shadow_essence",
+   "unique": true
+  },
+  "wpn_aegis_spear": {
+   "name": "Aegis Spear",
+   "cat": "weapon",
+   "price": 70000,
+   "desc": "Spear • Legendary",
+   "slot": "weapon",
+   "stats": {
+    "strength": 20,
+    "durability": 25
+   },
+   "weapon_skill": {
+    "name": "Aegis Bastion",
+    "power": 0,
+    "energy": 24,
+    "cooldown": 4,
+    "effect": "reflect",
+    "value": 0.8
+   },
+   "rarity": "legendary",
+   "weapon_type": "Spear",
+   "upgrade_material": "ancient_relic",
+   "unique": true
+  },
+  "wpn_quantum_bow": {
+   "name": "Quantum Bow",
+   "cat": "weapon",
+   "price": 75000,
+   "desc": "Bow • Legendary",
+   "slot": "weapon",
+   "stats": {
+    "agility": 28,
+    "speed": 20
+   },
+   "weapon_skill": {
+    "name": "Arrow of Every Path",
+    "power": 1.6,
+    "energy": 30,
+    "cooldown": 3,
+    "effect": "multi"
+   },
+   "rarity": "legendary",
+   "weapon_type": "Bow",
+   "upgrade_material": "ore_star",
+   "unique": true
+  },
+  "wpn_lantern_blade": {
+   "name": "Lantern Blade",
+   "cat": "weapon",
+   "price": 0,
+   "desc": "Special legendary • Mythical",
+   "slot": "weapon",
+   "stats": {
+    "energy": 40,
+    "power_mastery": 30,
+    "strength": 20
+   },
+   "weapon_skill": {
+    "name": "Light of Will",
+    "power": 5.0,
+    "energy": 35,
+    "cooldown": 3,
+    "effect": "drain",
+    "value": 0.6
+   },
+   "rarity": "mythical",
+   "weapon_type": "Special legendary",
+   "upgrade_material": "ancient_relic",
+   "unique": true
+  },
+  "wpn_apex_gauntlets": {
+   "name": "Apex Gauntlets",
+   "cat": "weapon",
+   "price": 0,
+   "desc": "Special legendary • Mythical",
+   "slot": "weapon",
+   "stats": {
+    "strength": 60,
+    "speed": 30
+   },
+   "weapon_skill": {
+    "name": "Apex One-Punch",
+    "power": 6.0,
+    "energy": 40,
+    "cooldown": 4,
+    "effect": "pierce"
+   },
+   "rarity": "mythical",
+   "weapon_type": "Special legendary",
+   "upgrade_material": "ancient_relic",
+   "unique": true
+  },
+  "wpn_genesis_edge": {
+   "name": "Genesis Edge",
+   "cat": "weapon",
+   "price": 0,
+   "desc": "Special legendary • Transcendent",
+   "slot": "weapon",
+   "stats": {
+    "strength": 80,
+    "energy": 80,
+    "power_mastery": 80
+   },
+   "weapon_skill": {
+    "name": "Rewrite",
+    "power": 8.0,
+    "energy": 50,
+    "cooldown": 4,
+    "effect": "pierce"
+   },
+   "rarity": "transcendent",
+   "weapon_type": "Special legendary",
+   "upgrade_material": "ancient_relic",
+   "unique": true
+  },
+  "bus_pass": {
+   "name": "Nexa Bus Pass",
+   "cat": "collectible",
+   "price": 200,
+   "desc": "Ride the city buses.",
+   "unique": true
+  },
+  "star_cruiser": {
+   "name": "Star Cruiser",
+   "cat": "vehicles",
+   "price": 900000,
+   "desc": "Interplanetary cruiser. Shown in your garage.",
+   "if": {
+    "flag": "planets_tier_1"
+   }
+  },
+  "spaceship": {
+   "name": "Scout Spaceship",
+   "cat": "vehicles",
+   "price": 350000,
+   "desc": "A nimble scout ship.",
+   "if": {
+    "flag": "planets_tier_1"
+   }
+  },
+  "luxury_car": {
+   "name": "Luxury Sedan",
+   "cat": "vehicles",
+   "price": 70000,
+   "desc": "Comfort and class.",
+   "if": {
+    "era": "adult"
+   }
   }
  },
  "pets": {
@@ -585,25 +1529,223 @@
    "default_name": "Yuki"
   },
   "dragon_ember": {
-   "name": "Ember Drake (fantasy)",
+   "name": "Flame Dragon",
    "species": "dragon",
    "color": "e9406c",
    "price": 50000,
-   "desc": "A tiny dragon from another world. Warm to hold.",
-   "default_name": "Ember",
+   "desc": "A tiny fire dragon. Warm to hold, hot to anger.",
+   "default_name": "Dragon",
    "if": {
     "era": "adult"
    }
   },
-  "cat_void": {
-   "name": "Void Cat (fantasy)",
+  "phoenix_sky": {
+   "name": "Sky Phoenix",
+   "species": "parrot",
+   "color": "a8ecff",
+   "price": 45000,
+   "desc": "A cloud-phoenix chick. Evolves at bond 80.",
+   "default_name": "Phoenix",
+   "if": {
+    "era": "adult"
+   },
+   "evolves": {
+    "image": "phoenix_sky_evolved",
+    "name": "Sky Phoenix (Ascended)"
+   }
+  },
+  "fox_shadow": {
+   "name": "Shadow Fox",
    "species": "cat",
    "color": "2a1a3a",
-   "price": 30000,
-   "desc": "A cat that occasionally isn't there.",
-   "default_name": "Nyx",
+   "price": 40000,
+   "desc": "A fox made of shadow. Evolves into a nine-tailed fox at bond 80.",
+   "default_name": "Fox",
    "if": {
     "flag": "multiverse_open"
+   },
+   "evolves": {
+    "image": "fox_shadow_evolved",
+    "name": "Nine-Tailed Shadow Fox"
+   }
+  },
+  "wolf_ice": {
+   "name": "Ice Wolf",
+   "species": "dog",
+   "color": "a8d8ff",
+   "price": 38000,
+   "desc": "Crystal-furred wolf pup.",
+   "default_name": "Wolf",
+   "if": {
+    "era": "adult"
+   }
+  },
+  "wolf_flame": {
+   "name": "Flame Wolf",
+   "species": "dog",
+   "color": "ff6a2a",
+   "price": 38000,
+   "desc": "Flame-maned wolf pup.",
+   "default_name": "Wolf",
+   "if": {
+    "era": "adult"
+   }
+  },
+  "serpent_ice": {
+   "name": "Ice Serpent",
+   "species": "dragon",
+   "color": "a8d8ff",
+   "price": 60000,
+   "desc": "A frost serpent hatchling.",
+   "default_name": "Serpent",
+   "if": {
+    "flag": "planets_tier_1"
+   }
+  },
+  "serpent_thunder": {
+   "name": "Thunder Serpent",
+   "species": "dragon",
+   "color": "f5c542",
+   "price": 60000,
+   "desc": "A golden storm serpent hatchling.",
+   "default_name": "Serpent",
+   "if": {
+    "flag": "planets_tier_1"
+   }
+  },
+  "fox_spirit": {
+   "name": "Spirit Fox",
+   "species": "cat",
+   "color": "f5e6ff",
+   "price": 25000,
+   "desc": "Rare fantasy fox with crystal tails.",
+   "default_name": "Fox",
+   "if": {
+    "era": "adult"
+   }
+  },
+  "qilin": {
+   "name": "Legendary Qilin",
+   "species": "dog",
+   "color": "e0e8ff",
+   "price": 150000,
+   "desc": "A legendary creature of fortune.",
+   "default_name": "Qilin",
+   "if": {
+    "flag": "planets_tier_2"
+   }
+  },
+  "griffin": {
+   "name": "Griffin",
+   "species": "parrot",
+   "color": "8ac4e8",
+   "price": 70000,
+   "desc": "Flying companion. Loves the wind.",
+   "default_name": "Griffin",
+   "if": {
+    "era": "adult"
+   }
+  },
+  "robo_pup": {
+   "name": "Robo-Pup",
+   "species": "dog",
+   "color": "c0c8d8",
+   "price": 15000,
+   "desc": "Cute robotic pet. Never needs walks (still wants them).",
+   "default_name": "Robo-Pup"
+  },
+  "deer_mystic": {
+   "name": "Mystic Fawn",
+   "species": "rabbit",
+   "color": "d9a074",
+   "price": 20000,
+   "desc": "A forest fawn with glowing spots.",
+   "default_name": "Fawn",
+   "if": {
+    "era": "adult"
+   }
+  },
+  "pegasus": {
+   "name": "Pegasus Foal",
+   "species": "parrot",
+   "color": "c0d0ff",
+   "price": 90000,
+   "desc": "A winged foal. Evolves at bond 80.",
+   "default_name": "Foal",
+   "if": {
+    "flag": "planets_tier_1"
+   },
+   "evolves": {
+    "image": "pegasus_evolved",
+    "name": "Pegasus"
+   }
+  },
+  "guardian_lion": {
+   "name": "Guardian Lion",
+   "species": "dog",
+   "color": "6a8a9a",
+   "price": 120000,
+   "desc": "A stone-and-jade guardian.",
+   "default_name": "Lion",
+   "if": {
+    "flag": "planets_tier_2"
+   }
+  },
+  "cosmic_cat": {
+   "name": "Cosmic Cat",
+   "species": "cat",
+   "color": "5a2d8a",
+   "price": 55000,
+   "desc": "Stars in its fur. Evolves at bond 80.",
+   "default_name": "Cat",
+   "if": {
+    "flag": "planets_tier_1"
+   },
+   "evolves": {
+    "image": "cosmic_cat_evolved",
+    "name": "Cosmic Lynx"
+   }
+  },
+  "cosmic_steed": {
+   "name": "Cosmic Steed",
+   "species": "dog",
+   "color": "7a3fd1",
+   "price": 110000,
+   "desc": "A starlight horse. Evolves at bond 80.",
+   "default_name": "Steed",
+   "if": {
+    "flag": "planets_tier_2"
+   },
+   "evolves": {
+    "image": "cosmic_steed_evolved",
+    "name": "Astral Steed"
+   }
+  },
+  "red_panda": {
+   "name": "Kung-Fu Red Panda",
+   "species": "cat",
+   "color": "c46a1a",
+   "price": 12000,
+   "desc": "Training companion. Practises with you.",
+   "default_name": "Panda"
+  },
+  "lantern_fox": {
+   "name": "Festival Fox",
+   "species": "cat",
+   "color": "fff0d0",
+   "price": 30000,
+   "desc": "Special event creature from the lantern festival.",
+   "default_name": "Fox"
+  },
+  "legend_beast_a": {
+   "name": "Legendary Beast I",
+   "species": "dog",
+   "color": "f5c542",
+   "price": 250000,
+   "desc": "A legendary animal from the Hundred Worlds.",
+   "default_name": "I",
+   "if": {
+    "flag": "planets_tier_3"
    }
   }
  },

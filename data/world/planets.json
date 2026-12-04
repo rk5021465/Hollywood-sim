@@ -1,0 +1,2743 @@
+{
+ "planets": {
+  "emberfall": {
+   "name": "Emberfall",
+   "n": 1,
+   "tier": 1,
+   "biome": "volcanic",
+   "image": "planet_img_emberfall",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 1.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_emberfall_mob",
+   "boss": "pl_emberfall_boss",
+   "npc": "hana",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "ember_core": 4
+    },
+    "card_random": "uncommon"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Emberfall."
+  },
+  "crystalis": {
+   "name": "Crystalis",
+   "n": 2,
+   "tier": 1,
+   "biome": "ice",
+   "image": "planet_img_crystalis",
+   "civ": "frost clans",
+   "desc": "A ice world of the frost clans. Danger tier 1.",
+   "stat": "durability",
+   "resource": "frost_gem",
+   "enemy": "pl_crystalis_mob",
+   "boss": "pl_crystalis_boss",
+   "npc": "brother_kei",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "frost_gem": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Crystalis."
+  },
+  "elysium": {
+   "name": "Elysium",
+   "n": 3,
+   "tier": 1,
+   "biome": "royal",
+   "image": "planet_img_elysium",
+   "civ": "noble houses",
+   "desc": "A royal world of the noble houses. Danger tier 1.",
+   "stat": "stamina",
+   "resource": "ore_star",
+   "enemy": "pl_elysium_mob",
+   "boss": "pl_elysium_boss",
+   "npc": "grek",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "ore_star": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Elysium."
+  },
+  "xenora": {
+   "name": "Xenora",
+   "n": 4,
+   "tier": 1,
+   "biome": "jungle",
+   "image": "planet_img_xenora",
+   "civ": "beast tribes",
+   "desc": "A jungle world of the beast tribes. Danger tier 1.",
+   "stat": "strength",
+   "resource": "life_seed",
+   "enemy": "pl_xenora_mob",
+   "boss": "pl_xenora_boss",
+   "npc": "saya",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Xenora."
+  },
+  "verdant": {
+   "name": "Verdant",
+   "n": 5,
+   "tier": 1,
+   "biome": "forest",
+   "image": "planet_img_verdant",
+   "civ": "tree-dwellers",
+   "desc": "A forest world of the tree-dwellers. Danger tier 1.",
+   "stat": "durability",
+   "resource": "life_seed",
+   "enemy": "pl_verdant_mob",
+   "boss": "pl_verdant_boss",
+   "npc": "pim",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4,
+     "wpn_steel_katana": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Verdant."
+  },
+  "aquara": {
+   "name": "Aquara",
+   "n": 6,
+   "tier": 1,
+   "biome": "ocean",
+   "image": "planet_img_aquara",
+   "civ": "tide-folk",
+   "desc": "A ocean world of the tide-folk. Danger tier 1.",
+   "stat": "stamina",
+   "resource": "life_seed",
+   "enemy": "pl_aquara_mob",
+   "boss": "pl_aquara_boss",
+   "npc": "toma",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4
+    },
+    "card_random": "uncommon"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Aquara."
+  },
+  "skyreach": {
+   "name": "Skyreach",
+   "n": 7,
+   "tier": 1,
+   "biome": "floating",
+   "image": "planet_img_skyreach",
+   "civ": "sky-island kingdoms",
+   "desc": "A floating world of the sky-island kingdoms. Danger tier 1.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_skyreach_mob",
+   "boss": "pl_skyreach_boss",
+   "npc": "rinn",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "crystal_shard": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Skyreach."
+  },
+  "noctis": {
+   "name": "Noctis",
+   "n": 8,
+   "tier": 1,
+   "biome": "shadow",
+   "image": "planet_img_noctis",
+   "civ": "shadow-weavers",
+   "desc": "A shadow world of the shadow-weavers. Danger tier 1.",
+   "stat": "power_mastery",
+   "resource": "shadow_essence",
+   "enemy": "pl_noctis_mob",
+   "boss": "pl_noctis_boss",
+   "npc": "koba",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "shadow_essence": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Noctis."
+  },
+  "prismora": {
+   "name": "Prismora",
+   "n": 9,
+   "tier": 1,
+   "biome": "crystal",
+   "image": "planet_img_prismora",
+   "civ": "crystal-singers",
+   "desc": "A crystal world of the crystal-singers. Danger tier 1.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_prismora_mob",
+   "boss": "pl_prismora_boss",
+   "npc": "yuna",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "crystal_shard": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Prismora."
+  },
+  "sylvara": {
+   "name": "Sylvara",
+   "n": 10,
+   "tier": 1,
+   "biome": "forest",
+   "image": "planet_img_sylvara",
+   "civ": "tree-dwellers",
+   "desc": "A forest world of the tree-dwellers. Danger tier 1.",
+   "stat": "durability",
+   "resource": "life_seed",
+   "enemy": "pl_sylvara_mob",
+   "boss": "pl_sylvara_boss",
+   "npc": "suzu",
+   "unlock": {
+    "flag": "planets_tier_1"
+   },
+   "reward": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Sylvara."
+  },
+  "mechatron": {
+   "name": "Mechatron",
+   "n": 11,
+   "tier": 2,
+   "biome": "tech",
+   "image": "planet_img_mechatron",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 2.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_mechatron_mob",
+   "boss": "pl_mechatron_boss",
+   "npc": "mila",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "tech_chip": 4
+    },
+    "card_random": "rare"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Mechatron."
+  },
+  "voidara": {
+   "name": "Voidara",
+   "n": 12,
+   "tier": 2,
+   "biome": "void",
+   "image": "planet_img_voidara",
+   "civ": "void monks",
+   "desc": "A void world of the void monks. Danger tier 2.",
+   "stat": "power_mastery",
+   "resource": "void_dust",
+   "enemy": "pl_voidara_mob",
+   "boss": "pl_voidara_boss",
+   "npc": "tobin",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "void_dust": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Voidara."
+  },
+  "royalis": {
+   "name": "Royalis",
+   "n": 13,
+   "tier": 2,
+   "biome": "royal",
+   "image": "planet_img_royalis",
+   "civ": "noble houses",
+   "desc": "A royal world of the noble houses. Danger tier 2.",
+   "stat": "stamina",
+   "resource": "ore_star",
+   "enemy": "pl_royalis_mob",
+   "boss": "pl_royalis_boss",
+   "npc": "orin",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "ore_star": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Royalis."
+  },
+  "infernus": {
+   "name": "Infernus",
+   "n": 14,
+   "tier": 2,
+   "biome": "volcanic",
+   "image": "planet_img_infernus",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 2.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_infernus_mob",
+   "boss": "pl_infernus_boss",
+   "npc": "amira",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "ember_core": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Infernus."
+  },
+  "coralis": {
+   "name": "Coralis",
+   "n": 15,
+   "tier": 2,
+   "biome": "ocean",
+   "image": "planet_img_coralis",
+   "civ": "tide-folk",
+   "desc": "A ocean world of the tide-folk. Danger tier 2.",
+   "stat": "stamina",
+   "resource": "life_seed",
+   "enemy": "pl_coralis_mob",
+   "boss": "pl_coralis_boss",
+   "npc": "fenn",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "life_seed": 4,
+     "wpn_shadow_dagger": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Coralis."
+  },
+  "darkholm": {
+   "name": "Darkholm",
+   "n": 16,
+   "tier": 2,
+   "biome": "shadow",
+   "image": "planet_img_darkholm",
+   "civ": "shadow-weavers",
+   "desc": "A shadow world of the shadow-weavers. Danger tier 2.",
+   "stat": "power_mastery",
+   "resource": "shadow_essence",
+   "enemy": "pl_darkholm_mob",
+   "boss": "pl_darkholm_boss",
+   "npc": "dario",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "shadow_essence": 4
+    },
+    "card_random": "rare"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Darkholm."
+  },
+  "hiddenia": {
+   "name": "Hiddenia",
+   "n": 17,
+   "tier": 2,
+   "biome": "ruins",
+   "image": "planet_img_hiddenia",
+   "civ": "archive keepers",
+   "desc": "A ruins world of the archive keepers. Danger tier 2.",
+   "stat": "intelligence",
+   "resource": "ancient_relic",
+   "enemy": "pl_hiddenia_mob",
+   "boss": "pl_hiddenia_boss",
+   "npc": "sol",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {}
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Hiddenia."
+  },
+  "floraxis": {
+   "name": "Floraxis",
+   "n": 18,
+   "tier": 2,
+   "biome": "jungle",
+   "image": "planet_img_floraxis",
+   "civ": "beast tribes",
+   "desc": "A jungle world of the beast tribes. Danger tier 2.",
+   "stat": "strength",
+   "resource": "life_seed",
+   "enemy": "pl_floraxis_mob",
+   "boss": "pl_floraxis_boss",
+   "npc": "vera",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "life_seed": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Floraxis."
+  },
+  "amethyra": {
+   "name": "Amethyra",
+   "n": 19,
+   "tier": 2,
+   "biome": "crystal",
+   "image": "planet_img_amethyra",
+   "civ": "crystal-singers",
+   "desc": "A crystal world of the crystal-singers. Danger tier 2.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_amethyra_mob",
+   "boss": "pl_amethyra_boss",
+   "npc": "haro",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "crystal_shard": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Amethyra."
+  },
+  "zephyr": {
+   "name": "Zephyr",
+   "n": 20,
+   "tier": 2,
+   "biome": "storm",
+   "image": "planet_img_zephyr",
+   "civ": "storm riders",
+   "desc": "A storm world of the storm riders. Danger tier 2.",
+   "stat": "speed",
+   "resource": "storm_cell",
+   "enemy": "pl_zephyr_mob",
+   "boss": "pl_zephyr_boss",
+   "npc": "pippa",
+   "unlock": {
+    "flag": "planets_tier_2"
+   },
+   "reward": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "storm_cell": 4
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Zephyr."
+  },
+  "eclipsar": {
+   "name": "Eclipsar",
+   "n": 21,
+   "tier": 3,
+   "biome": "void",
+   "image": "planet_img_eclipsar",
+   "civ": "void monks",
+   "desc": "A void world of the void monks. Danger tier 3.",
+   "stat": "power_mastery",
+   "resource": "void_dust",
+   "enemy": "pl_eclipsar_mob",
+   "boss": "pl_eclipsar_boss",
+   "npc": "joro",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "rare"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Eclipsar."
+  },
+  "dunehold": {
+   "name": "Dunehold",
+   "n": 22,
+   "tier": 3,
+   "biome": "desert",
+   "image": "planet_img_dunehold",
+   "civ": "nomad caravans",
+   "desc": "A desert world of the nomad caravans. Danger tier 3.",
+   "stat": "speed",
+   "resource": "ore_iron",
+   "enemy": "pl_dunehold_mob",
+   "boss": "pl_dunehold_boss",
+   "npc": "lys",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Dunehold."
+  },
+  "pyrox": {
+   "name": "Pyrox",
+   "n": 23,
+   "tier": 3,
+   "biome": "volcanic",
+   "image": "planet_img_pyrox",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 3.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_pyrox_mob",
+   "boss": "pl_pyrox_boss",
+   "npc": "tea_master",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Pyrox."
+  },
+  "novatech": {
+   "name": "Novatech",
+   "n": 24,
+   "tier": 3,
+   "biome": "tech",
+   "image": "planet_img_novatech",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 3.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_novatech_mob",
+   "boss": "pl_novatech_boss",
+   "npc": "hana",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Novatech."
+  },
+  "quantum": {
+   "name": "Quantum",
+   "n": 25,
+   "tier": 3,
+   "biome": "tech",
+   "image": "planet_img_quantum",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 3.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_quantum_mob",
+   "boss": "pl_quantum_boss",
+   "npc": "brother_kei",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1,
+     "wpn_ember_blade": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Quantum."
+  },
+  "umbra": {
+   "name": "Umbra",
+   "n": 26,
+   "tier": 3,
+   "biome": "shadow",
+   "image": "planet_img_umbra",
+   "civ": "shadow-weavers",
+   "desc": "A shadow world of the shadow-weavers. Danger tier 3.",
+   "stat": "power_mastery",
+   "resource": "shadow_essence",
+   "enemy": "pl_umbra_mob",
+   "boss": "pl_umbra_boss",
+   "npc": "grek",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "rare"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Umbra."
+  },
+  "aetheria": {
+   "name": "Aetheria",
+   "n": 27,
+   "tier": 3,
+   "biome": "floating",
+   "image": "planet_img_aetheria",
+   "civ": "sky-island kingdoms",
+   "desc": "A floating world of the sky-island kingdoms. Danger tier 3.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_aetheria_mob",
+   "boss": "pl_aetheria_boss",
+   "npc": "saya",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Aetheria."
+  },
+  "ancientia": {
+   "name": "Ancientia",
+   "n": 28,
+   "tier": 3,
+   "biome": "ruins",
+   "image": "planet_img_ancientia",
+   "civ": "archive keepers",
+   "desc": "A ruins world of the archive keepers. Danger tier 3.",
+   "stat": "intelligence",
+   "resource": "ancient_relic",
+   "enemy": "pl_ancientia_mob",
+   "boss": "pl_ancientia_boss",
+   "npc": "pim",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Ancientia."
+  },
+  "cosmora": {
+   "name": "Cosmora",
+   "n": 29,
+   "tier": 3,
+   "biome": "cosmic",
+   "image": "planet_img_cosmora",
+   "civ": "star pilgrims",
+   "desc": "A cosmic world of the star pilgrims. Danger tier 3.",
+   "stat": "energy",
+   "resource": "ore_star",
+   "enemy": "pl_cosmora_mob",
+   "boss": "pl_cosmora_boss",
+   "npc": "toma",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Cosmora."
+  },
+  "aurion": {
+   "name": "Aurion",
+   "n": 30,
+   "tier": 3,
+   "biome": "cosmic",
+   "image": "planet_img_aurion",
+   "civ": "star pilgrims",
+   "desc": "A cosmic world of the star pilgrims. Danger tier 3.",
+   "stat": "energy",
+   "resource": "ore_star",
+   "enemy": "pl_aurion_mob",
+   "boss": "pl_aurion_boss",
+   "npc": "rinn",
+   "unlock": {
+    "flag": "planets_tier_3"
+   },
+   "reward": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Aurion."
+  },
+  "keliven": {
+   "name": "Keliven",
+   "n": 31,
+   "tier": 4,
+   "biome": "crystal",
+   "image": "planet_img_amethyra",
+   "civ": "crystal-singers",
+   "desc": "A crystal world of the crystal-singers. Danger tier 4.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_keliven_mob",
+   "boss": "pl_keliven_boss",
+   "npc": "koba",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "epic"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Keliven."
+  },
+  "ulamar": {
+   "name": "Ulamar",
+   "n": 32,
+   "tier": 4,
+   "biome": "volcanic",
+   "image": "planet_img_infernus",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 4.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_ulamar_mob",
+   "boss": "pl_ulamar_boss",
+   "npc": "yuna",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Ulamar."
+  },
+  "rhoezul": {
+   "name": "Rhoezul",
+   "n": 33,
+   "tier": 4,
+   "biome": "ocean",
+   "image": "planet_img_aquara",
+   "civ": "tide-folk",
+   "desc": "A ocean world of the tide-folk. Danger tier 4.",
+   "stat": "stamina",
+   "resource": "life_seed",
+   "enemy": "pl_rhoezul_mob",
+   "boss": "pl_rhoezul_boss",
+   "npc": "suzu",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Rhoezul."
+  },
+  "sylanara": {
+   "name": "Sylanara",
+   "n": 34,
+   "tier": 4,
+   "biome": "forest",
+   "image": "planet_img_verdant",
+   "civ": "tree-dwellers",
+   "desc": "A forest world of the tree-dwellers. Danger tier 4.",
+   "stat": "durability",
+   "resource": "life_seed",
+   "enemy": "pl_sylanara_mob",
+   "boss": "pl_sylanara_boss",
+   "npc": "mila",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Sylanara."
+  },
+  "beledris": {
+   "name": "Beledris",
+   "n": 35,
+   "tier": 4,
+   "biome": "desert",
+   "image": "planet_img_dunehold",
+   "civ": "nomad caravans",
+   "desc": "A desert world of the nomad caravans. Danger tier 4.",
+   "stat": "speed",
+   "resource": "ore_iron",
+   "enemy": "pl_beledris_mob",
+   "boss": "pl_beledris_boss",
+   "npc": "tobin",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1,
+     "wpn_frost_glaive": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Beledris."
+  },
+  "nyxequor": {
+   "name": "Nyxequor",
+   "n": 36,
+   "tier": 4,
+   "biome": "ice",
+   "image": "planet_img_crystalis",
+   "civ": "frost clans",
+   "desc": "A ice world of the frost clans. Danger tier 4.",
+   "stat": "durability",
+   "resource": "frost_gem",
+   "enemy": "pl_nyxequor_mob",
+   "boss": "pl_nyxequor_boss",
+   "npc": "orin",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "epic"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Nyxequor."
+  },
+  "coriathos": {
+   "name": "Coriathos",
+   "n": 37,
+   "tier": 4,
+   "biome": "storm",
+   "image": "planet_img_zephyr",
+   "civ": "storm riders",
+   "desc": "A storm world of the storm riders. Danger tier 4.",
+   "stat": "speed",
+   "resource": "storm_cell",
+   "enemy": "pl_coriathos_mob",
+   "boss": "pl_coriathos_boss",
+   "npc": "amira",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Coriathos."
+  },
+  "sylequor": {
+   "name": "Sylequor",
+   "n": 38,
+   "tier": 4,
+   "biome": "void",
+   "image": "planet_img_voidara",
+   "civ": "void monks",
+   "desc": "A void world of the void monks. Danger tier 4.",
+   "stat": "power_mastery",
+   "resource": "void_dust",
+   "enemy": "pl_sylequor_mob",
+   "boss": "pl_sylequor_boss",
+   "npc": "fenn",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Sylequor."
+  },
+  "ulaven": {
+   "name": "Ulaven",
+   "n": 39,
+   "tier": 4,
+   "biome": "tech",
+   "image": "planet_img_quantum",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 4.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_ulaven_mob",
+   "boss": "pl_ulaven_boss",
+   "npc": "dario",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Ulaven."
+  },
+  "belothos": {
+   "name": "Belothos",
+   "n": 40,
+   "tier": 4,
+   "biome": "floating",
+   "image": "planet_img_skyreach",
+   "civ": "sky-island kingdoms",
+   "desc": "A floating world of the sky-island kingdoms. Danger tier 4.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_belothos_mob",
+   "boss": "pl_belothos_boss",
+   "npc": "sol",
+   "unlock": {
+    "flag": "planets_tier_4"
+   },
+   "reward": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Belothos."
+  },
+  "rhoitora": {
+   "name": "Rhoitora",
+   "n": 41,
+   "tier": 5,
+   "biome": "ruins",
+   "image": "planet_img_ancientia",
+   "civ": "archive keepers",
+   "desc": "A ruins world of the archive keepers. Danger tier 5.",
+   "stat": "intelligence",
+   "resource": "ancient_relic",
+   "enemy": "pl_rhoitora_mob",
+   "boss": "pl_rhoitora_boss",
+   "npc": "vera",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ancient_relic": 1
+    },
+    "card_random": "legendary"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Rhoitora."
+  },
+  "nyxidun": {
+   "name": "Nyxidun",
+   "n": 42,
+   "tier": 5,
+   "biome": "cosmic",
+   "image": "planet_img_cosmora",
+   "civ": "star pilgrims",
+   "desc": "A cosmic world of the star pilgrims. Danger tier 5.",
+   "stat": "energy",
+   "resource": "ore_star",
+   "enemy": "pl_nyxidun_mob",
+   "boss": "pl_nyxidun_boss",
+   "npc": "haro",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Nyxidun."
+  },
+  "sylulith": {
+   "name": "Sylulith",
+   "n": 43,
+   "tier": 5,
+   "biome": "jungle",
+   "image": "planet_img_floraxis",
+   "civ": "beast tribes",
+   "desc": "A jungle world of the beast tribes. Danger tier 5.",
+   "stat": "strength",
+   "resource": "life_seed",
+   "enemy": "pl_sylulith_mob",
+   "boss": "pl_sylulith_boss",
+   "npc": "pippa",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Sylulith."
+  },
+  "draozul": {
+   "name": "Draozul",
+   "n": 44,
+   "tier": 5,
+   "biome": "shadow",
+   "image": "planet_img_noctis",
+   "civ": "shadow-weavers",
+   "desc": "A shadow world of the shadow-weavers. Danger tier 5.",
+   "stat": "power_mastery",
+   "resource": "shadow_essence",
+   "enemy": "pl_draozul_mob",
+   "boss": "pl_draozul_boss",
+   "npc": "joro",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Draozul."
+  },
+  "draethos": {
+   "name": "Draethos",
+   "n": 45,
+   "tier": 5,
+   "biome": "royal",
+   "image": "planet_img_elysium",
+   "civ": "noble houses",
+   "desc": "A royal world of the noble houses. Danger tier 5.",
+   "stat": "stamina",
+   "resource": "ore_star",
+   "enemy": "pl_draethos_mob",
+   "boss": "pl_draethos_boss",
+   "npc": "lys",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1,
+     "wpn_plasma_pistol": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Draethos."
+  },
+  "talomos": {
+   "name": "Talomos",
+   "n": 46,
+   "tier": 5,
+   "biome": "crystal",
+   "image": "planet_img_prismora",
+   "civ": "crystal-singers",
+   "desc": "A crystal world of the crystal-singers. Danger tier 5.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_talomos_mob",
+   "boss": "pl_talomos_boss",
+   "npc": "tea_master",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "legendary"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Talomos."
+  },
+  "veliaphar": {
+   "name": "Veliaphar",
+   "n": 47,
+   "tier": 5,
+   "biome": "volcanic",
+   "image": "planet_img_infernus",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 5.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_veliaphar_mob",
+   "boss": "pl_veliaphar_boss",
+   "npc": "hana",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Veliaphar."
+  },
+  "oroouzul": {
+   "name": "Oroouzul",
+   "n": 48,
+   "tier": 5,
+   "biome": "ocean",
+   "image": "planet_img_coralis",
+   "civ": "tide-folk",
+   "desc": "A ocean world of the tide-folk. Danger tier 5.",
+   "stat": "stamina",
+   "resource": "life_seed",
+   "enemy": "pl_oroouzul_mob",
+   "boss": "pl_oroouzul_boss",
+   "npc": "brother_kei",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Oroouzul."
+  },
+  "jorolith": {
+   "name": "Jorolith",
+   "n": 49,
+   "tier": 5,
+   "biome": "forest",
+   "image": "planet_img_sylvara",
+   "civ": "tree-dwellers",
+   "desc": "A forest world of the tree-dwellers. Danger tier 5.",
+   "stat": "durability",
+   "resource": "life_seed",
+   "enemy": "pl_jorolith_mob",
+   "boss": "pl_jorolith_boss",
+   "npc": "grek",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Jorolith."
+  },
+  "wyromar": {
+   "name": "Wyromar",
+   "n": 50,
+   "tier": 5,
+   "biome": "desert",
+   "image": "planet_img_dunehold",
+   "civ": "nomad caravans",
+   "desc": "A desert world of the nomad caravans. Danger tier 5.",
+   "stat": "speed",
+   "resource": "ore_iron",
+   "enemy": "pl_wyromar_mob",
+   "boss": "pl_wyromar_boss",
+   "npc": "saya",
+   "unlock": {
+    "flag": "planets_tier_5"
+   },
+   "reward": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Wyromar."
+  },
+  "sylumos": {
+   "name": "Sylumos",
+   "n": 51,
+   "tier": 6,
+   "biome": "ice",
+   "image": "planet_img_crystalis",
+   "civ": "frost clans",
+   "desc": "A ice world of the frost clans. Danger tier 6.",
+   "stat": "durability",
+   "resource": "frost_gem",
+   "enemy": "pl_sylumos_mob",
+   "boss": "pl_sylumos_boss",
+   "npc": "pim",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "mythical"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Sylumos."
+  },
+  "keloutora": {
+   "name": "Keloutora",
+   "n": 52,
+   "tier": 6,
+   "biome": "storm",
+   "image": "planet_img_zephyr",
+   "civ": "storm riders",
+   "desc": "A storm world of the storm riders. Danger tier 6.",
+   "stat": "speed",
+   "resource": "storm_cell",
+   "enemy": "pl_keloutora_mob",
+   "boss": "pl_keloutora_boss",
+   "npc": "toma",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Keloutora."
+  },
+  "taledun": {
+   "name": "Taledun",
+   "n": 53,
+   "tier": 6,
+   "biome": "void",
+   "image": "planet_img_eclipsar",
+   "civ": "void monks",
+   "desc": "A void world of the void monks. Danger tier 6.",
+   "stat": "power_mastery",
+   "resource": "void_dust",
+   "enemy": "pl_taledun_mob",
+   "boss": "pl_taledun_boss",
+   "npc": "rinn",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Taledun."
+  },
+  "quaialith": {
+   "name": "Quaialith",
+   "n": 54,
+   "tier": 6,
+   "biome": "tech",
+   "image": "planet_img_quantum",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 6.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_quaialith_mob",
+   "boss": "pl_quaialith_boss",
+   "npc": "koba",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Quaialith."
+  },
+  "yoraevex": {
+   "name": "Yoraevex",
+   "n": 55,
+   "tier": 6,
+   "biome": "floating",
+   "image": "planet_img_aetheria",
+   "civ": "sky-island kingdoms",
+   "desc": "A floating world of the sky-island kingdoms. Danger tier 6.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_yoraevex_mob",
+   "boss": "pl_yoraevex_boss",
+   "npc": "yuna",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1,
+     "wpn_gravity_hammer": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Yoraevex."
+  },
+  "praiathos": {
+   "name": "Praiathos",
+   "n": 56,
+   "tier": 6,
+   "biome": "ruins",
+   "image": "planet_img_hiddenia",
+   "civ": "archive keepers",
+   "desc": "A ruins world of the archive keepers. Danger tier 6.",
+   "stat": "intelligence",
+   "resource": "ancient_relic",
+   "enemy": "pl_praiathos_mob",
+   "boss": "pl_praiathos_boss",
+   "npc": "suzu",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "ancient_relic": 1
+    },
+    "card_random": "mythical"
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Praiathos."
+  },
+  "velephar": {
+   "name": "Velephar",
+   "n": 57,
+   "tier": 6,
+   "biome": "cosmic",
+   "image": "planet_img_aurion",
+   "civ": "star pilgrims",
+   "desc": "A cosmic world of the star pilgrims. Danger tier 6.",
+   "stat": "energy",
+   "resource": "ore_star",
+   "enemy": "pl_velephar_mob",
+   "boss": "pl_velephar_boss",
+   "npc": "mila",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Velephar."
+  },
+  "kelaemos": {
+   "name": "Kelaemos",
+   "n": 58,
+   "tier": 6,
+   "biome": "jungle",
+   "image": "planet_img_xenora",
+   "civ": "beast tribes",
+   "desc": "A jungle world of the beast tribes. Danger tier 6.",
+   "stat": "strength",
+   "resource": "life_seed",
+   "enemy": "pl_kelaemos_mob",
+   "boss": "pl_kelaemos_boss",
+   "npc": "tobin",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Kelaemos."
+  },
+  "syloumar": {
+   "name": "Syloumar",
+   "n": 59,
+   "tier": 6,
+   "biome": "shadow",
+   "image": "planet_img_noctis",
+   "civ": "shadow-weavers",
+   "desc": "A shadow world of the shadow-weavers. Danger tier 6.",
+   "stat": "power_mastery",
+   "resource": "shadow_essence",
+   "enemy": "pl_syloumar_mob",
+   "boss": "pl_syloumar_boss",
+   "npc": "orin",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Syloumar."
+  },
+  "corumos": {
+   "name": "Corumos",
+   "n": 60,
+   "tier": 6,
+   "biome": "royal",
+   "image": "planet_img_royalis",
+   "civ": "noble houses",
+   "desc": "A royal world of the noble houses. Danger tier 6.",
+   "stat": "stamina",
+   "resource": "ore_star",
+   "enemy": "pl_corumos_mob",
+   "boss": "pl_corumos_boss",
+   "npc": "amira",
+   "unlock": {
+    "flag": "planets_tier_6"
+   },
+   "reward": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Corumos."
+  },
+  "wyrethos": {
+   "name": "Wyrethos",
+   "n": 61,
+   "tier": 7,
+   "biome": "crystal",
+   "image": "planet_img_amethyra",
+   "civ": "crystal-singers",
+   "desc": "A crystal world of the crystal-singers. Danger tier 7.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_wyrethos_mob",
+   "boss": "pl_wyrethos_boss",
+   "npc": "fenn",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Wyrethos."
+  },
+  "xanugard": {
+   "name": "Xanugard",
+   "n": 62,
+   "tier": 7,
+   "biome": "volcanic",
+   "image": "planet_img_infernus",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 7.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_xanugard_mob",
+   "boss": "pl_xanugard_boss",
+   "npc": "dario",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Xanugard."
+  },
+  "joriazul": {
+   "name": "Joriazul",
+   "n": 63,
+   "tier": 7,
+   "biome": "ocean",
+   "image": "planet_img_aquara",
+   "civ": "tide-folk",
+   "desc": "A ocean world of the tide-folk. Danger tier 7.",
+   "stat": "stamina",
+   "resource": "life_seed",
+   "enemy": "pl_joriazul_mob",
+   "boss": "pl_joriazul_boss",
+   "npc": "sol",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Joriazul."
+  },
+  "arouzul": {
+   "name": "Arouzul",
+   "n": 64,
+   "tier": 7,
+   "biome": "forest",
+   "image": "planet_img_verdant",
+   "civ": "tree-dwellers",
+   "desc": "A forest world of the tree-dwellers. Danger tier 7.",
+   "stat": "durability",
+   "resource": "life_seed",
+   "enemy": "pl_arouzul_mob",
+   "boss": "pl_arouzul_boss",
+   "npc": "vera",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Arouzul."
+  },
+  "fenemos": {
+   "name": "Fenemos",
+   "n": 65,
+   "tier": 7,
+   "biome": "desert",
+   "image": "planet_img_dunehold",
+   "civ": "nomad caravans",
+   "desc": "A desert world of the nomad caravans. Danger tier 7.",
+   "stat": "speed",
+   "resource": "ore_iron",
+   "enemy": "pl_fenemos_mob",
+   "boss": "pl_fenemos_boss",
+   "npc": "haro",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1,
+     "wpn_nano_blades": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Fenemos."
+  },
+  "belotora": {
+   "name": "Belotora",
+   "n": 66,
+   "tier": 7,
+   "biome": "ice",
+   "image": "planet_img_crystalis",
+   "civ": "frost clans",
+   "desc": "A ice world of the frost clans. Danger tier 7.",
+   "stat": "durability",
+   "resource": "frost_gem",
+   "enemy": "pl_belotora_mob",
+   "boss": "pl_belotora_boss",
+   "npc": "pippa",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Belotora."
+  },
+  "elyoven": {
+   "name": "Elyoven",
+   "n": 67,
+   "tier": 7,
+   "biome": "storm",
+   "image": "planet_img_zephyr",
+   "civ": "storm riders",
+   "desc": "A storm world of the storm riders. Danger tier 7.",
+   "stat": "speed",
+   "resource": "storm_cell",
+   "enemy": "pl_elyoven_mob",
+   "boss": "pl_elyoven_boss",
+   "npc": "joro",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Elyoven."
+  },
+  "moroumar": {
+   "name": "Moroumar",
+   "n": 68,
+   "tier": 7,
+   "biome": "void",
+   "image": "planet_img_voidara",
+   "civ": "void monks",
+   "desc": "A void world of the void monks. Danger tier 7.",
+   "stat": "power_mastery",
+   "resource": "void_dust",
+   "enemy": "pl_moroumar_mob",
+   "boss": "pl_moroumar_boss",
+   "npc": "lys",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Moroumar."
+  },
+  "fenouven": {
+   "name": "Fenouven",
+   "n": 69,
+   "tier": 7,
+   "biome": "tech",
+   "image": "planet_img_quantum",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 7.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_fenouven_mob",
+   "boss": "pl_fenouven_boss",
+   "npc": "tea_master",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Fenouven."
+  },
+  "rhouvex": {
+   "name": "Rhouvex",
+   "n": 70,
+   "tier": 7,
+   "biome": "floating",
+   "image": "planet_img_skyreach",
+   "civ": "sky-island kingdoms",
+   "desc": "A floating world of the sky-island kingdoms. Danger tier 7.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_rhouvex_mob",
+   "boss": "pl_rhouvex_boss",
+   "npc": "hana",
+   "unlock": {
+    "flag": "planets_tier_7"
+   },
+   "reward": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Rhouvex."
+  },
+  "nyxudris": {
+   "name": "Nyxudris",
+   "n": 71,
+   "tier": 8,
+   "biome": "ruins",
+   "image": "planet_img_ancientia",
+   "civ": "archive keepers",
+   "desc": "A ruins world of the archive keepers. Danger tier 8.",
+   "stat": "intelligence",
+   "resource": "ancient_relic",
+   "enemy": "pl_nyxudris_mob",
+   "boss": "pl_nyxudris_boss",
+   "npc": "brother_kei",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Nyxudris."
+  },
+  "lumiaquor": {
+   "name": "Lumiaquor",
+   "n": 72,
+   "tier": 8,
+   "biome": "cosmic",
+   "image": "planet_img_cosmora",
+   "civ": "star pilgrims",
+   "desc": "A cosmic world of the star pilgrims. Danger tier 8.",
+   "stat": "energy",
+   "resource": "ore_star",
+   "enemy": "pl_lumiaquor_mob",
+   "boss": "pl_lumiaquor_boss",
+   "npc": "grek",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Lumiaquor."
+  },
+  "elyelith": {
+   "name": "Elyelith",
+   "n": 73,
+   "tier": 8,
+   "biome": "jungle",
+   "image": "planet_img_floraxis",
+   "civ": "beast tribes",
+   "desc": "A jungle world of the beast tribes. Danger tier 8.",
+   "stat": "strength",
+   "resource": "life_seed",
+   "enemy": "pl_elyelith_mob",
+   "boss": "pl_elyelith_boss",
+   "npc": "saya",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Elyelith."
+  },
+  "elyoquor": {
+   "name": "Elyoquor",
+   "n": 74,
+   "tier": 8,
+   "biome": "shadow",
+   "image": "planet_img_noctis",
+   "civ": "shadow-weavers",
+   "desc": "A shadow world of the shadow-weavers. Danger tier 8.",
+   "stat": "power_mastery",
+   "resource": "shadow_essence",
+   "enemy": "pl_elyoquor_mob",
+   "boss": "pl_elyoquor_boss",
+   "npc": "pim",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Elyoquor."
+  },
+  "aroulith": {
+   "name": "Aroulith",
+   "n": 75,
+   "tier": 8,
+   "biome": "royal",
+   "image": "planet_img_elysium",
+   "civ": "noble houses",
+   "desc": "A royal world of the noble houses. Danger tier 8.",
+   "stat": "stamina",
+   "resource": "ore_star",
+   "enemy": "pl_aroulith_mob",
+   "boss": "pl_aroulith_boss",
+   "npc": "toma",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1,
+     "wpn_sunlance": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Aroulith."
+  },
+  "ixiuris": {
+   "name": "Ixiuris",
+   "n": 76,
+   "tier": 8,
+   "biome": "crystal",
+   "image": "planet_img_prismora",
+   "civ": "crystal-singers",
+   "desc": "A crystal world of the crystal-singers. Danger tier 8.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_ixiuris_mob",
+   "boss": "pl_ixiuris_boss",
+   "npc": "rinn",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Ixiuris."
+  },
+  "elyiazul": {
+   "name": "Elyiazul",
+   "n": 77,
+   "tier": 8,
+   "biome": "volcanic",
+   "image": "planet_img_infernus",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 8.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_elyiazul_mob",
+   "boss": "pl_elyiazul_boss",
+   "npc": "koba",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Elyiazul."
+  },
+  "talaevex": {
+   "name": "Talaevex",
+   "n": 78,
+   "tier": 8,
+   "biome": "ocean",
+   "image": "planet_img_coralis",
+   "civ": "tide-folk",
+   "desc": "A ocean world of the tide-folk. Danger tier 8.",
+   "stat": "stamina",
+   "resource": "life_seed",
+   "enemy": "pl_talaevex_mob",
+   "boss": "pl_talaevex_boss",
+   "npc": "yuna",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Talaevex."
+  },
+  "wyragard": {
+   "name": "Wyragard",
+   "n": 79,
+   "tier": 8,
+   "biome": "forest",
+   "image": "planet_img_sylvara",
+   "civ": "tree-dwellers",
+   "desc": "A forest world of the tree-dwellers. Danger tier 8.",
+   "stat": "durability",
+   "resource": "life_seed",
+   "enemy": "pl_wyragard_mob",
+   "boss": "pl_wyragard_boss",
+   "npc": "suzu",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Wyragard."
+  },
+  "yoriaven": {
+   "name": "Yoriaven",
+   "n": 80,
+   "tier": 8,
+   "biome": "desert",
+   "image": "planet_img_dunehold",
+   "civ": "nomad caravans",
+   "desc": "A desert world of the nomad caravans. Danger tier 8.",
+   "stat": "speed",
+   "resource": "ore_iron",
+   "enemy": "pl_yoriaven_mob",
+   "boss": "pl_yoriaven_boss",
+   "npc": "mila",
+   "unlock": {
+    "flag": "planets_tier_8"
+   },
+   "reward": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Yoriaven."
+  },
+  "moriadun": {
+   "name": "Moriadun",
+   "n": 81,
+   "tier": 9,
+   "biome": "ice",
+   "image": "planet_img_crystalis",
+   "civ": "frost clans",
+   "desc": "A ice world of the frost clans. Danger tier 9.",
+   "stat": "durability",
+   "resource": "frost_gem",
+   "enemy": "pl_moriadun_mob",
+   "boss": "pl_moriadun_boss",
+   "npc": "tobin",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Moriadun."
+  },
+  "galenara": {
+   "name": "Galenara",
+   "n": 82,
+   "tier": 9,
+   "biome": "storm",
+   "image": "planet_img_zephyr",
+   "civ": "storm riders",
+   "desc": "A storm world of the storm riders. Danger tier 9.",
+   "stat": "speed",
+   "resource": "storm_cell",
+   "enemy": "pl_galenara_mob",
+   "boss": "pl_galenara_boss",
+   "npc": "orin",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Galenara."
+  },
+  "oroidun": {
+   "name": "Oroidun",
+   "n": 83,
+   "tier": 9,
+   "biome": "void",
+   "image": "planet_img_eclipsar",
+   "civ": "void monks",
+   "desc": "A void world of the void monks. Danger tier 9.",
+   "stat": "power_mastery",
+   "resource": "void_dust",
+   "enemy": "pl_oroidun_mob",
+   "boss": "pl_oroidun_boss",
+   "npc": "amira",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Oroidun."
+  },
+  "keladun": {
+   "name": "Keladun",
+   "n": 84,
+   "tier": 9,
+   "biome": "tech",
+   "image": "planet_img_quantum",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 9.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_keladun_mob",
+   "boss": "pl_keladun_boss",
+   "npc": "fenn",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Keladun."
+  },
+  "aridun": {
+   "name": "Aridun",
+   "n": 85,
+   "tier": 9,
+   "biome": "floating",
+   "image": "planet_img_aetheria",
+   "civ": "sky-island kingdoms",
+   "desc": "A floating world of the sky-island kingdoms. Danger tier 9.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_aridun_mob",
+   "boss": "pl_aridun_boss",
+   "npc": "dario",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1,
+     "wpn_aegis_spear": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Aridun."
+  },
+  "lumamar": {
+   "name": "Lumamar",
+   "n": 86,
+   "tier": 9,
+   "biome": "ruins",
+   "image": "planet_img_hiddenia",
+   "civ": "archive keepers",
+   "desc": "A ruins world of the archive keepers. Danger tier 9.",
+   "stat": "intelligence",
+   "resource": "ancient_relic",
+   "enemy": "pl_lumamar_mob",
+   "boss": "pl_lumamar_boss",
+   "npc": "sol",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Lumamar."
+  },
+  "galiavex": {
+   "name": "Galiavex",
+   "n": 87,
+   "tier": 9,
+   "biome": "cosmic",
+   "image": "planet_img_aurion",
+   "civ": "star pilgrims",
+   "desc": "A cosmic world of the star pilgrims. Danger tier 9.",
+   "stat": "energy",
+   "resource": "ore_star",
+   "enemy": "pl_galiavex_mob",
+   "boss": "pl_galiavex_boss",
+   "npc": "vera",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Galiavex."
+  },
+  "uluzul": {
+   "name": "Uluzul",
+   "n": 88,
+   "tier": 9,
+   "biome": "jungle",
+   "image": "planet_img_xenora",
+   "civ": "beast tribes",
+   "desc": "A jungle world of the beast tribes. Danger tier 9.",
+   "stat": "strength",
+   "resource": "life_seed",
+   "enemy": "pl_uluzul_mob",
+   "boss": "pl_uluzul_boss",
+   "npc": "haro",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Uluzul."
+  },
+  "talaemos": {
+   "name": "Talaemos",
+   "n": 89,
+   "tier": 9,
+   "biome": "shadow",
+   "image": "planet_img_noctis",
+   "civ": "shadow-weavers",
+   "desc": "A shadow world of the shadow-weavers. Danger tier 9.",
+   "stat": "power_mastery",
+   "resource": "shadow_essence",
+   "enemy": "pl_talaemos_mob",
+   "boss": "pl_talaemos_boss",
+   "npc": "pippa",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Talaemos."
+  },
+  "draemos": {
+   "name": "Draemos",
+   "n": 90,
+   "tier": 9,
+   "biome": "royal",
+   "image": "planet_img_royalis",
+   "civ": "noble houses",
+   "desc": "A royal world of the noble houses. Danger tier 9.",
+   "stat": "stamina",
+   "resource": "ore_star",
+   "enemy": "pl_draemos_mob",
+   "boss": "pl_draemos_boss",
+   "npc": "joro",
+   "unlock": {
+    "flag": "planets_tier_9"
+   },
+   "reward": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Draemos."
+  },
+  "orooumos": {
+   "name": "Orooumos",
+   "n": 91,
+   "tier": 10,
+   "biome": "crystal",
+   "image": "planet_img_amethyra",
+   "civ": "crystal-singers",
+   "desc": "A crystal world of the crystal-singers. Danger tier 10.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_orooumos_mob",
+   "boss": "pl_orooumos_boss",
+   "npc": "lys",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Orooumos."
+  },
+  "jorevex": {
+   "name": "Jorevex",
+   "n": 92,
+   "tier": 10,
+   "biome": "volcanic",
+   "image": "planet_img_infernus",
+   "civ": "lava-forgers",
+   "desc": "A volcanic world of the lava-forgers. Danger tier 10.",
+   "stat": "strength",
+   "resource": "ember_core",
+   "enemy": "pl_jorevex_mob",
+   "boss": "pl_jorevex_boss",
+   "npc": "tea_master",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Jorevex."
+  },
+  "draaesian": {
+   "name": "Draaesian",
+   "n": 93,
+   "tier": 10,
+   "biome": "ocean",
+   "image": "planet_img_aquara",
+   "civ": "tide-folk",
+   "desc": "A ocean world of the tide-folk. Danger tier 10.",
+   "stat": "stamina",
+   "resource": "life_seed",
+   "enemy": "pl_draaesian_mob",
+   "boss": "pl_draaesian_boss",
+   "npc": "hana",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Draaesian."
+  },
+  "prairis": {
+   "name": "Prairis",
+   "n": 94,
+   "tier": 10,
+   "biome": "forest",
+   "image": "planet_img_verdant",
+   "civ": "tree-dwellers",
+   "desc": "A forest world of the tree-dwellers. Danger tier 10.",
+   "stat": "durability",
+   "resource": "life_seed",
+   "enemy": "pl_prairis_mob",
+   "boss": "pl_prairis_boss",
+   "npc": "brother_kei",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Prairis."
+  },
+  "galaevex": {
+   "name": "Galaevex",
+   "n": 95,
+   "tier": 10,
+   "biome": "desert",
+   "image": "planet_img_dunehold",
+   "civ": "nomad caravans",
+   "desc": "A desert world of the nomad caravans. Danger tier 10.",
+   "stat": "speed",
+   "resource": "ore_iron",
+   "enemy": "pl_galaevex_mob",
+   "boss": "pl_galaevex_boss",
+   "npc": "grek",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1,
+     "wpn_quantum_bow": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Galaevex."
+  },
+  "wyratora": {
+   "name": "Wyratora",
+   "n": 96,
+   "tier": 10,
+   "biome": "ice",
+   "image": "planet_img_crystalis",
+   "civ": "frost clans",
+   "desc": "A ice world of the frost clans. Danger tier 10.",
+   "stat": "durability",
+   "resource": "frost_gem",
+   "enemy": "pl_wyratora_mob",
+   "boss": "pl_wyratora_boss",
+   "npc": "saya",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Wyratora."
+  },
+  "ulesian": {
+   "name": "Ulesian",
+   "n": 97,
+   "tier": 10,
+   "biome": "storm",
+   "image": "planet_img_zephyr",
+   "civ": "storm riders",
+   "desc": "A storm world of the storm riders. Danger tier 10.",
+   "stat": "speed",
+   "resource": "storm_cell",
+   "enemy": "pl_ulesian_mob",
+   "boss": "pl_ulesian_boss",
+   "npc": "pim",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Ulesian."
+  },
+  "quaaelith": {
+   "name": "Quaaelith",
+   "n": 98,
+   "tier": 10,
+   "biome": "void",
+   "image": "planet_img_voidara",
+   "civ": "void monks",
+   "desc": "A void world of the void monks. Danger tier 10.",
+   "stat": "power_mastery",
+   "resource": "void_dust",
+   "enemy": "pl_quaaelith_mob",
+   "boss": "pl_quaaelith_boss",
+   "npc": "toma",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Quaaelith."
+  },
+  "lumophar": {
+   "name": "Lumophar",
+   "n": 99,
+   "tier": 10,
+   "biome": "tech",
+   "image": "planet_img_quantum",
+   "civ": "android cities",
+   "desc": "A tech world of the android cities. Danger tier 10.",
+   "stat": "intelligence",
+   "resource": "tech_chip",
+   "enemy": "pl_lumophar_mob",
+   "boss": "pl_lumophar_boss",
+   "npc": "rinn",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Lumophar."
+  },
+  "ulonara": {
+   "name": "Ulonara",
+   "n": 100,
+   "tier": 10,
+   "biome": "floating",
+   "image": "planet_img_skyreach",
+   "civ": "sky-island kingdoms",
+   "desc": "A floating world of the sky-island kingdoms. Danger tier 10.",
+   "stat": "agility",
+   "resource": "crystal_shard",
+   "enemy": "pl_ulonara_mob",
+   "boss": "pl_ulonara_boss",
+   "npc": "koba",
+   "unlock": {
+    "flag": "planets_tier_10"
+   },
+   "reward": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "secret": "Explorers whisper about a Warden ruin hidden somewhere on Ulonara."
+  },
+  "vinculum": {
+   "name": "Vinculum, the Chained Star",
+   "n": 0,
+   "tier": 0,
+   "biome": "cosmic",
+   "image": "planet_img_noctis",
+   "civ": "the Wardens",
+   "desc": "A prison-star wrapped in chains of light. Zero's darkest secret.",
+   "stat": "energy",
+   "resource": "ancient_relic",
+   "enemy": "",
+   "boss": "",
+   "npc": "brother_kei",
+   "unlock": {
+    "flag": "vinculum_found"
+   },
+   "reward": {},
+   "secret": "",
+   "special": true
+  },
+  "origin": {
+   "name": "Origin, the Hundredth Light",
+   "n": 0,
+   "tier": 0,
+   "biome": "cosmic",
+   "image": "planet_img_aurion",
+   "civ": "the Wardens",
+   "desc": "The first world. Where the Systems were born.",
+   "stat": "energy",
+   "resource": "ancient_relic",
+   "enemy": "",
+   "boss": "",
+   "npc": "brother_kei",
+   "unlock": {
+    "flag": "origin_found"
+   },
+   "reward": {},
+   "secret": "",
+   "special": true
+  }
+ },
+ "order": [
+  "emberfall",
+  "crystalis",
+  "elysium",
+  "xenora",
+  "verdant",
+  "aquara",
+  "skyreach",
+  "noctis",
+  "prismora",
+  "sylvara",
+  "mechatron",
+  "voidara",
+  "royalis",
+  "infernus",
+  "coralis",
+  "darkholm",
+  "hiddenia",
+  "floraxis",
+  "amethyra",
+  "zephyr",
+  "eclipsar",
+  "dunehold",
+  "pyrox",
+  "novatech",
+  "quantum",
+  "umbra",
+  "aetheria",
+  "ancientia",
+  "cosmora",
+  "aurion",
+  "keliven",
+  "ulamar",
+  "rhoezul",
+  "sylanara",
+  "beledris",
+  "nyxequor",
+  "coriathos",
+  "sylequor",
+  "ulaven",
+  "belothos",
+  "rhoitora",
+  "nyxidun",
+  "sylulith",
+  "draozul",
+  "draethos",
+  "talomos",
+  "veliaphar",
+  "oroouzul",
+  "jorolith",
+  "wyromar",
+  "sylumos",
+  "keloutora",
+  "taledun",
+  "quaialith",
+  "yoraevex",
+  "praiathos",
+  "velephar",
+  "kelaemos",
+  "syloumar",
+  "corumos",
+  "wyrethos",
+  "xanugard",
+  "joriazul",
+  "arouzul",
+  "fenemos",
+  "belotora",
+  "elyoven",
+  "moroumar",
+  "fenouven",
+  "rhouvex",
+  "nyxudris",
+  "lumiaquor",
+  "elyelith",
+  "elyoquor",
+  "aroulith",
+  "ixiuris",
+  "elyiazul",
+  "talaevex",
+  "wyragard",
+  "yoriaven",
+  "moriadun",
+  "galenara",
+  "oroidun",
+  "keladun",
+  "aridun",
+  "lumamar",
+  "galiavex",
+  "uluzul",
+  "talaemos",
+  "draemos",
+  "orooumos",
+  "jorevex",
+  "draaesian",
+  "prairis",
+  "galaevex",
+  "wyratora",
+  "ulesian",
+  "quaaelith",
+  "lumophar",
+  "ulonara",
+  "vinculum",
+  "origin"
+ ]
+}

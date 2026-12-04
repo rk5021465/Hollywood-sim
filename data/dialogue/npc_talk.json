@@ -741,6 +741,459 @@
      }
     ]
    }
+  ],
+  "kai": [
+   {
+    "lines": [
+     {
+      "s": "kai",
+      "e": "normal",
+      "t": "Fire beats everything. Except maybe you. Maybe."
+     }
+    ]
+   }
+  ],
+  "ren": [
+   {
+    "lines": [
+     {
+      "s": "ren",
+      "e": "normal",
+      "t": "Water finds a way. So do you, it seems."
+     }
+    ]
+   }
+  ],
+  "dante": [
+   {
+    "lines": [
+     {
+      "s": "dante",
+      "e": "normal",
+      "t": "Stone doesn't rush. Neither should you."
+     }
+    ]
+   }
+  ],
+  "sora": [
+   {
+    "lines": [
+     {
+      "s": "sora",
+      "e": "normal",
+      "t": "The wind says you've been busy, Parker."
+     }
+    ]
+   }
+  ],
+  "ken": [
+   {
+    "lines": [
+     {
+      "s": "ken",
+      "e": "normal",
+      "t": "Blink and you'll miss me."
+     }
+    ]
+   }
+  ],
+  "arin": [
+   {
+    "lines": [
+     {
+      "s": "arin",
+      "e": "normal",
+      "t": "Did you hear the one about the teleporter who was always late? …Me neither."
+     }
+    ]
+   }
+  ],
+  "yuji": [
+   {
+    "lines": [
+     {
+      "s": "yuji",
+      "e": "normal",
+      "t": "Your dad was my hero! Now you are too!"
+     }
+    ]
+   }
+  ],
+  "mira": [
+   {
+    "lines": [
+     {
+      "s": "mira",
+      "e": "normal",
+      "t": "Don't look at me like that. I'm not impressed. …Okay, slightly."
+     }
+    ]
+   }
+  ],
+  "class_teacher": [
+   {
+    "lines": [
+     {
+      "s": "class_teacher",
+      "e": "normal",
+      "t": "Homework first, heroics second, Mr. Parker."
+     }
+    ]
+   }
+  ],
+  "marcus": [
+   {
+    "lines": [
+     {
+      "s": "marcus",
+      "e": "normal",
+      "t": "Bring me star-ore and I'll build you anything."
+     }
+    ]
+   }
+  ],
+  "lena": [
+   {
+    "lines": [
+     {
+      "s": "lena",
+      "e": "normal",
+      "t": "Hold still. Your knuckles are bleeding again."
+     }
+    ]
+   },
+   {
+    "if": {
+     "era": "adult"
+    },
+    "lines": [
+     {
+      "s": "lena",
+      "e": "happy",
+      "t": "Ten years and you still forget to eat when you're worried."
+     },
+     {
+      "s": "peter",
+      "e": "happy",
+      "t": "Some things never change."
+     },
+     {
+      "s": "lena",
+      "e": "normal",
+      "t": "Some things should."
+     }
+    ]
+   }
+  ],
+  "lena_hangout": [
+   {
+    "lines": [
+     {
+      "s": "lena",
+      "e": "happy",
+      "t": "This café has the best moon tea on Nexa."
+     },
+     {
+      "s": "peter",
+      "e": "happy",
+      "t": "You've said that about four cafés."
+     },
+     {
+      "s": "lena",
+      "e": "happy",
+      "t": "And I was right every time."
+     }
+    ]
+   },
+   {
+    "if": {
+     "flag": "lena_dating"
+    },
+    "lines": [
+     {
+      "s": "lena",
+      "e": "happy",
+      "t": "Thank you for today. I needed this."
+     },
+     {
+      "s": "peter",
+      "e": "happy",
+      "t": "Me too. More than you know."
+     }
+    ]
+   }
+  ],
+  "lena_replies": [
+   {
+    "t": "Coffee later?",
+    "reply": "Only if it's moon tea.",
+    "rel": {
+     "friendship": 2
+    }
+   },
+   {
+    "t": "You were amazing today.",
+    "reply": "…You noticed?",
+    "rel": {
+     "trust": 2
+    },
+    "if": {
+     "era": "adult"
+    }
+   }
+  ],
+  "hana": [
+   {
+    "lines": [
+     {
+      "s": "hana",
+      "e": "normal",
+      "t": "Paints the heroes Nexa forgot."
+     }
+    ]
+   }
+  ],
+  "brother_kei": [
+   {
+    "lines": [
+     {
+      "s": "brother_kei",
+      "e": "normal",
+      "t": "Guards an old shrine to the First Light."
+     }
+    ]
+   }
+  ],
+  "grek": [
+   {
+    "lines": [
+     {
+      "s": "grek",
+      "e": "normal",
+      "t": "Grows food for half the labour district."
+     }
+    ]
+   }
+  ],
+  "saya": [
+   {
+    "lines": [
+     {
+      "s": "saya",
+      "e": "normal",
+      "t": "Reads omens in starlight."
+     }
+    ]
+   }
+  ],
+  "pim": [
+   {
+    "lines": [
+     {
+      "s": "pim",
+      "e": "normal",
+      "t": "Her parrot knows more secrets than she does."
+     }
+    ]
+   }
+  ],
+  "toma": [
+   {
+    "lines": [
+     {
+      "s": "toma",
+      "e": "normal",
+      "t": "Rebuilds whatever heroes break."
+     }
+    ]
+   }
+  ],
+  "rinn": [
+   {
+    "lines": [
+     {
+      "s": "rinn",
+      "e": "normal",
+      "t": "Looks up to Peter like a big brother."
+     }
+    ]
+   }
+  ],
+  "koba": [
+   {
+    "lines": [
+     {
+      "s": "koba",
+      "e": "normal",
+      "t": "Remembers Nexa before Zero."
+     }
+    ]
+   }
+  ],
+  "yuna": [
+   {
+    "lines": [
+     {
+      "s": "yuna",
+      "e": "normal",
+      "t": "Sells flowers to every hero's grave."
+     }
+    ]
+   }
+  ],
+  "suzu": [
+   {
+    "lines": [
+     {
+      "s": "suzu",
+      "e": "normal",
+      "t": "Serves the best moon tea in the city."
+     }
+    ]
+   }
+  ],
+  "mila": [
+   {
+    "lines": [
+     {
+      "s": "mila",
+      "e": "normal",
+      "t": "Keeper of forbidden archives."
+     }
+    ]
+   }
+  ],
+  "tobin": [
+   {
+    "lines": [
+     {
+      "s": "tobin",
+      "e": "normal",
+      "t": "Fastest legs in the district, no power needed."
+     }
+    ]
+   }
+  ],
+  "orin": [
+   {
+    "lines": [
+     {
+      "s": "orin",
+      "e": "normal",
+      "t": "Forges weapons for heroes and villains alike."
+     }
+    ]
+   }
+  ],
+  "amira": [
+   {
+    "lines": [
+     {
+      "s": "amira",
+      "e": "normal",
+      "t": "Trades with travellers from other worlds."
+     }
+    ]
+   }
+  ],
+  "fenn": [
+   {
+    "lines": [
+     {
+      "s": "fenn",
+      "e": "normal",
+      "t": "Knows every ship that lands on Nexa."
+     }
+    ]
+   }
+  ],
+  "dario": [
+   {
+    "lines": [
+     {
+      "s": "dario",
+      "e": "normal",
+      "t": "Marcus's rival and best friend."
+     }
+    ]
+   }
+  ],
+  "sol": [
+   {
+    "lines": [
+     {
+      "s": "sol",
+      "e": "normal",
+      "t": "His skewers are legendary across three planets."
+     }
+    ]
+   }
+  ],
+  "vera": [
+   {
+    "lines": [
+     {
+      "s": "vera",
+      "e": "normal",
+      "t": "Her orb shows futures she won't speak aloud."
+     }
+    ]
+   }
+  ],
+  "haro": [
+   {
+    "lines": [
+     {
+      "s": "haro",
+      "e": "normal",
+      "t": "Designs Nexa's planetary barrier."
+     }
+    ]
+   }
+  ],
+  "pippa": [
+   {
+    "lines": [
+     {
+      "s": "pippa",
+      "e": "normal",
+      "t": "Bakes bread for the restoration clinics."
+     }
+    ]
+   }
+  ],
+  "joro": [
+   {
+    "lines": [
+     {
+      "s": "joro",
+      "e": "normal",
+      "t": "Digs for star-ore in planetary mines."
+     }
+    ]
+   }
+  ],
+  "lys": [
+   {
+    "lines": [
+     {
+      "s": "lys",
+      "e": "normal",
+      "t": "Grows flowers from a dozen worlds."
+     }
+    ]
+   }
+  ],
+  "tea_master": [
+   {
+    "lines": [
+     {
+      "s": "tea_master",
+      "e": "normal",
+      "t": "Travels between planets with a portable tea stall."
+     }
+    ]
+   }
   ]
  }
 }

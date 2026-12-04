@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c96",
+   "title": "John and Mei",
+   "bg": "home_living",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 96\nJohn and Mei"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "John's sister Mei joins the academy. Her power is music made visible."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c96"
+    }
+   ],
+   "next": "c97",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c95"
+   },
+   "hint": "Congratulate Bruce"
+  }
+ ]
+}

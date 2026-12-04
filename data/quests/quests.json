@@ -1109,6 +1109,6339 @@
     "event": "visit:hero_hq",
     "chance": 1.0
    }
+  },
+  "planet_hunt_emberfall": {
+   "type": "side",
+   "name": "Emberfall: Clear the Wilds",
+   "desc": "Defeat 3 Emberfall Magma Hound.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_emberfall_mob",
+     "target": 3,
+     "text": "Defeat Emberfall Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_emberfall"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_emberfall": {
+   "type": "special",
+   "name": "Emberfall: Defeat Magmor",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Emberfall.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_emberfall_boss",
+     "target": 1,
+     "text": "Defeat Magmor"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "ember_core": 4
+    },
+    "card_random": "uncommon"
+   },
+   "trigger": {
+    "event": "visit:pl_emberfall"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_crystalis": {
+   "type": "side",
+   "name": "Crystalis: Clear the Wilds",
+   "desc": "Defeat 3 Crystalis Frost Wraith.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_crystalis_mob",
+     "target": 3,
+     "text": "Defeat Crystalis Frost Wraith"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "frost_gem": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_crystalis"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_crystalis": {
+   "type": "special",
+   "name": "Crystalis: Defeat Glacia, the Frozen Queen",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Crystalis.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_crystalis_boss",
+     "target": 1,
+     "text": "Defeat Glacia, the Frozen Queen"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "frost_gem": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_crystalis"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_elysium": {
+   "type": "side",
+   "name": "Elysium: Clear the Wilds",
+   "desc": "Defeat 3 Elysium Rogue Knight.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_elysium_mob",
+     "target": 3,
+     "text": "Defeat Elysium Rogue Knight"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elysium"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_elysium": {
+   "type": "special",
+   "name": "Elysium: Defeat Empress Seraphina",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Elysium.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_elysium_boss",
+     "target": 1,
+     "text": "Defeat Empress Seraphina"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "ore_star": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elysium"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_xenora": {
+   "type": "side",
+   "name": "Xenora: Clear the Wilds",
+   "desc": "Defeat 3 Xenora Jungle Brute.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_xenora_mob",
+     "target": 3,
+     "text": "Defeat Xenora Jungle Brute"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_xenora"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_xenora": {
+   "type": "special",
+   "name": "Xenora: Defeat Plague Doctor Vane",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Xenora.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_xenora_boss",
+     "target": 1,
+     "text": "Defeat Plague Doctor Vane"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_xenora"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_verdant": {
+   "type": "side",
+   "name": "Verdant: Clear the Wilds",
+   "desc": "Defeat 3 Verdant Thornback.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_verdant_mob",
+     "target": 3,
+     "text": "Defeat Verdant Thornback"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_verdant"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_verdant": {
+   "type": "special",
+   "name": "Verdant: Defeat Overseer Verdant",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Verdant.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_verdant_boss",
+     "target": 1,
+     "text": "Defeat Overseer Verdant"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4,
+     "wpn_steel_katana": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_verdant"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_aquara": {
+   "type": "side",
+   "name": "Aquara: Clear the Wilds",
+   "desc": "Defeat 3 Aquara Abyssal Eel.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_aquara_mob",
+     "target": 3,
+     "text": "Defeat Aquara Abyssal Eel"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aquara"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_aquara": {
+   "type": "special",
+   "name": "Aquara: Defeat Devourer Aquara",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Aquara.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_aquara_boss",
+     "target": 1,
+     "text": "Defeat Devourer Aquara"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4
+    },
+    "card_random": "uncommon"
+   },
+   "trigger": {
+    "event": "visit:pl_aquara"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_skyreach": {
+   "type": "side",
+   "name": "Skyreach: Clear the Wilds",
+   "desc": "Defeat 3 Skyreach Sky Manta.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_skyreach_mob",
+     "target": 3,
+     "text": "Defeat Skyreach Sky Manta"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_skyreach"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_skyreach": {
+   "type": "special",
+   "name": "Skyreach: Defeat Sky Pirate Jax",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Skyreach.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_skyreach_boss",
+     "target": 1,
+     "text": "Defeat Sky Pirate Jax"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "crystal_shard": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_skyreach"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_noctis": {
+   "type": "side",
+   "name": "Noctis: Clear the Wilds",
+   "desc": "Defeat 3 Noctis Shade Stalker.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_noctis_mob",
+     "target": 3,
+     "text": "Defeat Noctis Shade Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "shadow_essence": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_noctis"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_noctis": {
+   "type": "special",
+   "name": "Noctis: Defeat Hexa",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Noctis.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_noctis_boss",
+     "target": 1,
+     "text": "Defeat Hexa"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "shadow_essence": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_noctis"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_prismora": {
+   "type": "side",
+   "name": "Prismora: Clear the Wilds",
+   "desc": "Defeat 3 Prismora Prism Stalker.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_prismora_mob",
+     "target": 3,
+     "text": "Defeat Prismora Prism Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_prismora"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_prismora": {
+   "type": "special",
+   "name": "Prismora: Defeat Behemoth Prismora",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Prismora.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_prismora_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Prismora"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "crystal_shard": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_prismora"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_sylvara": {
+   "type": "side",
+   "name": "Sylvara: Clear the Wilds",
+   "desc": "Defeat 3 Sylvara Thornback.",
+   "difficulty": "D",
+   "objectives": [
+    {
+     "event": "win:pl_sylvara_mob",
+     "target": 3,
+     "text": "Defeat Sylvara Thornback"
+    }
+   ],
+   "rewards": {
+    "exp": 300,
+    "coins": 500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylvara"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_sylvara": {
+   "type": "special",
+   "name": "Sylvara: Defeat Monarch Sylvara",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Sylvara.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_sylvara_boss",
+     "target": 1,
+     "text": "Defeat Monarch Sylvara"
+    }
+   ],
+   "rewards": {
+    "exp": 800,
+    "coins": 1500,
+    "items": {
+     "life_seed": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylvara"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_mechatron": {
+   "type": "side",
+   "name": "Mechatron: Clear the Wilds",
+   "desc": "Defeat 3 Mechatron Rogue Drone.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_mechatron_mob",
+     "target": 3,
+     "text": "Defeat Mechatron Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_mechatron"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_mechatron": {
+   "type": "special",
+   "name": "Mechatron: Defeat Overlord Nexus",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Mechatron.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_mechatron_boss",
+     "target": 1,
+     "text": "Defeat Overlord Nexus"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "tech_chip": 4
+    },
+    "card_random": "rare"
+   },
+   "trigger": {
+    "event": "visit:pl_mechatron"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_voidara": {
+   "type": "side",
+   "name": "Voidara: Clear the Wilds",
+   "desc": "Defeat 3 Voidara Void Phantom.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_voidara_mob",
+     "target": 3,
+     "text": "Defeat Voidara Void Phantom"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "void_dust": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_voidara"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_voidara": {
+   "type": "special",
+   "name": "Voidara: Defeat Captain Void",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Voidara.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_voidara_boss",
+     "target": 1,
+     "text": "Defeat Captain Void"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "void_dust": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_voidara"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_royalis": {
+   "type": "side",
+   "name": "Royalis: Clear the Wilds",
+   "desc": "Defeat 3 Royalis Rogue Knight.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_royalis_mob",
+     "target": 3,
+     "text": "Defeat Royalis Rogue Knight"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_royalis"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_royalis": {
+   "type": "special",
+   "name": "Royalis: Defeat Sorceress Nyxara",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Royalis.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_royalis_boss",
+     "target": 1,
+     "text": "Defeat Sorceress Nyxara"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "ore_star": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_royalis"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_infernus": {
+   "type": "side",
+   "name": "Infernus: Clear the Wilds",
+   "desc": "Defeat 3 Infernus Magma Hound.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_infernus_mob",
+     "target": 3,
+     "text": "Defeat Infernus Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_infernus"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_infernus": {
+   "type": "special",
+   "name": "Infernus: Defeat Demon Lord Ragnar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Infernus.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_infernus_boss",
+     "target": 1,
+     "text": "Defeat Demon Lord Ragnar"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "ember_core": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_infernus"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_coralis": {
+   "type": "side",
+   "name": "Coralis: Clear the Wilds",
+   "desc": "Defeat 3 Coralis Abyssal Eel.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_coralis_mob",
+     "target": 3,
+     "text": "Defeat Coralis Abyssal Eel"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_coralis"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_coralis": {
+   "type": "special",
+   "name": "Coralis: Defeat Hydron",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Coralis.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_coralis_boss",
+     "target": 1,
+     "text": "Defeat Hydron"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "life_seed": 4,
+     "wpn_shadow_dagger": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_coralis"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_darkholm": {
+   "type": "side",
+   "name": "Darkholm: Clear the Wilds",
+   "desc": "Defeat 3 Darkholm Shade Stalker.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_darkholm_mob",
+     "target": 3,
+     "text": "Defeat Darkholm Shade Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "shadow_essence": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_darkholm"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_darkholm": {
+   "type": "special",
+   "name": "Darkholm: Defeat Mordis the Necromancer",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Darkholm.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_darkholm_boss",
+     "target": 1,
+     "text": "Defeat Mordis the Necromancer"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "shadow_essence": 4
+    },
+    "card_random": "rare"
+   },
+   "trigger": {
+    "event": "visit:pl_darkholm"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_hiddenia": {
+   "type": "side",
+   "name": "Hiddenia: Clear the Wilds",
+   "desc": "Defeat 3 Hiddenia Ruin Golem.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_hiddenia_mob",
+     "target": 3,
+     "text": "Defeat Hiddenia Ruin Golem"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "ancient_relic": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_hiddenia"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_hiddenia": {
+   "type": "special",
+   "name": "Hiddenia: Defeat Sentinel Hiddenia",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Hiddenia.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_hiddenia_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Hiddenia"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {}
+   },
+   "trigger": {
+    "event": "visit:pl_hiddenia"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_floraxis": {
+   "type": "side",
+   "name": "Floraxis: Clear the Wilds",
+   "desc": "Defeat 3 Floraxis Jungle Brute.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_floraxis_mob",
+     "target": 3,
+     "text": "Defeat Floraxis Jungle Brute"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_floraxis"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_floraxis": {
+   "type": "special",
+   "name": "Floraxis: Defeat Archon Floraxis",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Floraxis.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_floraxis_boss",
+     "target": 1,
+     "text": "Defeat Archon Floraxis"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "life_seed": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_floraxis"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_amethyra": {
+   "type": "side",
+   "name": "Amethyra: Clear the Wilds",
+   "desc": "Defeat 3 Amethyra Prism Stalker.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_amethyra_mob",
+     "target": 3,
+     "text": "Defeat Amethyra Prism Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_amethyra"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_amethyra": {
+   "type": "special",
+   "name": "Amethyra: Defeat Behemoth Amethyra",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Amethyra.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_amethyra_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Amethyra"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "crystal_shard": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_amethyra"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_zephyr": {
+   "type": "side",
+   "name": "Zephyr: Clear the Wilds",
+   "desc": "Defeat 3 Zephyr Storm Harpy.",
+   "difficulty": "C",
+   "objectives": [
+    {
+     "event": "win:pl_zephyr_mob",
+     "target": 3,
+     "text": "Defeat Zephyr Storm Harpy"
+    }
+   ],
+   "rewards": {
+    "exp": 848,
+    "coins": 1000,
+    "items": {
+     "storm_cell": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_zephyr"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_zephyr": {
+   "type": "special",
+   "name": "Zephyr: Defeat Monarch Zephyr",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Zephyr.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_zephyr_boss",
+     "target": 1,
+     "text": "Defeat Monarch Zephyr"
+    }
+   ],
+   "rewards": {
+    "exp": 2262,
+    "coins": 3000,
+    "items": {
+     "storm_cell": 4
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_zephyr"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_eclipsar": {
+   "type": "side",
+   "name": "Eclipsar: Clear the Wilds",
+   "desc": "Defeat 3 Eclipsar Void Phantom.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_eclipsar_mob",
+     "target": 3,
+     "text": "Defeat Eclipsar Void Phantom"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "void_dust": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_eclipsar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_eclipsar": {
+   "type": "special",
+   "name": "Eclipsar: Defeat Goddess Eclipse",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Eclipsar.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_eclipsar_boss",
+     "target": 1,
+     "text": "Defeat Goddess Eclipse"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "rare"
+   },
+   "trigger": {
+    "event": "visit:pl_eclipsar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_dunehold": {
+   "type": "side",
+   "name": "Dunehold: Clear the Wilds",
+   "desc": "Defeat 3 Dunehold Dune Scorpion.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_dunehold_mob",
+     "target": 3,
+     "text": "Defeat Dunehold Dune Scorpion"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "ore_iron": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_dunehold"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_dunehold": {
+   "type": "special",
+   "name": "Dunehold: Defeat King Zorgath",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Dunehold.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_dunehold_boss",
+     "target": 1,
+     "text": "Defeat King Zorgath"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_dunehold"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_pyrox": {
+   "type": "side",
+   "name": "Pyrox: Clear the Wilds",
+   "desc": "Defeat 3 Pyrox Magma Hound.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_pyrox_mob",
+     "target": 3,
+     "text": "Defeat Pyrox Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_pyrox"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_pyrox": {
+   "type": "special",
+   "name": "Pyrox: Defeat Warlord Brutus",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Pyrox.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_pyrox_boss",
+     "target": 1,
+     "text": "Defeat Warlord Brutus"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_pyrox"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_novatech": {
+   "type": "side",
+   "name": "Novatech: Clear the Wilds",
+   "desc": "Defeat 3 Novatech Rogue Drone.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_novatech_mob",
+     "target": 3,
+     "text": "Defeat Novatech Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_novatech"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_novatech": {
+   "type": "special",
+   "name": "Novatech: Defeat Dr. Malevolt",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Novatech.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_novatech_boss",
+     "target": 1,
+     "text": "Defeat Dr. Malevolt"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_novatech"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_quantum": {
+   "type": "side",
+   "name": "Quantum: Clear the Wilds",
+   "desc": "Defeat 3 Quantum Rogue Drone.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_quantum_mob",
+     "target": 3,
+     "text": "Defeat Quantum Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_quantum"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_quantum": {
+   "type": "special",
+   "name": "Quantum: Defeat Goliath",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Quantum.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_quantum_boss",
+     "target": 1,
+     "text": "Defeat Goliath"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1,
+     "wpn_ember_blade": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_quantum"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_umbra": {
+   "type": "side",
+   "name": "Umbra: Clear the Wilds",
+   "desc": "Defeat 3 Umbra Shade Stalker.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_umbra_mob",
+     "target": 3,
+     "text": "Defeat Umbra Shade Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "shadow_essence": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_umbra"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_umbra": {
+   "type": "special",
+   "name": "Umbra: Defeat Riftmaw, the Dimension Render",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Umbra.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_umbra_boss",
+     "target": 1,
+     "text": "Defeat Riftmaw, the Dimension Render"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "rare"
+   },
+   "trigger": {
+    "event": "visit:pl_umbra"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_aetheria": {
+   "type": "side",
+   "name": "Aetheria: Clear the Wilds",
+   "desc": "Defeat 3 Aetheria Sky Manta.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_aetheria_mob",
+     "target": 3,
+     "text": "Defeat Aetheria Sky Manta"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aetheria"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_aetheria": {
+   "type": "special",
+   "name": "Aetheria: Defeat Astra, the Corrupted Hero",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Aetheria.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_aetheria_boss",
+     "target": 1,
+     "text": "Defeat Astra, the Corrupted Hero"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aetheria"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_ancientia": {
+   "type": "side",
+   "name": "Ancientia: Clear the Wilds",
+   "desc": "Defeat 3 Ancientia Ruin Golem.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_ancientia_mob",
+     "target": 3,
+     "text": "Defeat Ancientia Ruin Golem"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "ancient_relic": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ancientia"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_ancientia": {
+   "type": "special",
+   "name": "Ancientia: Defeat Archon Ancientia",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Ancientia.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_ancientia_boss",
+     "target": 1,
+     "text": "Defeat Archon Ancientia"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ancientia"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_cosmora": {
+   "type": "side",
+   "name": "Cosmora: Clear the Wilds",
+   "desc": "Defeat 3 Cosmora Star Leech.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_cosmora_mob",
+     "target": 3,
+     "text": "Defeat Cosmora Star Leech"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_cosmora"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_cosmora": {
+   "type": "special",
+   "name": "Cosmora: Defeat Secret Chief Orion",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Cosmora.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_cosmora_boss",
+     "target": 1,
+     "text": "Defeat Secret Chief Orion"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_cosmora"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_aurion": {
+   "type": "side",
+   "name": "Aurion: Clear the Wilds",
+   "desc": "Defeat 3 Aurion Star Leech.",
+   "difficulty": "B",
+   "objectives": [
+    {
+     "event": "win:pl_aurion_mob",
+     "target": 3,
+     "text": "Defeat Aurion Star Leech"
+    }
+   ],
+   "rewards": {
+    "exp": 1558,
+    "coins": 1500,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aurion"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_aurion": {
+   "type": "special",
+   "name": "Aurion: Defeat Monarch Aurion",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Aurion.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_aurion_boss",
+     "target": 1,
+     "text": "Defeat Monarch Aurion"
+    }
+   ],
+   "rewards": {
+    "exp": 4156,
+    "coins": 4500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aurion"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_keliven": {
+   "type": "side",
+   "name": "Keliven: Clear the Wilds",
+   "desc": "Defeat 3 Keliven Prism Stalker.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_keliven_mob",
+     "target": 3,
+     "text": "Defeat Keliven Prism Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_keliven"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_keliven": {
+   "type": "special",
+   "name": "Keliven: Defeat Tyrant Keliven",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Keliven.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_keliven_boss",
+     "target": 1,
+     "text": "Defeat Tyrant Keliven"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "epic"
+   },
+   "trigger": {
+    "event": "visit:pl_keliven"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_ulamar": {
+   "type": "side",
+   "name": "Ulamar: Clear the Wilds",
+   "desc": "Defeat 3 Ulamar Magma Hound.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_ulamar_mob",
+     "target": 3,
+     "text": "Defeat Ulamar Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulamar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_ulamar": {
+   "type": "special",
+   "name": "Ulamar: Defeat Warden Ulamar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Ulamar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ulamar_boss",
+     "target": 1,
+     "text": "Defeat Warden Ulamar"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulamar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_rhoezul": {
+   "type": "side",
+   "name": "Rhoezul: Clear the Wilds",
+   "desc": "Defeat 3 Rhoezul Abyssal Eel.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_rhoezul_mob",
+     "target": 3,
+     "text": "Defeat Rhoezul Abyssal Eel"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_rhoezul"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_rhoezul": {
+   "type": "special",
+   "name": "Rhoezul: Defeat Colossus Rhoezul",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Rhoezul.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_rhoezul_boss",
+     "target": 1,
+     "text": "Defeat Colossus Rhoezul"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_rhoezul"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_sylanara": {
+   "type": "side",
+   "name": "Sylanara: Clear the Wilds",
+   "desc": "Defeat 3 Sylanara Thornback.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_sylanara_mob",
+     "target": 3,
+     "text": "Defeat Sylanara Thornback"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylanara"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_sylanara": {
+   "type": "special",
+   "name": "Sylanara: Defeat Matriarch Sylanara",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Sylanara.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_sylanara_boss",
+     "target": 1,
+     "text": "Defeat Matriarch Sylanara"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylanara"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_beledris": {
+   "type": "side",
+   "name": "Beledris: Clear the Wilds",
+   "desc": "Defeat 3 Beledris Dune Scorpion.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_beledris_mob",
+     "target": 3,
+     "text": "Defeat Beledris Dune Scorpion"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "ore_iron": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_beledris"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_beledris": {
+   "type": "special",
+   "name": "Beledris: Defeat Overseer Beledris",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Beledris.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_beledris_boss",
+     "target": 1,
+     "text": "Defeat Overseer Beledris"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1,
+     "wpn_frost_glaive": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_beledris"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_nyxequor": {
+   "type": "side",
+   "name": "Nyxequor: Clear the Wilds",
+   "desc": "Defeat 3 Nyxequor Frost Wraith.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_nyxequor_mob",
+     "target": 3,
+     "text": "Defeat Nyxequor Frost Wraith"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "frost_gem": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_nyxequor"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_nyxequor": {
+   "type": "special",
+   "name": "Nyxequor: Defeat Devourer Nyxequor",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Nyxequor.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_nyxequor_boss",
+     "target": 1,
+     "text": "Defeat Devourer Nyxequor"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "epic"
+   },
+   "trigger": {
+    "event": "visit:pl_nyxequor"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_coriathos": {
+   "type": "side",
+   "name": "Coriathos: Clear the Wilds",
+   "desc": "Defeat 3 Coriathos Storm Harpy.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_coriathos_mob",
+     "target": 3,
+     "text": "Defeat Coriathos Storm Harpy"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "storm_cell": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_coriathos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_coriathos": {
+   "type": "special",
+   "name": "Coriathos: Defeat Sentinel Coriathos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Coriathos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_coriathos_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Coriathos"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_coriathos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_sylequor": {
+   "type": "side",
+   "name": "Sylequor: Clear the Wilds",
+   "desc": "Defeat 3 Sylequor Void Phantom.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_sylequor_mob",
+     "target": 3,
+     "text": "Defeat Sylequor Void Phantom"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "void_dust": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylequor"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_sylequor": {
+   "type": "special",
+   "name": "Sylequor: Defeat Archon Sylequor",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Sylequor.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_sylequor_boss",
+     "target": 1,
+     "text": "Defeat Archon Sylequor"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylequor"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_ulaven": {
+   "type": "side",
+   "name": "Ulaven: Clear the Wilds",
+   "desc": "Defeat 3 Ulaven Rogue Drone.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_ulaven_mob",
+     "target": 3,
+     "text": "Defeat Ulaven Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulaven"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_ulaven": {
+   "type": "special",
+   "name": "Ulaven: Defeat Behemoth Ulaven",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Ulaven.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ulaven_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Ulaven"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulaven"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_belothos": {
+   "type": "side",
+   "name": "Belothos: Clear the Wilds",
+   "desc": "Defeat 3 Belothos Sky Manta.",
+   "difficulty": "A",
+   "objectives": [
+    {
+     "event": "win:pl_belothos_mob",
+     "target": 3,
+     "text": "Defeat Belothos Sky Manta"
+    }
+   ],
+   "rewards": {
+    "exp": 2400,
+    "coins": 2000,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_belothos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_belothos": {
+   "type": "special",
+   "name": "Belothos: Defeat Monarch Belothos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Belothos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_belothos_boss",
+     "target": 1,
+     "text": "Defeat Monarch Belothos"
+    }
+   ],
+   "rewards": {
+    "exp": 6400,
+    "coins": 6000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_belothos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_rhoitora": {
+   "type": "side",
+   "name": "Rhoitora: Clear the Wilds",
+   "desc": "Defeat 3 Rhoitora Ruin Golem.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_rhoitora_mob",
+     "target": 3,
+     "text": "Defeat Rhoitora Ruin Golem"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "ancient_relic": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_rhoitora"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_rhoitora": {
+   "type": "special",
+   "name": "Rhoitora: Defeat Tyrant Rhoitora",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Rhoitora.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_rhoitora_boss",
+     "target": 1,
+     "text": "Defeat Tyrant Rhoitora"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ancient_relic": 1
+    },
+    "card_random": "legendary"
+   },
+   "trigger": {
+    "event": "visit:pl_rhoitora"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_nyxidun": {
+   "type": "side",
+   "name": "Nyxidun: Clear the Wilds",
+   "desc": "Defeat 3 Nyxidun Star Leech.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_nyxidun_mob",
+     "target": 3,
+     "text": "Defeat Nyxidun Star Leech"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_nyxidun"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_nyxidun": {
+   "type": "special",
+   "name": "Nyxidun: Defeat Warden Nyxidun",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Nyxidun.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_nyxidun_boss",
+     "target": 1,
+     "text": "Defeat Warden Nyxidun"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_nyxidun"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_sylulith": {
+   "type": "side",
+   "name": "Sylulith: Clear the Wilds",
+   "desc": "Defeat 3 Sylulith Jungle Brute.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_sylulith_mob",
+     "target": 3,
+     "text": "Defeat Sylulith Jungle Brute"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylulith"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_sylulith": {
+   "type": "special",
+   "name": "Sylulith: Defeat Colossus Sylulith",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Sylulith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_sylulith_boss",
+     "target": 1,
+     "text": "Defeat Colossus Sylulith"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylulith"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_draozul": {
+   "type": "side",
+   "name": "Draozul: Clear the Wilds",
+   "desc": "Defeat 3 Draozul Shade Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draozul_mob",
+     "target": 3,
+     "text": "Defeat Draozul Shade Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "shadow_essence": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draozul"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_draozul": {
+   "type": "special",
+   "name": "Draozul: Defeat Matriarch Draozul",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Draozul.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draozul_boss",
+     "target": 1,
+     "text": "Defeat Matriarch Draozul"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draozul"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_draethos": {
+   "type": "side",
+   "name": "Draethos: Clear the Wilds",
+   "desc": "Defeat 3 Draethos Rogue Knight.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draethos_mob",
+     "target": 3,
+     "text": "Defeat Draethos Rogue Knight"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draethos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_draethos": {
+   "type": "special",
+   "name": "Draethos: Defeat Overseer Draethos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Draethos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draethos_boss",
+     "target": 1,
+     "text": "Defeat Overseer Draethos"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1,
+     "wpn_plasma_pistol": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draethos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_talomos": {
+   "type": "side",
+   "name": "Talomos: Clear the Wilds",
+   "desc": "Defeat 3 Talomos Prism Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_talomos_mob",
+     "target": 3,
+     "text": "Defeat Talomos Prism Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_talomos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_talomos": {
+   "type": "special",
+   "name": "Talomos: Defeat Devourer Talomos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Talomos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_talomos_boss",
+     "target": 1,
+     "text": "Defeat Devourer Talomos"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "legendary"
+   },
+   "trigger": {
+    "event": "visit:pl_talomos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_veliaphar": {
+   "type": "side",
+   "name": "Veliaphar: Clear the Wilds",
+   "desc": "Defeat 3 Veliaphar Magma Hound.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_veliaphar_mob",
+     "target": 3,
+     "text": "Defeat Veliaphar Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_veliaphar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_veliaphar": {
+   "type": "special",
+   "name": "Veliaphar: Defeat Sentinel Veliaphar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Veliaphar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_veliaphar_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Veliaphar"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_veliaphar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_oroouzul": {
+   "type": "side",
+   "name": "Oroouzul: Clear the Wilds",
+   "desc": "Defeat 3 Oroouzul Abyssal Eel.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_oroouzul_mob",
+     "target": 3,
+     "text": "Defeat Oroouzul Abyssal Eel"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_oroouzul"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_oroouzul": {
+   "type": "special",
+   "name": "Oroouzul: Defeat Archon Oroouzul",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Oroouzul.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_oroouzul_boss",
+     "target": 1,
+     "text": "Defeat Archon Oroouzul"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_oroouzul"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_jorolith": {
+   "type": "side",
+   "name": "Jorolith: Clear the Wilds",
+   "desc": "Defeat 3 Jorolith Thornback.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_jorolith_mob",
+     "target": 3,
+     "text": "Defeat Jorolith Thornback"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_jorolith"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_jorolith": {
+   "type": "special",
+   "name": "Jorolith: Defeat Behemoth Jorolith",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Jorolith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_jorolith_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Jorolith"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_jorolith"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_wyromar": {
+   "type": "side",
+   "name": "Wyromar: Clear the Wilds",
+   "desc": "Defeat 3 Wyromar Dune Scorpion.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyromar_mob",
+     "target": 3,
+     "text": "Defeat Wyromar Dune Scorpion"
+    }
+   ],
+   "rewards": {
+    "exp": 3354,
+    "coins": 2500,
+    "items": {
+     "ore_iron": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyromar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_wyromar": {
+   "type": "special",
+   "name": "Wyromar: Defeat Monarch Wyromar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Wyromar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyromar_boss",
+     "target": 1,
+     "text": "Defeat Monarch Wyromar"
+    }
+   ],
+   "rewards": {
+    "exp": 8944,
+    "coins": 7500,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyromar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_sylumos": {
+   "type": "side",
+   "name": "Sylumos: Clear the Wilds",
+   "desc": "Defeat 3 Sylumos Frost Wraith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_sylumos_mob",
+     "target": 3,
+     "text": "Defeat Sylumos Frost Wraith"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "frost_gem": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_sylumos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_sylumos": {
+   "type": "special",
+   "name": "Sylumos: Defeat Tyrant Sylumos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Sylumos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_sylumos_boss",
+     "target": 1,
+     "text": "Defeat Tyrant Sylumos"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    },
+    "card_random": "mythical"
+   },
+   "trigger": {
+    "event": "visit:pl_sylumos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_keloutora": {
+   "type": "side",
+   "name": "Keloutora: Clear the Wilds",
+   "desc": "Defeat 3 Keloutora Storm Harpy.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_keloutora_mob",
+     "target": 3,
+     "text": "Defeat Keloutora Storm Harpy"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "storm_cell": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_keloutora"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_keloutora": {
+   "type": "special",
+   "name": "Keloutora: Defeat Warden Keloutora",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Keloutora.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_keloutora_boss",
+     "target": 1,
+     "text": "Defeat Warden Keloutora"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_keloutora"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_taledun": {
+   "type": "side",
+   "name": "Taledun: Clear the Wilds",
+   "desc": "Defeat 3 Taledun Void Phantom.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_taledun_mob",
+     "target": 3,
+     "text": "Defeat Taledun Void Phantom"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "void_dust": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_taledun"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_taledun": {
+   "type": "special",
+   "name": "Taledun: Defeat Colossus Taledun",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Taledun.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_taledun_boss",
+     "target": 1,
+     "text": "Defeat Colossus Taledun"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_taledun"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_quaialith": {
+   "type": "side",
+   "name": "Quaialith: Clear the Wilds",
+   "desc": "Defeat 3 Quaialith Rogue Drone.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_quaialith_mob",
+     "target": 3,
+     "text": "Defeat Quaialith Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_quaialith"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_quaialith": {
+   "type": "special",
+   "name": "Quaialith: Defeat Matriarch Quaialith",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Quaialith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_quaialith_boss",
+     "target": 1,
+     "text": "Defeat Matriarch Quaialith"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_quaialith"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_yoraevex": {
+   "type": "side",
+   "name": "Yoraevex: Clear the Wilds",
+   "desc": "Defeat 3 Yoraevex Sky Manta.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_yoraevex_mob",
+     "target": 3,
+     "text": "Defeat Yoraevex Sky Manta"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_yoraevex"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_yoraevex": {
+   "type": "special",
+   "name": "Yoraevex: Defeat Overseer Yoraevex",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Yoraevex.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_yoraevex_boss",
+     "target": 1,
+     "text": "Defeat Overseer Yoraevex"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1,
+     "wpn_gravity_hammer": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_yoraevex"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_praiathos": {
+   "type": "side",
+   "name": "Praiathos: Clear the Wilds",
+   "desc": "Defeat 3 Praiathos Ruin Golem.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_praiathos_mob",
+     "target": 3,
+     "text": "Defeat Praiathos Ruin Golem"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "ancient_relic": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_praiathos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_praiathos": {
+   "type": "special",
+   "name": "Praiathos: Defeat Devourer Praiathos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Praiathos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_praiathos_boss",
+     "target": 1,
+     "text": "Defeat Devourer Praiathos"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "ancient_relic": 1
+    },
+    "card_random": "mythical"
+   },
+   "trigger": {
+    "event": "visit:pl_praiathos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_velephar": {
+   "type": "side",
+   "name": "Velephar: Clear the Wilds",
+   "desc": "Defeat 3 Velephar Star Leech.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_velephar_mob",
+     "target": 3,
+     "text": "Defeat Velephar Star Leech"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_velephar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_velephar": {
+   "type": "special",
+   "name": "Velephar: Defeat Sentinel Velephar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Velephar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_velephar_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Velephar"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_velephar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_kelaemos": {
+   "type": "side",
+   "name": "Kelaemos: Clear the Wilds",
+   "desc": "Defeat 3 Kelaemos Jungle Brute.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_kelaemos_mob",
+     "target": 3,
+     "text": "Defeat Kelaemos Jungle Brute"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_kelaemos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_kelaemos": {
+   "type": "special",
+   "name": "Kelaemos: Defeat Archon Kelaemos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Kelaemos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_kelaemos_boss",
+     "target": 1,
+     "text": "Defeat Archon Kelaemos"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_kelaemos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_syloumar": {
+   "type": "side",
+   "name": "Syloumar: Clear the Wilds",
+   "desc": "Defeat 3 Syloumar Shade Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_syloumar_mob",
+     "target": 3,
+     "text": "Defeat Syloumar Shade Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "shadow_essence": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_syloumar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_syloumar": {
+   "type": "special",
+   "name": "Syloumar: Defeat Behemoth Syloumar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Syloumar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_syloumar_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Syloumar"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_syloumar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_corumos": {
+   "type": "side",
+   "name": "Corumos: Clear the Wilds",
+   "desc": "Defeat 3 Corumos Rogue Knight.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_corumos_mob",
+     "target": 3,
+     "text": "Defeat Corumos Rogue Knight"
+    }
+   ],
+   "rewards": {
+    "exp": 4409,
+    "coins": 3000,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_corumos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_corumos": {
+   "type": "special",
+   "name": "Corumos: Defeat Monarch Corumos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Corumos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_corumos_boss",
+     "target": 1,
+     "text": "Defeat Monarch Corumos"
+    }
+   ],
+   "rewards": {
+    "exp": 11757,
+    "coins": 9000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_corumos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_wyrethos": {
+   "type": "side",
+   "name": "Wyrethos: Clear the Wilds",
+   "desc": "Defeat 3 Wyrethos Prism Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyrethos_mob",
+     "target": 3,
+     "text": "Defeat Wyrethos Prism Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyrethos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_wyrethos": {
+   "type": "special",
+   "name": "Wyrethos: Defeat Tyrant Wyrethos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Wyrethos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyrethos_boss",
+     "target": 1,
+     "text": "Defeat Tyrant Wyrethos"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyrethos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_xanugard": {
+   "type": "side",
+   "name": "Xanugard: Clear the Wilds",
+   "desc": "Defeat 3 Xanugard Magma Hound.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_xanugard_mob",
+     "target": 3,
+     "text": "Defeat Xanugard Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_xanugard"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_xanugard": {
+   "type": "special",
+   "name": "Xanugard: Defeat Warden Xanugard",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Xanugard.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_xanugard_boss",
+     "target": 1,
+     "text": "Defeat Warden Xanugard"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_xanugard"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_joriazul": {
+   "type": "side",
+   "name": "Joriazul: Clear the Wilds",
+   "desc": "Defeat 3 Joriazul Abyssal Eel.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_joriazul_mob",
+     "target": 3,
+     "text": "Defeat Joriazul Abyssal Eel"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_joriazul"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_joriazul": {
+   "type": "special",
+   "name": "Joriazul: Defeat Colossus Joriazul",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Joriazul.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_joriazul_boss",
+     "target": 1,
+     "text": "Defeat Colossus Joriazul"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_joriazul"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_arouzul": {
+   "type": "side",
+   "name": "Arouzul: Clear the Wilds",
+   "desc": "Defeat 3 Arouzul Thornback.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_arouzul_mob",
+     "target": 3,
+     "text": "Defeat Arouzul Thornback"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_arouzul"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_arouzul": {
+   "type": "special",
+   "name": "Arouzul: Defeat Matriarch Arouzul",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Arouzul.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_arouzul_boss",
+     "target": 1,
+     "text": "Defeat Matriarch Arouzul"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_arouzul"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_fenemos": {
+   "type": "side",
+   "name": "Fenemos: Clear the Wilds",
+   "desc": "Defeat 3 Fenemos Dune Scorpion.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_fenemos_mob",
+     "target": 3,
+     "text": "Defeat Fenemos Dune Scorpion"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "ore_iron": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_fenemos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_fenemos": {
+   "type": "special",
+   "name": "Fenemos: Defeat Overseer Fenemos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Fenemos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_fenemos_boss",
+     "target": 1,
+     "text": "Defeat Overseer Fenemos"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1,
+     "wpn_nano_blades": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_fenemos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_belotora": {
+   "type": "side",
+   "name": "Belotora: Clear the Wilds",
+   "desc": "Defeat 3 Belotora Frost Wraith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_belotora_mob",
+     "target": 3,
+     "text": "Defeat Belotora Frost Wraith"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "frost_gem": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_belotora"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_belotora": {
+   "type": "special",
+   "name": "Belotora: Defeat Devourer Belotora",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Belotora.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_belotora_boss",
+     "target": 1,
+     "text": "Defeat Devourer Belotora"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_belotora"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_elyoven": {
+   "type": "side",
+   "name": "Elyoven: Clear the Wilds",
+   "desc": "Defeat 3 Elyoven Storm Harpy.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyoven_mob",
+     "target": 3,
+     "text": "Defeat Elyoven Storm Harpy"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "storm_cell": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyoven"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_elyoven": {
+   "type": "special",
+   "name": "Elyoven: Defeat Sentinel Elyoven",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Elyoven.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyoven_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Elyoven"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyoven"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_moroumar": {
+   "type": "side",
+   "name": "Moroumar: Clear the Wilds",
+   "desc": "Defeat 3 Moroumar Void Phantom.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_moroumar_mob",
+     "target": 3,
+     "text": "Defeat Moroumar Void Phantom"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "void_dust": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_moroumar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_moroumar": {
+   "type": "special",
+   "name": "Moroumar: Defeat Archon Moroumar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Moroumar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_moroumar_boss",
+     "target": 1,
+     "text": "Defeat Archon Moroumar"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_moroumar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_fenouven": {
+   "type": "side",
+   "name": "Fenouven: Clear the Wilds",
+   "desc": "Defeat 3 Fenouven Rogue Drone.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_fenouven_mob",
+     "target": 3,
+     "text": "Defeat Fenouven Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_fenouven"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_fenouven": {
+   "type": "special",
+   "name": "Fenouven: Defeat Behemoth Fenouven",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Fenouven.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_fenouven_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Fenouven"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_fenouven"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_rhouvex": {
+   "type": "side",
+   "name": "Rhouvex: Clear the Wilds",
+   "desc": "Defeat 3 Rhouvex Sky Manta.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_rhouvex_mob",
+     "target": 3,
+     "text": "Defeat Rhouvex Sky Manta"
+    }
+   ],
+   "rewards": {
+    "exp": 5556,
+    "coins": 3500,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_rhouvex"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_rhouvex": {
+   "type": "special",
+   "name": "Rhouvex: Defeat Monarch Rhouvex",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Rhouvex.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_rhouvex_boss",
+     "target": 1,
+     "text": "Defeat Monarch Rhouvex"
+    }
+   ],
+   "rewards": {
+    "exp": 14816,
+    "coins": 10500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_rhouvex"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_nyxudris": {
+   "type": "side",
+   "name": "Nyxudris: Clear the Wilds",
+   "desc": "Defeat 3 Nyxudris Ruin Golem.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_nyxudris_mob",
+     "target": 3,
+     "text": "Defeat Nyxudris Ruin Golem"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "ancient_relic": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_nyxudris"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_nyxudris": {
+   "type": "special",
+   "name": "Nyxudris: Defeat Tyrant Nyxudris",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Nyxudris.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_nyxudris_boss",
+     "target": 1,
+     "text": "Defeat Tyrant Nyxudris"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_nyxudris"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_lumiaquor": {
+   "type": "side",
+   "name": "Lumiaquor: Clear the Wilds",
+   "desc": "Defeat 3 Lumiaquor Star Leech.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_lumiaquor_mob",
+     "target": 3,
+     "text": "Defeat Lumiaquor Star Leech"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_lumiaquor"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_lumiaquor": {
+   "type": "special",
+   "name": "Lumiaquor: Defeat Warden Lumiaquor",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Lumiaquor.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_lumiaquor_boss",
+     "target": 1,
+     "text": "Defeat Warden Lumiaquor"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_lumiaquor"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_elyelith": {
+   "type": "side",
+   "name": "Elyelith: Clear the Wilds",
+   "desc": "Defeat 3 Elyelith Jungle Brute.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyelith_mob",
+     "target": 3,
+     "text": "Defeat Elyelith Jungle Brute"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyelith"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_elyelith": {
+   "type": "special",
+   "name": "Elyelith: Defeat Colossus Elyelith",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Elyelith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyelith_boss",
+     "target": 1,
+     "text": "Defeat Colossus Elyelith"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyelith"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_elyoquor": {
+   "type": "side",
+   "name": "Elyoquor: Clear the Wilds",
+   "desc": "Defeat 3 Elyoquor Shade Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyoquor_mob",
+     "target": 3,
+     "text": "Defeat Elyoquor Shade Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "shadow_essence": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyoquor"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_elyoquor": {
+   "type": "special",
+   "name": "Elyoquor: Defeat Matriarch Elyoquor",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Elyoquor.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyoquor_boss",
+     "target": 1,
+     "text": "Defeat Matriarch Elyoquor"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyoquor"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_aroulith": {
+   "type": "side",
+   "name": "Aroulith: Clear the Wilds",
+   "desc": "Defeat 3 Aroulith Rogue Knight.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_aroulith_mob",
+     "target": 3,
+     "text": "Defeat Aroulith Rogue Knight"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aroulith"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_aroulith": {
+   "type": "special",
+   "name": "Aroulith: Defeat Overseer Aroulith",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Aroulith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_aroulith_boss",
+     "target": 1,
+     "text": "Defeat Overseer Aroulith"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1,
+     "wpn_sunlance": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aroulith"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_ixiuris": {
+   "type": "side",
+   "name": "Ixiuris: Clear the Wilds",
+   "desc": "Defeat 3 Ixiuris Prism Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ixiuris_mob",
+     "target": 3,
+     "text": "Defeat Ixiuris Prism Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ixiuris"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_ixiuris": {
+   "type": "special",
+   "name": "Ixiuris: Defeat Devourer Ixiuris",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Ixiuris.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ixiuris_boss",
+     "target": 1,
+     "text": "Defeat Devourer Ixiuris"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ixiuris"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_elyiazul": {
+   "type": "side",
+   "name": "Elyiazul: Clear the Wilds",
+   "desc": "Defeat 3 Elyiazul Magma Hound.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyiazul_mob",
+     "target": 3,
+     "text": "Defeat Elyiazul Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyiazul"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_elyiazul": {
+   "type": "special",
+   "name": "Elyiazul: Defeat Sentinel Elyiazul",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Elyiazul.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_elyiazul_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Elyiazul"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_elyiazul"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_talaevex": {
+   "type": "side",
+   "name": "Talaevex: Clear the Wilds",
+   "desc": "Defeat 3 Talaevex Abyssal Eel.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_talaevex_mob",
+     "target": 3,
+     "text": "Defeat Talaevex Abyssal Eel"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_talaevex"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_talaevex": {
+   "type": "special",
+   "name": "Talaevex: Defeat Archon Talaevex",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Talaevex.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_talaevex_boss",
+     "target": 1,
+     "text": "Defeat Archon Talaevex"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_talaevex"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_wyragard": {
+   "type": "side",
+   "name": "Wyragard: Clear the Wilds",
+   "desc": "Defeat 3 Wyragard Thornback.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyragard_mob",
+     "target": 3,
+     "text": "Defeat Wyragard Thornback"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyragard"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_wyragard": {
+   "type": "special",
+   "name": "Wyragard: Defeat Behemoth Wyragard",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Wyragard.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyragard_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Wyragard"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyragard"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_yoriaven": {
+   "type": "side",
+   "name": "Yoriaven: Clear the Wilds",
+   "desc": "Defeat 3 Yoriaven Dune Scorpion.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_yoriaven_mob",
+     "target": 3,
+     "text": "Defeat Yoriaven Dune Scorpion"
+    }
+   ],
+   "rewards": {
+    "exp": 6788,
+    "coins": 4000,
+    "items": {
+     "ore_iron": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_yoriaven"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_yoriaven": {
+   "type": "special",
+   "name": "Yoriaven: Defeat Monarch Yoriaven",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Yoriaven.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_yoriaven_boss",
+     "target": 1,
+     "text": "Defeat Monarch Yoriaven"
+    }
+   ],
+   "rewards": {
+    "exp": 18101,
+    "coins": 12000,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_yoriaven"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_moriadun": {
+   "type": "side",
+   "name": "Moriadun: Clear the Wilds",
+   "desc": "Defeat 3 Moriadun Frost Wraith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_moriadun_mob",
+     "target": 3,
+     "text": "Defeat Moriadun Frost Wraith"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "frost_gem": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_moriadun"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_moriadun": {
+   "type": "special",
+   "name": "Moriadun: Defeat Tyrant Moriadun",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Moriadun.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_moriadun_boss",
+     "target": 1,
+     "text": "Defeat Tyrant Moriadun"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_moriadun"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_galenara": {
+   "type": "side",
+   "name": "Galenara: Clear the Wilds",
+   "desc": "Defeat 3 Galenara Storm Harpy.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_galenara_mob",
+     "target": 3,
+     "text": "Defeat Galenara Storm Harpy"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "storm_cell": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_galenara"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_galenara": {
+   "type": "special",
+   "name": "Galenara: Defeat Warden Galenara",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Galenara.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_galenara_boss",
+     "target": 1,
+     "text": "Defeat Warden Galenara"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_galenara"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_oroidun": {
+   "type": "side",
+   "name": "Oroidun: Clear the Wilds",
+   "desc": "Defeat 3 Oroidun Void Phantom.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_oroidun_mob",
+     "target": 3,
+     "text": "Defeat Oroidun Void Phantom"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "void_dust": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_oroidun"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_oroidun": {
+   "type": "special",
+   "name": "Oroidun: Defeat Colossus Oroidun",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Oroidun.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_oroidun_boss",
+     "target": 1,
+     "text": "Defeat Colossus Oroidun"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_oroidun"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_keladun": {
+   "type": "side",
+   "name": "Keladun: Clear the Wilds",
+   "desc": "Defeat 3 Keladun Rogue Drone.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_keladun_mob",
+     "target": 3,
+     "text": "Defeat Keladun Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_keladun"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_keladun": {
+   "type": "special",
+   "name": "Keladun: Defeat Matriarch Keladun",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Keladun.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_keladun_boss",
+     "target": 1,
+     "text": "Defeat Matriarch Keladun"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_keladun"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_aridun": {
+   "type": "side",
+   "name": "Aridun: Clear the Wilds",
+   "desc": "Defeat 3 Aridun Sky Manta.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_aridun_mob",
+     "target": 3,
+     "text": "Defeat Aridun Sky Manta"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aridun"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_aridun": {
+   "type": "special",
+   "name": "Aridun: Defeat Overseer Aridun",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Aridun.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_aridun_boss",
+     "target": 1,
+     "text": "Defeat Overseer Aridun"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1,
+     "wpn_aegis_spear": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_aridun"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_lumamar": {
+   "type": "side",
+   "name": "Lumamar: Clear the Wilds",
+   "desc": "Defeat 3 Lumamar Ruin Golem.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_lumamar_mob",
+     "target": 3,
+     "text": "Defeat Lumamar Ruin Golem"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "ancient_relic": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_lumamar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_lumamar": {
+   "type": "special",
+   "name": "Lumamar: Defeat Devourer Lumamar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Lumamar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_lumamar_boss",
+     "target": 1,
+     "text": "Defeat Devourer Lumamar"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_lumamar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_galiavex": {
+   "type": "side",
+   "name": "Galiavex: Clear the Wilds",
+   "desc": "Defeat 3 Galiavex Star Leech.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_galiavex_mob",
+     "target": 3,
+     "text": "Defeat Galiavex Star Leech"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_galiavex"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_galiavex": {
+   "type": "special",
+   "name": "Galiavex: Defeat Sentinel Galiavex",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Galiavex.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_galiavex_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Galiavex"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_galiavex"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_uluzul": {
+   "type": "side",
+   "name": "Uluzul: Clear the Wilds",
+   "desc": "Defeat 3 Uluzul Jungle Brute.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_uluzul_mob",
+     "target": 3,
+     "text": "Defeat Uluzul Jungle Brute"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_uluzul"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_uluzul": {
+   "type": "special",
+   "name": "Uluzul: Defeat Archon Uluzul",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Uluzul.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_uluzul_boss",
+     "target": 1,
+     "text": "Defeat Archon Uluzul"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_uluzul"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_talaemos": {
+   "type": "side",
+   "name": "Talaemos: Clear the Wilds",
+   "desc": "Defeat 3 Talaemos Shade Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_talaemos_mob",
+     "target": 3,
+     "text": "Defeat Talaemos Shade Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "shadow_essence": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_talaemos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_talaemos": {
+   "type": "special",
+   "name": "Talaemos: Defeat Behemoth Talaemos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Talaemos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_talaemos_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Talaemos"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "shadow_essence": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_talaemos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_draemos": {
+   "type": "side",
+   "name": "Draemos: Clear the Wilds",
+   "desc": "Defeat 3 Draemos Rogue Knight.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draemos_mob",
+     "target": 3,
+     "text": "Defeat Draemos Rogue Knight"
+    }
+   ],
+   "rewards": {
+    "exp": 8100,
+    "coins": 4500,
+    "items": {
+     "ore_star": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draemos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_draemos": {
+   "type": "special",
+   "name": "Draemos: Defeat Monarch Draemos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Draemos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draemos_boss",
+     "target": 1,
+     "text": "Defeat Monarch Draemos"
+    }
+   ],
+   "rewards": {
+    "exp": 21600,
+    "coins": 13500,
+    "items": {
+     "ore_star": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draemos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_orooumos": {
+   "type": "side",
+   "name": "Orooumos: Clear the Wilds",
+   "desc": "Defeat 3 Orooumos Prism Stalker.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_orooumos_mob",
+     "target": 3,
+     "text": "Defeat Orooumos Prism Stalker"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_orooumos"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_orooumos": {
+   "type": "special",
+   "name": "Orooumos: Defeat Tyrant Orooumos",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Orooumos.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_orooumos_boss",
+     "target": 1,
+     "text": "Defeat Tyrant Orooumos"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_orooumos"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_jorevex": {
+   "type": "side",
+   "name": "Jorevex: Clear the Wilds",
+   "desc": "Defeat 3 Jorevex Magma Hound.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_jorevex_mob",
+     "target": 3,
+     "text": "Defeat Jorevex Magma Hound"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "ember_core": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_jorevex"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_jorevex": {
+   "type": "special",
+   "name": "Jorevex: Defeat Warden Jorevex",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Jorevex.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_jorevex_boss",
+     "target": 1,
+     "text": "Defeat Warden Jorevex"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "ember_core": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_jorevex"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_draaesian": {
+   "type": "side",
+   "name": "Draaesian: Clear the Wilds",
+   "desc": "Defeat 3 Draaesian Abyssal Eel.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draaesian_mob",
+     "target": 3,
+     "text": "Defeat Draaesian Abyssal Eel"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draaesian"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_draaesian": {
+   "type": "special",
+   "name": "Draaesian: Defeat Colossus Draaesian",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Draaesian.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_draaesian_boss",
+     "target": 1,
+     "text": "Defeat Colossus Draaesian"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_draaesian"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_prairis": {
+   "type": "side",
+   "name": "Prairis: Clear the Wilds",
+   "desc": "Defeat 3 Prairis Thornback.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_prairis_mob",
+     "target": 3,
+     "text": "Defeat Prairis Thornback"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "life_seed": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_prairis"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_prairis": {
+   "type": "special",
+   "name": "Prairis: Defeat Matriarch Prairis",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Prairis.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_prairis_boss",
+     "target": 1,
+     "text": "Defeat Matriarch Prairis"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "life_seed": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_prairis"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_galaevex": {
+   "type": "side",
+   "name": "Galaevex: Clear the Wilds",
+   "desc": "Defeat 3 Galaevex Dune Scorpion.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_galaevex_mob",
+     "target": 3,
+     "text": "Defeat Galaevex Dune Scorpion"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "ore_iron": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_galaevex"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_galaevex": {
+   "type": "special",
+   "name": "Galaevex: Defeat Overseer Galaevex",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Galaevex.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_galaevex_boss",
+     "target": 1,
+     "text": "Defeat Overseer Galaevex"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "ore_iron": 4,
+     "ancient_relic": 1,
+     "wpn_quantum_bow": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_galaevex"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_wyratora": {
+   "type": "side",
+   "name": "Wyratora: Clear the Wilds",
+   "desc": "Defeat 3 Wyratora Frost Wraith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyratora_mob",
+     "target": 3,
+     "text": "Defeat Wyratora Frost Wraith"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "frost_gem": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyratora"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_wyratora": {
+   "type": "special",
+   "name": "Wyratora: Defeat Devourer Wyratora",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Wyratora.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_wyratora_boss",
+     "target": 1,
+     "text": "Defeat Devourer Wyratora"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "frost_gem": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_wyratora"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_ulesian": {
+   "type": "side",
+   "name": "Ulesian: Clear the Wilds",
+   "desc": "Defeat 3 Ulesian Storm Harpy.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ulesian_mob",
+     "target": 3,
+     "text": "Defeat Ulesian Storm Harpy"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "storm_cell": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulesian"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_ulesian": {
+   "type": "special",
+   "name": "Ulesian: Defeat Sentinel Ulesian",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Ulesian.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ulesian_boss",
+     "target": 1,
+     "text": "Defeat Sentinel Ulesian"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "storm_cell": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulesian"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_quaaelith": {
+   "type": "side",
+   "name": "Quaaelith: Clear the Wilds",
+   "desc": "Defeat 3 Quaaelith Void Phantom.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_quaaelith_mob",
+     "target": 3,
+     "text": "Defeat Quaaelith Void Phantom"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "void_dust": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_quaaelith"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_quaaelith": {
+   "type": "special",
+   "name": "Quaaelith: Defeat Archon Quaaelith",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Quaaelith.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_quaaelith_boss",
+     "target": 1,
+     "text": "Defeat Archon Quaaelith"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "void_dust": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_quaaelith"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_lumophar": {
+   "type": "side",
+   "name": "Lumophar: Clear the Wilds",
+   "desc": "Defeat 3 Lumophar Rogue Drone.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_lumophar_mob",
+     "target": 3,
+     "text": "Defeat Lumophar Rogue Drone"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "tech_chip": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_lumophar"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_lumophar": {
+   "type": "special",
+   "name": "Lumophar: Defeat Behemoth Lumophar",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Lumophar.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_lumophar_boss",
+     "target": 1,
+     "text": "Defeat Behemoth Lumophar"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "tech_chip": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_lumophar"
+   },
+   "auto_accept": true
+  },
+  "planet_hunt_ulonara": {
+   "type": "side",
+   "name": "Ulonara: Clear the Wilds",
+   "desc": "Defeat 3 Ulonara Sky Manta.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ulonara_mob",
+     "target": 3,
+     "text": "Defeat Ulonara Sky Manta"
+    }
+   ],
+   "rewards": {
+    "exp": 9486,
+    "coins": 5000,
+    "items": {
+     "crystal_shard": 2
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulonara"
+   },
+   "auto_accept": true
+  },
+  "planet_boss_ulonara": {
+   "type": "special",
+   "name": "Ulonara: Defeat Monarch Ulonara",
+   "desc": "Explorers whisper about a Warden ruin hidden somewhere on Ulonara.",
+   "difficulty": "S",
+   "objectives": [
+    {
+     "event": "win:pl_ulonara_boss",
+     "target": 1,
+     "text": "Defeat Monarch Ulonara"
+    }
+   ],
+   "rewards": {
+    "exp": 25298,
+    "coins": 15000,
+    "items": {
+     "crystal_shard": 4,
+     "ancient_relic": 1
+    }
+   },
+   "trigger": {
+    "event": "visit:pl_ulonara"
+   },
+   "auto_accept": true
+  },
+  "story_c12": {
+   "type": "main",
+   "name": "Defend the Academy",
+   "desc": "Zero's enforcers are attacking Nexa Academy.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:zero_captain",
+     "target": 1,
+     "text": "Defeat Zero's Enforcer Captain (Downtown, night) — or win the story fight"
+    },
+    {
+     "event": "win_battle",
+     "target": 2,
+     "text": "Win 2 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 5000,
+    "coins": 5000
+   }
+  },
+  "story_c13": {
+   "type": "main",
+   "name": "A Promise",
+   "desc": "Spend time with your mother and prepare for what's coming.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:mother",
+     "target": 1,
+     "text": "Talk to Mom at home"
+    },
+    {
+     "event": "train",
+     "target": 2,
+     "text": "Train twice"
+    }
+   ],
+   "rewards": {
+    "exp": 2000
+   }
+  },
+  "story_c14": {
+   "type": "main",
+   "name": "Recruit the Dawnbreakers",
+   "desc": "Grow your crew.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "crew_join",
+     "target": 2,
+     "text": "Recruit 2 more crew members (Talk → Ask to Join)"
+    }
+   ],
+   "rewards": {
+    "exp": 3000,
+    "coins": 3000
+   }
+  },
+  "story_c15": {
+   "type": "main",
+   "name": "The Frostfire Heir",
+   "desc": "Bruce has broken with his father.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:bruce",
+     "target": 1,
+     "text": "Talk to Bruce"
+    },
+    {
+     "event": "train",
+     "target": 3,
+     "text": "Train 3 times"
+    }
+   ],
+   "rewards": {
+    "exp": 4000
+   }
+  },
+  "story_c16": {
+   "type": "main",
+   "name": "Hearts of the Crews",
+   "desc": "Earn the trust of the old crews.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:dante",
+     "target": 1,
+     "text": "Talk to Dante"
+    },
+    {
+     "event": "talk:sora",
+     "target": 1,
+     "text": "Talk to Sora"
+    },
+    {
+     "event": "win_battle",
+     "target": 3,
+     "text": "Win 3 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 5000,
+    "coins": 6000,
+    "items": {
+     "wpn_storm_bow": 1
+    }
+   }
+  },
+  "story_c17": {
+   "type": "main",
+   "name": "Shards of Truth",
+   "desc": "Recover Zero's corrupted data shards.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "explore",
+     "target": 3,
+     "text": "Explore 3 times to search for clues"
+    },
+    {
+     "event": "win:regime_enforcer",
+     "target": 1,
+     "text": "Defeat a regime enforcer (Downtown, night)"
+    }
+   ],
+   "rewards": {
+    "exp": 5000,
+    "items": {
+     "data_shard": 2
+    }
+   }
+  },
+  "story_c18": {
+   "type": "main",
+   "name": "Become Stronger",
+   "desc": "Zero is wearing your father's power. You need more.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "train",
+     "target": 5,
+     "text": "Train 5 times"
+    },
+    {
+     "event": "win_battle",
+     "target": 3,
+     "text": "Win 3 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 8000,
+    "stat_points": 15
+   }
+  },
+  "story_c19": {
+   "type": "main",
+   "name": "To the Summit",
+   "desc": "Climb the Spire.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win_battle",
+     "target": 2,
+     "text": "Win 2 battles"
+    },
+    {
+     "event": "eat_meal",
+     "target": 1,
+     "text": "Eat a proper meal before the final battle"
+    }
+   ],
+   "rewards": {
+    "exp": 6000
+   }
+  },
+  "story_c20": {
+   "type": "main",
+   "name": "A Free Nexa",
+   "desc": "Celebrate with the people of Nexa.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk_any",
+     "target": 3,
+     "text": "Talk to 3 people"
+    },
+    {
+     "event": "visit:city_park",
+     "target": 1,
+     "text": "Visit Central Park"
+    }
+   ],
+   "rewards": {
+    "exp": 5000
+   }
+  },
+  "story_c21": {
+   "type": "main",
+   "name": "New Beginnings",
+   "desc": "Help Nexa recover.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "help_someone",
+     "target": 3,
+     "text": "Help 3 people"
+    },
+    {
+     "event": "talk:lena",
+     "target": 1,
+     "text": "Visit Lena (Moonlight Café or school)"
+    }
+   ],
+   "rewards": {
+    "exp": 6000,
+    "coins": 8000
+   }
+  },
+  "story_c22": {
+   "type": "main",
+   "name": "The Way to Vinculum",
+   "desc": "Zero's notes say Vinculum is sealed by three Warden Keys.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:jungle_trail",
+     "target": 1,
+     "text": "Return to the jungle"
+    },
+    {
+     "event": "explore:jungle_trail",
+     "target": 2,
+     "text": "Search near the cave"
+    }
+   ],
+   "rewards": {
+    "exp": 6000
+   }
+  },
+  "story_c23": {
+   "type": "main",
+   "name": "Keys of Fire and Ice",
+   "desc": "Defeat the bosses of Emberfall and Crystalis.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_emberfall_boss",
+     "target": 1,
+     "text": "Defeat Magmor on Emberfall"
+    },
+    {
+     "event": "win:pl_crystalis_boss",
+     "target": 1,
+     "text": "Defeat Glacia on Crystalis"
+    }
+   ],
+   "rewards": {
+    "exp": 15000,
+    "items": {
+     "warden_key": 2
+    }
+   }
+  },
+  "story_c24": {
+   "type": "main",
+   "name": "Ready for the Chained Star",
+   "desc": "Prepare for Vinculum.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "train",
+     "target": 3,
+     "text": "Train 3 times"
+    },
+    {
+     "event": "hangout",
+     "target": 1,
+     "text": "Spend time with a friend (Messages → hang out)"
+    }
+   ],
+   "rewards": {
+    "exp": 8000
+   }
+  },
+  "story_c26": {
+   "type": "main",
+   "name": "Into the Prison",
+   "desc": "Find your father.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:pl_vinculum",
+     "target": 1,
+     "text": "Teleport to Vinculum (World Map)"
+    }
+   ],
+   "rewards": {
+    "exp": 10000,
+    "items": {
+     "wpn_warden_greatblade": 1
+    }
+   }
+  },
+  "story_c28": {
+   "type": "main",
+   "name": "Home",
+   "desc": "Bring your father home.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:home_living",
+     "target": 1,
+     "text": "Return home"
+    }
+   ],
+   "rewards": {
+    "exp": 15000
+   }
+  },
+  "story_c29": {
+   "type": "main",
+   "name": "Getting to Know Dad",
+   "desc": "Spend time with your father.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:father",
+     "target": 2,
+     "text": "Talk to your father"
+    },
+    {
+     "event": "train",
+     "target": 2,
+     "text": "Train twice"
+    }
+   ],
+   "rewards": {
+    "exp": 8000
+   }
+  },
+  "story_c31": {
+   "type": "main",
+   "name": "Lay the Foundations",
+   "desc": "Begin rebuilding Nexa.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "facility_built",
+     "target": 1,
+     "text": "Build any facility (Reconstruction Office)"
+    }
+   ],
+   "rewards": {
+    "exp": 10000,
+    "items": {
+     "ore_iron": 10
+    }
+   }
+  },
+  "story_c32": {
+   "type": "main",
+   "name": "Wake the Sleeping Powers",
+   "desc": "Restore powers to Nexa's citizens.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "restore_powers",
+     "target": 500,
+     "text": "Restore powers to 500 citizens"
+    }
+   ],
+   "rewards": {
+    "exp": 12000,
+    "title": "light_of_nexa"
+   }
+  },
+  "story_c33": {
+   "type": "main",
+   "name": "Moon Tea",
+   "desc": "Spend time with Lena.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "hangout:lena",
+     "target": 1,
+     "text": "Hang out with Lena (Messages → Lena → hang out)"
+    }
+   ],
+   "rewards": {
+    "exp": 6000
+   }
+  },
+  "story_c34": {
+   "type": "main",
+   "name": "The Great Barrier",
+   "desc": "Build Nexa's planetary barrier.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "facility:nexa_barrier",
+     "target": 1,
+     "text": "Build the Nexa Barrier (level 1)"
+    }
+   ],
+   "rewards": {
+    "exp": 15000,
+    "cards": [
+     "barrier_of_nexa"
+    ]
+   }
+  },
+  "story_c35": {
+   "type": "main",
+   "name": "Brothers in Arms",
+   "desc": "Spar with Bruce.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:spar_bruce",
+     "target": 1,
+     "text": "Fight Bruce (tap Bruce → Fight)"
+    }
+   ],
+   "rewards": {
+    "exp": 10000
+   }
+  },
+  "story_c36": {
+   "type": "main",
+   "name": "The New Generation",
+   "desc": "Help the academy's new students.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "attend_class",
+     "target": 1,
+     "text": "Teach (attend) a class"
+    },
+    {
+     "event": "talk:rinn",
+     "target": 1,
+     "text": "Talk to young Rinn"
+    },
+    {
+     "event": "work_job",
+     "target": 1,
+     "text": "Work any job"
+    }
+   ],
+   "rewards": {
+    "exp": 10000
+   }
+  },
+  "story_c37": {
+   "type": "main",
+   "name": "The Atlas of Worlds",
+   "desc": "Investigate the planets on the list.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "planet_boss_any",
+     "target": 2,
+     "text": "Defeat 2 more planet bosses (any)"
+    }
+   ],
+   "rewards": {
+    "exp": 20000,
+    "coins": 50000
+   }
+  },
+  "story_c39": {
+   "type": "main",
+   "name": "Free the Worlds",
+   "desc": "Defeat Concord-backed tyrants.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "planet_boss_any",
+     "target": 3,
+     "text": "Defeat 3 planet bosses"
+    }
+   ],
+   "rewards": {
+    "exp": 30000,
+    "coins": 80000
+   }
+  },
+  "story_c40": {
+   "type": "main",
+   "name": "Light of Elysium",
+   "desc": "Free Elysium.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_elysium_boss",
+     "target": 1,
+     "text": "Defeat Empress Seraphina on Elysium"
+    },
+    {
+     "event": "restore_powers",
+     "target": 1000,
+     "text": "Restore 1,000 more citizens"
+    }
+   ],
+   "rewards": {
+    "exp": 30000,
+    "card_random": "legendary"
+   }
+  },
+  "story_c41": {
+   "type": "main",
+   "name": "Cure for Xenora",
+   "desc": "Stop the quirk plague.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_xenora_boss",
+     "target": 1,
+     "text": "Defeat Plague Doctor Vane on Xenora"
+    },
+    {
+     "event": "gather",
+     "target": 3,
+     "text": "Gather 3 resources (life seeds help the cure)"
+    }
+   ],
+   "rewards": {
+    "exp": 35000
+   }
+  },
+  "story_c42": {
+   "type": "main",
+   "name": "The Freedom of Machines",
+   "desc": "Help Ronin on Mechatron.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:pl_mechatron",
+     "target": 1,
+     "text": "Visit Mechatron"
+    },
+    {
+     "event": "win:pl_mechatron_mob",
+     "target": 2,
+     "text": "Defeat 2 rogue machines"
+    }
+   ],
+   "rewards": {
+    "exp": 30000
+   }
+  },
+  "story_c43": {
+   "type": "main",
+   "name": "Starlight Armada",
+   "desc": "Break Captain Void's blockade.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_voidara_boss",
+     "target": 1,
+     "text": "Defeat Captain Void on Voidara"
+    }
+   ],
+   "rewards": {
+    "exp": 40000,
+    "cards": [
+     "void_walk"
+    ],
+    "items": {
+     "wpn_void_scythe": 1
+    }
+   }
+  },
+  "story_c44": {
+   "type": "main",
+   "name": "The Alliance",
+   "desc": "Build the Space Alliance HQ.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "facility:alliance_hq",
+     "target": 1,
+     "text": "Build the Space Alliance Headquarters"
+    }
+   ],
+   "rewards": {
+    "exp": 40000
+   }
+  },
+  "story_c45": {
+   "type": "main",
+   "name": "Secrets of Ancientia",
+   "desc": "Explore the archives.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:pl_ancientia",
+     "target": 1,
+     "text": "Visit Ancientia"
+    },
+    {
+     "event": "explore",
+     "target": 3,
+     "text": "Explore 3 times"
+    }
+   ],
+   "rewards": {
+    "exp": 35000,
+    "items": {
+     "ancient_relic": 3
+    }
+   }
+  },
+  "story_c46": {
+   "type": "main",
+   "name": "Stronger Together",
+   "desc": "Train with your crew.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "train",
+     "target": 4,
+     "text": "Train 4 times"
+    },
+    {
+     "event": "win_battle",
+     "target": 2,
+     "text": "Win 2 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 30000
+   }
+  },
+  "story_c47": {
+   "type": "main",
+   "name": "Fires of Infernus",
+   "desc": "Defeat Demon Lord Ragnar.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_infernus_boss",
+     "target": 1,
+     "text": "Defeat Ragnar on Infernus"
+    }
+   ],
+   "rewards": {
+    "exp": 50000,
+    "card_random": "mythical"
+   }
+  },
+  "story_c48": {
+   "type": "main",
+   "name": "Reinforce the Barrier",
+   "desc": "Upgrade the barrier.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "facility:nexa_barrier",
+     "target": 1,
+     "text": "Upgrade the Nexa Barrier"
+    }
+   ],
+   "rewards": {
+    "exp": 40000
+   }
+  },
+  "story_c50": {
+   "type": "main",
+   "name": "Find John",
+   "desc": "Track John down.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:pl_hiddenia",
+     "target": 1,
+     "text": "Search Hiddenia"
+    },
+    {
+     "event": "explore",
+     "target": 2,
+     "text": "Explore for clues"
+    }
+   ],
+   "rewards": {
+    "exp": 30000
+   }
+  },
+  "story_c51": {
+   "type": "main",
+   "name": "Mirror Realm",
+   "desc": "Follow John into the Mirror Realm.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:mirror_realm",
+     "target": 1,
+     "text": "Travel to the Mirror Realm (Multiverse)"
+    }
+   ],
+   "rewards": {
+    "exp": 30000
+   }
+  },
+  "story_c52": {
+   "type": "main",
+   "name": "Planet Aetheria",
+   "desc": "The Concord's next harvest targets Aetheria.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:pl_aetheria",
+     "target": 1,
+     "text": "Travel to Aetheria"
+    }
+   ],
+   "rewards": {
+    "exp": 30000
+   }
+  },
+  "story_c53": {
+   "type": "main",
+   "name": "Never Again",
+   "desc": "Grieve, then fight.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "planet_boss_any",
+     "target": 2,
+     "text": "Defeat 2 planet bosses"
+    },
+    {
+     "event": "restore_powers",
+     "target": 2000,
+     "text": "Restore 2,000 citizens"
+    }
+   ],
+   "rewards": {
+    "exp": 50000
+   }
+  },
+  "story_c55": {
+   "type": "main",
+   "name": "Unmask the Masque",
+   "desc": "Find the Masque.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_aetheria_boss",
+     "target": 1,
+     "text": "Defeat the Corrupted Hero on Aetheria"
+    }
+   ],
+   "rewards": {
+    "exp": 60000
+   }
+  },
+  "story_c56": {
+   "type": "main",
+   "name": "John's Resonance",
+   "desc": "Help John evolve his Copy.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:john",
+     "target": 1,
+     "text": "Talk to John"
+    },
+    {
+     "event": "win_battle",
+     "target": 3,
+     "text": "Win 3 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 50000
+   }
+  },
+  "story_c58": {
+   "type": "main",
+   "name": "Orion's Fall",
+   "desc": "Strike the Concord's heart.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_cosmora_boss",
+     "target": 1,
+     "text": "Defeat Secret Chief Orion on Cosmora"
+    }
+   ],
+   "rewards": {
+    "exp": 80000,
+    "card_random": "mythical"
+   }
+  },
+  "story_c59": {
+   "type": "main",
+   "name": "Legion of Umbra",
+   "desc": "Defeat Riftmaw on Umbra.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_umbra_boss",
+     "target": 1,
+     "text": "Defeat Riftmaw on Umbra"
+    }
+   ],
+   "rewards": {
+    "exp": 80000,
+    "cards": [
+     "dimension_cutter"
+    ],
+    "items": {
+     "wpn_monarch_blade": 1
+    }
+   }
+  },
+  "story_c60": {
+   "type": "main",
+   "name": "Starlight Returns",
+   "desc": "Defeat Goddess Eclipse.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_eclipsar_boss",
+     "target": 1,
+     "text": "Defeat Eclipse on Eclipsar"
+    }
+   ],
+   "rewards": {
+    "exp": 90000
+   }
+  },
+  "story_c61": {
+   "type": "main",
+   "name": "Free Mechatron",
+   "desc": "Defeat Overlord Nexus.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_mechatron_boss",
+     "target": 1,
+     "text": "Defeat Overlord Nexus on Mechatron"
+    }
+   ],
+   "rewards": {
+    "exp": 90000
+   }
+  },
+  "story_c62": {
+   "type": "main",
+   "name": "Father and Son",
+   "desc": "Spar with your father.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:spar_father",
+     "target": 1,
+     "text": "Fight your father (tap him → Fight)"
+    }
+   ],
+   "rewards": {
+    "exp": 80000,
+    "items": {
+     "wpn_apex_gauntlets": 1
+    }
+   }
+  },
+  "story_c63": {
+   "type": "main",
+   "name": "Two Tyrants",
+   "desc": "Defeat Brutus and Malevolt.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_pyrox_boss",
+     "target": 1,
+     "text": "Defeat Brutus on Pyrox"
+    },
+    {
+     "event": "win:pl_novatech_boss",
+     "target": 1,
+     "text": "Defeat Malevolt on Novatech"
+    }
+   ],
+   "rewards": {
+    "exp": 120000
+   }
+  },
+  "story_c64": {
+   "type": "main",
+   "name": "Fortify Nexa",
+   "desc": "Upgrade Nexa's defences.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "facility:nexa_barrier",
+     "target": 1,
+     "text": "Upgrade the Nexa Barrier again"
+    },
+    {
+     "event": "facility_built",
+     "target": 2,
+     "text": "Build or upgrade 2 facilities"
+    }
+   ],
+   "rewards": {
+    "exp": 120000
+   }
+  },
+  "story_c65": {
+   "type": "main",
+   "name": "King of Dunehold",
+   "desc": "Defeat King Zorgath.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_dunehold_boss",
+     "target": 1,
+     "text": "Defeat Zorgath on Dunehold"
+    }
+   ],
+   "rewards": {
+    "exp": 120000
+   }
+  },
+  "story_c67": {
+   "type": "main",
+   "name": "Darkholm's Necromancer",
+   "desc": "Defeat Mordis.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win:pl_darkholm_boss",
+     "target": 1,
+     "text": "Defeat Mordis on Darkholm"
+    }
+   ],
+   "rewards": {
+    "exp": 130000
+   }
+  },
+  "story_c68": {
+   "type": "main",
+   "name": "Allied Worlds",
+   "desc": "Strengthen the Alliance.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "facility:alliance_hq",
+     "target": 1,
+     "text": "Upgrade the Alliance HQ"
+    },
+    {
+     "event": "planet_boss_any",
+     "target": 2,
+     "text": "Defeat 2 planet bosses"
+    }
+   ],
+   "rewards": {
+    "exp": 150000
+   }
+  },
+  "story_c70": {
+   "type": "main",
+   "name": "Moments",
+   "desc": "Spend time with Lena.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "hangout:lena",
+     "target": 2,
+     "text": "Hang out with Lena twice"
+    }
+   ],
+   "rewards": {
+    "exp": 50000
+   }
+  },
+  "story_c72": {
+   "type": "main",
+   "name": "Married Life",
+   "desc": "Settle into your new home.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:home_living",
+     "target": 1,
+     "text": "Go home"
+    },
+    {
+     "event": "rest_home",
+     "target": 1,
+     "text": "Rest at home"
+    }
+   ],
+   "rewards": {
+    "exp": 30000
+   }
+  },
+  "story_c74": {
+   "type": "main",
+   "name": "Family",
+   "desc": "Protect your family.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:mother",
+     "target": 1,
+     "text": "Talk to Mom"
+    },
+    {
+     "event": "talk:father",
+     "target": 1,
+     "text": "Talk to Dad"
+    }
+   ],
+   "rewards": {
+    "exp": 100000
+   }
+  },
+  "story_c75": {
+   "type": "main",
+   "name": "Guardians",
+   "desc": "Keep training.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "train",
+     "target": 5,
+     "text": "Train 5 times"
+    },
+    {
+     "event": "planet_boss_any",
+     "target": 2,
+     "text": "Defeat 2 planet bosses"
+    }
+   ],
+   "rewards": {
+    "exp": 150000
+   }
+  },
+  "story_c77": {
+   "type": "main",
+   "name": "Aria's Training",
+   "desc": "Help Aria learn her power.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:aria",
+     "target": 1,
+     "text": "Talk to Aria"
+    },
+    {
+     "event": "hangout",
+     "target": 1,
+     "text": "Spend family time (hang out)"
+    }
+   ],
+   "rewards": {
+    "exp": 80000
+   }
+  },
+  "story_c78": {
+   "type": "main",
+   "name": "Echoes",
+   "desc": "Restore more citizens.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "restore_powers",
+     "target": 5000,
+     "text": "Restore 5,000 citizens"
+    }
+   ],
+   "rewards": {
+    "exp": 120000
+   }
+  },
+  "story_c79": {
+   "type": "main",
+   "name": "Behind the Door",
+   "desc": "Enter the Warden's chamber.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:jungle_trail",
+     "target": 1,
+     "text": "Go to the jungle cave"
+    }
+   ],
+   "rewards": {
+    "exp": 100000
+   }
+  },
+  "story_c80": {
+   "type": "main",
+   "name": "The Hundredth World",
+   "desc": "Clear the worlds to reach Origin.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "planet_boss_any",
+     "target": 3,
+     "text": "Defeat 3 planet bosses"
+    }
+   ],
+   "rewards": {
+    "exp": 200000
+   }
+  },
+  "story_c82": {
+   "type": "main",
+   "name": "Gather the Worlds",
+   "desc": "Call every ally.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "facility_built",
+     "target": 2,
+     "text": "Upgrade 2 facilities for the war"
+    },
+    {
+     "event": "win_battle",
+     "target": 3,
+     "text": "Win 3 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 200000
+   }
+  },
+  "story_c84": {
+   "type": "main",
+   "name": "Breach the Core",
+   "desc": "Push into Origin.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:pl_origin",
+     "target": 1,
+     "text": "Teleport to Origin"
+    },
+    {
+     "event": "win_battle",
+     "target": 3,
+     "text": "Win 3 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 250000
+   }
+  },
+  "story_c86": {
+   "type": "main",
+   "name": "The Last Door",
+   "desc": "Reach the Sovereign.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "train",
+     "target": 3,
+     "text": "Train 3 times"
+    },
+    {
+     "event": "eat_meal",
+     "target": 1,
+     "text": "Eat before the final battle"
+    }
+   ],
+   "rewards": {
+    "exp": 200000
+   }
+  },
+  "story_c89": {
+   "type": "main",
+   "name": "Morning After the Universe",
+   "desc": "Nexa wakes to a sky full of stars that were missing for a thousand years.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk_any",
+     "target": 4,
+     "text": "Talk to 4 people"
+    }
+   ],
+   "rewards": {
+    "exp": 139000,
+    "coins": 20000
+   }
+  },
+  "story_c90": {
+   "type": "main",
+   "name": "Rebuilding the Stars",
+   "desc": "Aetheria's islands relight one by one as Aria's echo spreads.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "restore_powers",
+     "target": 3000,
+     "text": "Restore 3,000 citizens"
+    }
+   ],
+   "rewards": {
+    "exp": 140000,
+    "coins": 20000
+   }
+  },
+  "story_c91": {
+   "type": "main",
+   "name": "The Hero's Academy",
+   "desc": "Peter opens the Dawnbreaker Academy — for every child, powered or not.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "attend_class",
+     "target": 2,
+     "text": "Teach 2 classes"
+    }
+   ],
+   "rewards": {
+    "exp": 141000,
+    "coins": 20000
+   }
+  },
+  "story_c92": {
+   "type": "main",
+   "name": "Astra's Trial",
+   "desc": "Astra is pardoned. She becomes the new hero of Aetheria.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "win_battle",
+     "target": 3,
+     "text": "Win 3 battles"
+    }
+   ],
+   "rewards": {
+    "exp": 142000,
+    "coins": 20000
+   }
+  },
+  "story_c93": {
+   "type": "main",
+   "name": "Solaris Memorial",
+   "desc": "A statue rises for Captain Solaris. Elena lays the first flowers.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:city_park",
+     "target": 1,
+     "text": "Visit the memorial"
+    }
+   ],
+   "rewards": {
+    "exp": 143000,
+    "coins": 20000
+   }
+  },
+  "story_c94": {
+   "type": "main",
+   "name": "Kyra's Request",
+   "desc": "The Lanterns ask Peter to train new White Lanterns across the worlds.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "visit:oa_citadel",
+     "target": 1,
+     "text": "Visit Oa"
+    }
+   ],
+   "rewards": {
+    "exp": 144000,
+    "coins": 20000,
+    "items": {
+     "wpn_lantern_blade": 1
+    }
+   }
+  },
+  "story_c95": {
+   "type": "main",
+   "name": "Bruce Becomes No. 1",
+   "desc": "Peter steps back from the rankings. Bruce becomes Nexa's No. 1 hero. He cries. He'll deny it.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:bruce",
+     "target": 1,
+     "text": "Congratulate Bruce"
+    }
+   ],
+   "rewards": {
+    "exp": 145000,
+    "coins": 20000
+   }
+  },
+  "story_c96": {
+   "type": "main",
+   "name": "John and Mei",
+   "desc": "John's sister Mei joins the academy. Her power is music made visible.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "talk:john",
+     "target": 1,
+     "text": "Visit John"
+    }
+   ],
+   "rewards": {
+    "exp": 146000,
+    "coins": 20000
+   }
+  },
+  "story_c97": {
+   "type": "main",
+   "name": "Grandparents' Day",
+   "desc": "Richard teaches Aria to punch. Elena teaches her to block. Lena teaches her when not to fight at all.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "hangout",
+     "target": 1,
+     "text": "Family time"
+    }
+   ],
+   "rewards": {
+    "exp": 147000,
+    "coins": 20000
+   }
+  },
+  "story_c98": {
+   "type": "main",
+   "name": "Lumen's Gift",
+   "desc": "Lumen leaves Peter the keys to the Wardengates: a hundred worlds and more beyond.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "planet_boss_any",
+     "target": 2,
+     "text": "Defeat 2 planet bosses"
+    }
+   ],
+   "rewards": {
+    "exp": 148000,
+    "coins": 20000
+   }
+  },
+  "story_c99": {
+   "type": "main",
+   "name": "The Hundred-and-First World",
+   "desc": "A new signal: a world beyond the hundred, beyond the multiverse map. Uncharted.",
+   "difficulty": "S",
+   "auto_accept": true,
+   "objectives": [
+    {
+     "event": "explore",
+     "target": 3,
+     "text": "Explore 3 times"
+    }
+   ],
+   "rewards": {
+    "exp": 149000,
+    "coins": 20000
+   }
   }
  },
  "competitions": {

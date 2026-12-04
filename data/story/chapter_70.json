@@ -1,0 +1,53 @@
+{
+ "scenes": [
+  {
+   "id": "c70",
+   "title": "A Quiet Morning",
+   "bg": "mansion_living",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 70\nA Quiet Morning"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "For the first time in years, there is peace."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "You're staring."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "You're worth staring at."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Cheesy. Keep going."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c70"
+    }
+   ],
+   "next": "c71",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "planets_cleared_gt": 14
+   },
+   "hint": "Defeat at least 15 planet bosses."
+  }
+ ]
+}

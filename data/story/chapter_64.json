@@ -1,0 +1,96 @@
+{
+ "scenes": [
+  {
+   "id": "c64",
+   "title": "The Null Vanguard",
+   "bg": "nexa_capital",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 64\nThe Null Vanguard"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "planets_tier_5"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "shake"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "narrator",
+     "t": "The sky over Nexa turns white — not light, but absence. The Null Vanguard has arrived."
+    },
+    {
+     "cmd": "label",
+     "name": "retry14"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "null_vanguard",
+     "win": "win14",
+     "lose": "lose14",
+     "replay": "win14",
+     "allies": [
+      "father",
+      "mother",
+      "bruce",
+      "john"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose14"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry14"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win14"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win14"
+    },
+    {
+     "s": "narrator",
+     "t": "The barrier cracks but holds. The Vanguard withdraws — testing, not attacking."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c64"
+    }
+   ],
+   "next": "c65",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c63"
+   },
+   "hint": "Defeat both warlords."
+  }
+ ]
+}

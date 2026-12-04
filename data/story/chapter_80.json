@@ -1,0 +1,62 @@
+{
+ "scenes": [
+  {
+   "id": "c80",
+   "title": "The Creator of Systems",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 80\nThe Creator of Systems"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "lumen",
+     "e": "happy",
+     "t": "Hello, little Parker. And littler Parker."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Who are you?"
+    },
+    {
+     "s": "lumen",
+     "e": "normal",
+     "t": "Lumen. Your great-great-great-grandfather, give or take a few greats. I wrote the Systems."
+    },
+    {
+     "s": "lumen",
+     "e": "serious",
+     "t": "To find a guardian strong enough to face the Unmaking. The System chose you in that cave because you never stopped getting up."
+    },
+    {
+     "s": "lumen",
+     "e": "sad",
+     "t": "And I built it… because the Null Sovereign was my partner. We created together. Until she decided creation itself was cruel."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "lumen_met"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c80"
+    }
+   ],
+   "next": "c81",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c79"
+   },
+   "hint": "Travel to the jungle."
+  }
+ ]
+}

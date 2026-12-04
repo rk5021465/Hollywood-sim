@@ -1,0 +1,82 @@
+{
+ "scenes": [
+  {
+   "id": "c84",
+   "title": "Siege of Origin",
+   "bg": "planet_img_aurion",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 84\nSiege of Origin"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "location",
+     "id": "pl_origin"
+    },
+    {
+     "cmd": "label",
+     "name": "retry19"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "null_vanguard",
+     "win": "win19",
+     "lose": "lose19",
+     "replay": "win19",
+     "allies": [
+      "bruce",
+      "john",
+      "kairo",
+      "ronin"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose19"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry19"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win19"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win19"
+    },
+    {
+     "s": "narrator",
+     "t": "The Vanguard's line breaks across a thousand light-years of battlefield."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c84"
+    }
+   ],
+   "next": "c85",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

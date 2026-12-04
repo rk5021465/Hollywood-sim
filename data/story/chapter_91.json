@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c91",
+   "title": "The Hero's Academy",
+   "bg": "academy_wide",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 91\nThe Hero's Academy"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "Peter opens the Dawnbreaker Academy — for every child, powered or not."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c91"
+    }
+   ],
+   "next": "c92",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c90"
+   },
+   "hint": "Restore 3,000 citizens"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c94",
+   "title": "Kyra's Request",
+   "bg": "oa_citadel",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 94\nKyra's Request"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "The Lanterns ask Peter to train new White Lanterns across the worlds."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c94"
+    }
+   ],
+   "next": "c95",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c93"
+   },
+   "hint": "Visit the memorial"
+  }
+ ]
+}

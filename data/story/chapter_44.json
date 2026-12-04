@@ -1,0 +1,94 @@
+{
+ "scenes": [
+  {
+   "id": "c44",
+   "title": "The Royalis Gambit",
+   "bg": "planet_img_royalis",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 44\nThe Royalis Gambit"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "nyxara",
+     "e": "happy",
+     "t": "The noble houses of Royalis will sign with the Concord. Unless you can offer them something better."
+    },
+    {
+     "choice": [
+      {
+       "t": "Offer an alliance of equals.",
+       "goto": "c44a",
+       "flags": [
+        "royalis_equal"
+       ]
+      },
+      {
+       "t": "Offer Nexa's protection.",
+       "goto": "c44b",
+       "flags": [
+        "royalis_protect"
+       ]
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "c44a"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "No crowns. No tithes. Just worlds standing together."
+    },
+    {
+     "cmd": "goto",
+     "label": "c44e"
+    },
+    {
+     "cmd": "label",
+     "name": "c44b"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Nexa's barrier and heroes will protect Royalis."
+    },
+    {
+     "cmd": "label",
+     "name": "c44e"
+    },
+    {
+     "s": "narrator",
+     "t": "The noble houses argue for three days. Then they sign — with Nexa."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "alliance_formed"
+     ],
+     "unset": []
+    },
+    {
+     "s": "system",
+     "t": "SPACE ALLIANCE HQ can now be built in the Reconstruction Office."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c44"
+    }
+   ],
+   "next": "c45",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c43"
+   },
+   "hint": "Defeat Captain Void on Voidara."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "scenes": [
+  {
+   "id": "c79",
+   "title": "The First Light's Message",
+   "bg": "ancient_temple",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 79\nThe First Light's Message"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "The cave. The sealed door. Aria walks up to it as if she's been here before."
+    },
+    {
+     "s": "aria",
+     "e": "normal",
+     "t": "It's saying hello."
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "narrator",
+     "t": "The door that resisted Peter for sixteen years swings open for his daughter."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "door_open",
+      "planets_tier_8"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c79"
+    }
+   ],
+   "next": "c80",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c78"
+   },
+   "hint": "Restore 5,000 citizens."
+  }
+ ]
+}

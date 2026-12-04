@@ -1,0 +1,52 @@
+{
+ "scenes": [
+  {
+   "id": "c73",
+   "title": "A New Light",
+   "bg": "mansion_living",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 73\nA New Light"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Peter… sit down."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Is something wrong?"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Nothing's wrong. We're going to be parents."
+    },
+    {
+     "s": "narrator",
+     "t": "Peter Parker — defeater of Zero, wielder of the White Light — faints."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "expecting"
+     ],
+     "unset": []
+    }
+   ],
+   "next": "c74",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c72"
+   },
+   "hint": "Go home and rest."
+  }
+ ]
+}

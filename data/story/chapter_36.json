@@ -1,0 +1,57 @@
+{
+ "scenes": [
+  {
+   "id": "c36",
+   "title": "Top 10 Heroes",
+   "bg": "hero_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 36\nTop 10 Heroes"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "The new hero rankings glow over the capital. #1 Peter Parker. #2 Elena Parker. #3 Bruce Kaizer. … #9 John Reyes."
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "Number nine! That's… that's good, right?"
+    },
+    {
+     "s": "masque",
+     "e": "normal",
+     "t": "(whisper) Ninth. Behind everyone he saved. How long before he forgets you exist?"
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "…Shut up.",
+     "think": true
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "rankings_published"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c36"
+    }
+   ],
+   "next": "c37",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c35"
+   },
+   "hint": "Find Bruce, tap him and choose Fight."
+  }
+ ]
+}

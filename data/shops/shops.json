@@ -84,7 +84,14 @@
     "snack",
     "energy_drink",
     "pet_food",
-    "potion_small"
+    "potion_small",
+    "food_vegetables",
+    "food_fruits",
+    "food_juice",
+    "food_soft_drink",
+    "food_snacks",
+    "food_chocolate",
+    "food_cookies"
    ]
   },
   "pet_shop": {
@@ -96,8 +103,25 @@
     "dog_shiba",
     "parrot_sky",
     "rabbit_snow",
-    "cat_void",
-    "dragon_ember"
+    "robo_pup",
+    "red_panda",
+    "lantern_fox",
+    "fox_spirit",
+    "deer_mystic",
+    "wolf_ice",
+    "wolf_flame",
+    "griffin",
+    "dragon_ember",
+    "phoenix_sky",
+    "fox_shadow",
+    "serpent_ice",
+    "serpent_thunder",
+    "cosmic_cat",
+    "pegasus",
+    "cosmic_steed",
+    "qilin",
+    "guardian_lion",
+    "legend_beast_a"
    ]
   },
   "showroom": {
@@ -108,8 +132,11 @@
     "scooter",
     "motorbike",
     "city_car",
+    "luxury_car",
     "sports_car",
-    "hover_car"
+    "hover_car",
+    "spaceship",
+    "star_cruiser"
    ]
   },
   "garage": {
@@ -130,6 +157,140 @@
     "luxury_apartment",
     "villa",
     "mansion"
+   ]
+  },
+  "food_court": {
+   "name": "Nexa Food Court",
+   "bg": "restaurant",
+   "desc": "Food from every district — and a few other planets.",
+   "items": [
+    "food_moon_tea",
+    "food_cosmic_candy",
+    "food_star_soup",
+    "food_crystal_fruit",
+    "food_galaxy_burger",
+    "food_soft_drink",
+    "food_juice",
+    "food_coffee",
+    "food_snacks",
+    "food_milkshake",
+    "food_pani_puri",
+    "food_dinner_meal",
+    "food_lunch_thali",
+    "food_breakfast",
+    "food_vegetables",
+    "food_fruits",
+    "food_cookies",
+    "food_chocolate",
+    "food_ice_cream",
+    "food_donuts",
+    "food_cake",
+    "food_pasta",
+    "food_biryani",
+    "food_fried_rice",
+    "food_sushi",
+    "food_ramen",
+    "food_noodles",
+    "food_fried_chicken",
+    "food_fries",
+    "food_sandwich",
+    "food_burger",
+    "food_pizza"
+   ]
+  },
+  "cafe": {
+   "name": "Moonlight Café",
+   "bg": "cafe",
+   "items": [
+    "food_moon_tea",
+    "food_coffee",
+    "food_milkshake",
+    "food_cake",
+    "food_donuts",
+    "food_ice_cream",
+    "food_sandwich",
+    "food_cookies"
+   ]
+  },
+  "weapon_shop": {
+   "name": "Orin's Armoury",
+   "bg": "weapon_shop",
+   "desc": "Blades, bows, staffs and things that hum.",
+   "items": [
+    "wpn_training_sword",
+    "wpn_steel_katana",
+    "wpn_twin_fangs",
+    "wpn_iron_greatsword",
+    "wpn_hunter_spear",
+    "wpn_storm_bow",
+    "wpn_plasma_pistol",
+    "wpn_crystal_staff",
+    "ore_iron"
+   ]
+  },
+  "forge": {
+   "name": "Orin's Forge (crafting)",
+   "type": "forge",
+   "bg": "weapon_shop",
+   "desc": "Bring materials and coins. Orin crafts legendary weapons.",
+   "recipes": {
+    "wpn_shadow_dagger": {
+     "shadow_essence": 2,
+     "ore_iron": 3
+    },
+    "wpn_ember_blade": {
+     "ember_core": 3,
+     "ore_iron": 4
+    },
+    "wpn_frost_glaive": {
+     "frost_gem": 3,
+     "ore_iron": 4
+    },
+    "wpn_gravity_hammer": {
+     "tech_chip": 5,
+     "ore_star": 3
+    },
+    "wpn_nano_blades": {
+     "tech_chip": 6,
+     "crystal_shard": 2
+    },
+    "wpn_void_scythe": {
+     "void_dust": 4,
+     "shadow_essence": 2
+    },
+    "wpn_sunlance": {
+     "ore_star": 5,
+     "storm_cell": 3
+    },
+    "wpn_warden_greatblade": {
+     "ancient_relic": 3,
+     "ore_star": 6
+    },
+    "wpn_monarch_blade": {
+     "shadow_essence": 8,
+     "ancient_relic": 2
+    },
+    "wpn_aegis_spear": {
+     "ancient_relic": 3,
+     "frost_gem": 4
+    },
+    "wpn_quantum_bow": {
+     "ore_star": 8,
+     "storm_cell": 4
+    }
+   },
+   "items": [
+    "wpn_shadow_dagger",
+    "wpn_ember_blade",
+    "wpn_frost_glaive",
+    "wpn_gravity_hammer",
+    "wpn_nano_blades",
+    "wpn_void_scythe",
+    "wpn_sunlance",
+    "wpn_warden_greatblade",
+    "wpn_monarch_blade",
+    "wpn_aegis_spear",
+    "wpn_quantum_bow"
    ]
   }
  }

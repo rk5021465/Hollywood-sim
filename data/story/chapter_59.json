@@ -1,0 +1,53 @@
+{
+ "scenes": [
+  {
+   "id": "c59",
+   "title": "Shadows Answer",
+   "bg": "planet_img_umbra",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 59\nShadows Answer"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "ARISE."
+    },
+    {
+     "s": "narrator",
+     "t": "On Umbra, a thousand shadows rise at once."
+    },
+    {
+     "cmd": "shadow",
+     "id": "morrow"
+    },
+    {
+     "cmd": "shadow",
+     "id": "ashka"
+    },
+    {
+     "s": "shadow_echo",
+     "e": "normal",
+     "t": "The Monarch's heir commands with respect. The dead will follow you to the end of everything."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c59"
+    }
+   ],
+   "next": "c60",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c58",
+    "planets_cleared_gt": 6
+   },
+   "hint": "Defeat at least 7 planet bosses."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c95",
+   "title": "Bruce Becomes No. 1",
+   "bg": "hero_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 95\nBruce Becomes No. 1"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "Peter steps back from the rankings. Bruce becomes Nexa's No. 1 hero. He cries. He'll deny it."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c95"
+    }
+   ],
+   "next": "c96",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c94"
+   },
+   "hint": "Visit Oa"
+  }
+ ]
+}

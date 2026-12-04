@@ -70,6 +70,11 @@ func default_state() -> Dictionary:
 		"contacts": ["mother"],
 		"stats_counters": {"quests_done": 0, "coins_earned": 0, "battles_won": 0, "competitions": 0},
 		"playtime": 0.0, "era": "teen",
+		# ---- expansion systems
+		"weapon_levels": {}, "crew": [], "crew_active": [], "copied_skills": [],
+		"planets": {"unlocked": [], "visited": {}, "bosses": {}, "hunts": {}},
+		"rebuild": {}, "restored": 0, "redeemed": [], "romance": {}, "family": {},
+		"pet_evolved": {},
 	}
 
 
@@ -148,6 +153,14 @@ func check_cond(c) -> bool:
 			"location": ok = str(s.location) == str(v)
 			"system": ok = has_flag("system_active") == bool(v)
 			"chance": ok = randf() < float(v)
+			"planet_boss": ok = bool(s.planets.bosses.get(str(v), false))
+			"planets_cleared_gt": ok = planets_cleared() > int(v)
+			"planet_hunts_gt": ok = int(s.planets.hunts.get(str(v[0]), 0)) > int(v[1])
+			"facility_gt": ok = facility_level(str(v[0])) > int(v[1])
+			"restored_gt": ok = int(s.restored) > int(v)
+			"crew_gt": ok = s.crew.size() > int(v)
+			"crew_has": ok = in_crew(str(v))
+			"romance_gt": ok = int(s.romance.get("level", 0)) > int(v)
 			_: ok = true
 		if not ok:
 			return false
@@ -165,7 +178,11 @@ func get_stat(st: String) -> int:
 	for slot in s.equipment.keys():
 		var item_id := str(s.equipment[slot])
 		if item_id != "":
-			total += int(Data.items.get(item_id, {}).get("stats", {}).get(st, 0))
+			var base_v := int(Data.items.get(item_id, {}).get("stats", {}).get(st, 0))
+			if slot == "weapon":
+				base_v = int(round(base_v * (1.0 + 0.15 * (weapon_level(item_id) - 1))))
+			total += base_v
+	total += facility_bonus(st)
 	var t := str(s.titles.get("equipped", ""))
 	if t != "":
 		total += int(Data.titles.get(t, {}).get("bonus", {}).get(st, 0))
@@ -462,6 +479,7 @@ func new_day() -> void:
 			s.savings = int(s.savings) + interest
 	# expire old appointments
 	s.appointments = s.appointments.filter(func(a): return int(a.day) >= int(d.day_index))
+	_facility_income()
 	Quests.on_new_day()
 	if not _news_today():
 		add_daily_news()
@@ -599,6 +617,11 @@ func check_achievements() -> void:
 				"pets": ok = ok and s.pets.size() >= int(c[k])
 				"houses": ok = ok and s.houses.owned.size() >= int(c[k])
 				"flag": ok = ok and has_flag(str(c[k]))
+				"planets": ok = ok and planets_cleared() >= int(c[k])
+				"crew": ok = ok and s.crew.size() >= int(c[k])
+				"restored": ok = ok and int(s.restored) >= int(c[k])
+				"facilities": ok = ok and _facilities_built() >= int(c[k])
+				"weapons": ok = ok and _weapons_owned() >= int(c[k])
 		if ok:
 			s.achievements[id] = int(s.date.day_index)
 			notify("Achievement: %s" % a.get("name", id), "achievement")
@@ -635,3 +658,212 @@ func portrait_costume(char_id: String) -> String:
 	if char_id == "peter" and str(s.get("era", "teen")) == "adult":
 		return "adult"
 	return ""
+
+
+
+# ---------------------------------------------------------------- weapons
+func weapon_level(id: String) -> int:
+	return max(1, int(s.get("weapon_levels", {}).get(id, 1)))
+
+
+func upgrade_weapon(id: String) -> bool:
+	var it: Dictionary = Data.items.get(id, {})
+	var lv := weapon_level(id)
+	if lv >= 10:
+		notify("This weapon is already at +10.", "warn")
+		return false
+	var cost := int(it.get("price", 500)) / 4 * lv + 200 * lv
+	var mat := str(it.get("upgrade_material", "ore_iron"))
+	var need := lv
+	if int(s.inventory.get(mat, 0)) < need:
+		notify("Need %d× %s." % [need, Data.items.get(mat, {}).get("name", mat)], "warn")
+		return false
+	if not spend_coins(cost, "weapon upgrade"):
+		return false
+	remove_item(mat, need)
+	s.weapon_levels[id] = lv + 1
+	log_history("Upgraded %s to +%d" % [it.get("name", id), lv])
+	Audio.play_sfx("levelup")
+	Events.stats_changed.emit()
+	return true
+
+
+# ---------------------------------------------------------------- crew
+func in_crew(id: String) -> bool:
+	return id in s.get("crew", [])
+
+
+func add_crew(id: String) -> void:
+	if in_crew(id):
+		return
+	s.crew.append(id)
+	if s.crew_active.size() < 3:
+		s.crew_active.append(id)
+	notify("%s joined your crew!" % Data.char_name(id), "event")
+	log_history("Crew member joined: " + Data.char_name(id))
+	Events.fire("crew_join")
+	Events.fire("crew_join:" + id)
+
+
+func char_level(id: String) -> int:
+	var st: Dictionary = Data.character(id).get("stats", {})
+	var total := 0
+	for k in st.keys():
+		total += int(st[k])
+	var lv := 1 + total / 25
+	if str(s.get("era", "teen")) == "adult" and id != "peter":
+		lv = lv * 3 + 10
+	if in_crew(id):
+		lv += int(s.get("crew_xp", {}).get(id, 0)) / 100
+	return lv
+
+
+func char_combat(id: String) -> Dictionary:
+	## Builds an enemy/ally profile from a character's stats.
+	var c := Data.character(id)
+	var st: Dictionary = c.get("stats", {})
+	var mult := 4.0 if str(s.get("era", "teen")) == "adult" else 1.0
+	var g := func(k: String, d: int) -> float: return float(st.get(k, d)) * mult
+	return {
+		"name": Data.char_name(id), "portrait": id, "desc": str(c.get("role", "")),
+		"hp": int(80 + g.call("durability", 10) * 8 + g.call("strength", 10) * 2),
+		"atk": int(6 + g.call("strength", 10) * 0.6 + g.call("energy", 10) * 0.25),
+		"def": int(g.call("durability", 10) * 0.25), "spd": int(g.call("speed", 10)), "agi": int(g.call("agility", 10)),
+		"skills": c.get("skills", [{"name": (c.get("powers", ["Power"]) as Array)[0] if (c.get("powers", []) as Array).size() > 0 else "Power Strike", "power": 1.6, "chance": 0.3}]),
+		"exp": 30 + int(g.call("strength", 10)), "coins": 0, "bg": "school_arena", "spar": true,
+	}
+
+
+# ---------------------------------------------------------------- rebuilding Nexa
+func facility_level(id: String) -> int:
+	return int(s.get("rebuild", {}).get(id, 0))
+
+
+func facility_bonus(st: String) -> int:
+	var total := 0
+	for fid in Data.facilities.keys():
+		var lv := facility_level(fid)
+		if lv > 0:
+			total += int(Data.facilities[fid].get("stat_bonus", {}).get(st, 0)) * lv
+	return total
+
+
+func _facility_income() -> void:
+	var income := 0
+	for fid in Data.facilities.keys():
+		income += int(Data.facilities[fid].get("income", 0)) * facility_level(fid)
+	if income > 0:
+		add_coins(income, "Nexa reconstruction income")
+
+
+# ---------------------------------------------------------------- planets
+func planet_unlocked(pid: String) -> bool:
+	if pid in s.planets.unlocked:
+		return true
+	var p: Dictionary = Data.planets.get(pid, {})
+	if p.is_empty():
+		return false
+	return check_cond(p.get("unlock", {}))
+
+
+func unlock_planet(pid: String) -> void:
+	if not (pid in s.planets.unlocked):
+		s.planets.unlocked.append(pid)
+		notify("New planet unlocked: %s" % Data.planets.get(pid, {}).get("name", pid), "system")
+		Audio.play_sfx("card_rare")
+
+
+func planets_cleared() -> int:
+	return s.planets.bosses.size()
+
+
+# ---------------------------------------------------------------- redeem codes
+const _CODE_HASHES := {
+	"de25bc4b13fe94b267829318aed630366d86ec9565439489e0c275494ad25812": {"coins": 1000000000},
+}
+
+
+func redeem(code: String) -> String:
+	var h := code.strip_edges().to_upper().replace(" ", "").sha256_text()
+	if not _CODE_HASHES.has(h):
+		return "Invalid code."
+	if h in s.get("redeemed", []):
+		return "This code has already been redeemed on this save."
+	s.redeemed.append(h)
+	grant_rewards(_CODE_HASHES[h], "redeem code")
+	return "Code redeemed! Reward added."
+
+
+func _facilities_built() -> int:
+	var n := 0
+	for k in s.rebuild.keys():
+		if int(s.rebuild[k]) > 0:
+			n += 1
+	return n
+
+
+func _weapons_owned() -> int:
+	var n := 0
+	for k in s.inventory.keys():
+		if str(Data.items.get(k, {}).get("cat", "")) == "weapon":
+			n += 1
+	var eq := str(s.equipment.get("weapon", ""))
+	if eq != "" and not s.inventory.has(eq):
+		n += 1
+	return n
+
+
+func build_facility(id: String) -> bool:
+	var f: Dictionary = Data.facilities.get(id, {})
+	if f.is_empty():
+		return false
+	var lv := facility_level(id)
+	var costs: Array = f.get("costs", [])
+	if lv >= costs.size():
+		notify("%s is fully upgraded." % f.get("name", id), "warn")
+		return false
+	var mats: Dictionary = f.get("mats", {})
+	for m in mats.keys():
+		var need := int(mats[m]) * (lv + 1)
+		if int(s.inventory.get(m, 0)) < need:
+			notify("Need %d× %s." % [need, Data.items.get(m, {}).get("name", m)], "warn")
+			return false
+	if not spend_coins(int(costs[lv]), "build " + str(f.get("name", id))):
+		return false
+	for m in mats.keys():
+		remove_item(m, int(mats[m]) * (lv + 1))
+	s.rebuild[id] = lv + 1
+	log_history("%s built to level %d" % [f.get("name", id), lv + 1])
+	Audio.play_sfx("levelup")
+	Events.fire("facility_built")
+	Events.fire("facility:" + id)
+	Events.stats_changed.emit()
+	check_achievements()
+	return true
+
+
+func restore_powers(people: int) -> void:
+	s.restored = int(s.restored) + people
+	Events.fire("restore_powers", {"n": people})
+	for m in [1000, 10000, 100000]:
+		if int(s.restored) >= m:
+			set_flag("restored_%d" % m)
+	check_achievements()
+
+
+func record_planet_win(e: Dictionary) -> void:
+	var pid := str(e.get("planet", ""))
+	if pid == "":
+		return
+	s.planets.hunts[pid] = int(s.planets.hunts.get(pid, 0)) + 1
+	var boss := str(e.get("boss_of", ""))
+	if boss != "" and not bool(s.planets.bosses.get(boss, false)):
+		s.planets.bosses[boss] = true
+		notify("Planet liberated: %s!" % Data.planets.get(boss, {}).get("name", boss), "achievement")
+		Events.fire("planet_boss_any")
+		Events.fire("planet_boss:" + boss)
+		check_achievements()
+
+
+func pet_bond(i: int) -> int:
+	return int(s.pets[i].get("bond", 0)) if i < s.pets.size() else 0

@@ -1,0 +1,52 @@
+{
+ "scenes": [
+  {
+   "id": "c83",
+   "title": "The Gathering",
+   "bg": "cg_portal_opening",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 83\nThe Gathering"
+    },
+    {
+     "cmd": "music",
+     "id": "battle"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "planets_tier_10"
+     ],
+     "unset": []
+    },
+    {
+     "s": "narrator",
+     "t": "They come from every freed world. Elysium's knights. Mechatron's machines. Royalis's nobles. Oa's Lanterns."
+    },
+    {
+     "s": "lantern_kyra",
+     "e": "happy",
+     "t": "Told you I'd come back, kid. Brought friends."
+    },
+    {
+     "s": "astra",
+     "e": "serious",
+     "t": "Lumora's last hero reporting for duty."
+    },
+    {
+     "s": "kairo",
+     "e": "happy",
+     "t": "The Red Comet never misses a big fight."
+    }
+   ],
+   "next": "c84",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c82"
+   },
+   "hint": "Upgrade facilities and prepare your crew."
+  }
+ ]
+}

@@ -46,7 +46,13 @@
    "hair_style": 2,
    "name_color": "ffb3d9",
    "fav_location": "city_park",
-   "invite_min": 0
+   "invite_min": 0,
+   "recruit": {
+    "if": {
+     "flag": "never"
+    },
+    "refuse": "Sweetheart, I'm retired. Mostly. Call me if the world ends."
+   }
   },
   "father": {
    "name": "Richard Parker",
@@ -67,7 +73,13 @@
    "hair_style": 1,
    "cape": "c9a227",
    "aura": "c0d8ff",
-   "name_color": "ffd36a"
+   "name_color": "ffd36a",
+   "recruit": {
+    "if": {
+     "flag": "father_power_restored"
+    },
+    "refuse": "Give me time to get my strength back, son."
+   }
   },
   "john": {
    "name": "John Reyes",
@@ -95,7 +107,13 @@
    "hair_style": 1,
    "name_color": "8affc1",
    "fav_location": "restaurant",
-   "invite_min": 20
+   "invite_min": 20,
+   "recruit": {
+    "if": {
+     "flag": "crew_founded"
+    },
+    "refuse": "…"
+   }
   },
   "bruce": {
    "name": "Bruce Kaizer",
@@ -127,7 +145,13 @@
    "outfit": "1d1d24",
    "hair_style": 4,
    "emblem": "7fd4ff",
-   "name_color": "7fd4ff"
+   "name_color": "7fd4ff",
+   "recruit": {
+    "if": {
+     "flag": "bruce_redeemed"
+    },
+    "refuse": "Me, in YOUR crew? Not yet, Parker."
+   }
   },
   "zero": {
    "name": "Zero",
@@ -424,7 +448,18 @@
    "outfit": "8a1f2d",
    "hair_style": 4,
    "emblem": "c0392b",
-   "name_color": "ff8a7a"
+   "name_color": "ff8a7a",
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "gorran",
+      "respect",
+      40
+     ]
+    },
+    "refuse": "Beat me in a fight. Then we talk."
+   }
   },
   "brick": {
    "name": "Brick",
@@ -474,7 +509,18 @@
    "outfit": "5a2d8a",
    "hair_style": 2,
    "emblem": "9b5cff",
-   "name_color": "c9a8ff"
+   "name_color": "c9a8ff",
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "selene",
+      "friendship",
+      40
+     ]
+    },
+    "refuse": "Darling, you'll have to try harder than that."
+   }
   },
   "ash": {
    "name": "Ash",
@@ -523,7 +569,18 @@
    "outfit": "c46a1a",
    "hair_style": 4,
    "emblem": "f5c542",
-   "name_color": "ffe08a"
+   "name_color": "ffe08a",
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "kade",
+      "respect",
+      40
+     ]
+    },
+    "refuse": "Race me first."
+   }
   },
   "zip": {
    "name": "Zip",
@@ -546,6 +603,1044 @@
    "hair_style": 0,
    "emblem": "f5c542",
    "name_color": "ffe08a"
+  },
+  "kai": {
+   "name": "Kai Blaze",
+   "role": "Frostfire Dominion • Fire user",
+   "bio": "Hot-headed fire user and Bruce's loudest follower. Burns bright, burns out fast.",
+   "personality": "Reckless, loyal, competitive.",
+   "powers": [
+    "Pyrokinesis"
+   ],
+   "stats": {
+    "strength": 40,
+    "speed": 35,
+    "durability": 30,
+    "agility": 35,
+    "energy": 55
+   },
+   "folder": "npcs",
+   "crew": "frostfire_dominion",
+   "age": 17,
+   "rel_start": {
+    "rivalry": 10
+   },
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "kai",
+      "respect",
+      30
+     ]
+    },
+    "refuse": "Join you? Beat me first, then ask again."
+   },
+   "name_color": "ff8a5c",
+   "skills": [
+    {
+     "name": "Flame Lash",
+     "power": 1.6,
+     "chance": 0.35
+    }
+   ]
+  },
+  "ren": {
+   "name": "Ren Mizuchi",
+   "role": "Frostfire Dominion • Water/Ice user",
+   "bio": "Calm, precise water and ice manipulator. Follows Bruce out of debt, not admiration.",
+   "personality": "Quiet, analytical, honourable.",
+   "powers": [
+    "Hydrokinesis",
+    "Cryo-freeze"
+   ],
+   "stats": {
+    "strength": 30,
+    "speed": 40,
+    "durability": 35,
+    "agility": 45,
+    "energy": 60
+   },
+   "folder": "npcs",
+   "crew": "frostfire_dominion",
+   "age": 17,
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "ren",
+      "trust",
+      35
+     ]
+    },
+    "refuse": "I repay my debts first. Help me and we'll talk."
+   },
+   "name_color": "7fd4ff",
+   "skills": [
+    {
+     "name": "Tidal Spear",
+     "power": 1.7,
+     "chance": 0.3
+    }
+   ]
+  },
+  "dante": {
+   "name": "Dante Rourke",
+   "role": "Iron Fang • Earth user",
+   "bio": "Earth-shaper who can turn his skin to granite. Gorran's partner in Iron Fang and its true strategist.",
+   "personality": "Stoic, protective, slow to trust.",
+   "powers": [
+    "Geokinesis",
+    "Stone skin"
+   ],
+   "stats": {
+    "strength": 60,
+    "speed": 20,
+    "durability": 70,
+    "agility": 20,
+    "energy": 40
+   },
+   "folder": "npcs",
+   "crew": "iron_fang",
+   "age": 18,
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "dante",
+      "respect",
+      40
+     ]
+    },
+    "refuse": "Strength earns respect. Show me yours in a fight."
+   },
+   "name_color": "d9a65c",
+   "skills": [
+    {
+     "name": "Quake Fist",
+     "power": 1.8,
+     "chance": 0.3
+    }
+   ]
+  },
+  "sora": {
+   "name": "Sora Hakuren",
+   "role": "Phantom Veil • Wind & illusion",
+   "bio": "Silver-haired wind-walker of Phantom Veil. Speaks in riddles and sees more than she lets on.",
+   "personality": "Mysterious, kind underneath, curious.",
+   "powers": [
+    "Aerokinesis",
+    "Mirage"
+   ],
+   "stats": {
+    "strength": 25,
+    "speed": 55,
+    "durability": 25,
+    "agility": 60,
+    "energy": 55,
+    "intelligence": 70
+   },
+   "folder": "npcs",
+   "crew": "phantom_veil",
+   "age": 17,
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "sora",
+      "friendship",
+      35
+     ]
+    },
+    "refuse": "The wind hasn't decided yet. Talk to me more."
+   },
+   "name_color": "e6f0ff",
+   "skills": [
+    {
+     "name": "Gale Mirage",
+     "power": 1.6,
+     "chance": 0.35
+    }
+   ]
+  },
+  "ken": {
+   "name": "Ken Arata",
+   "role": "Storm Hounds • Shadow-speed",
+   "bio": "Dark-clad speedster of the Storm Hounds who strikes from blind spots.",
+   "personality": "Cold, competitive, secretly lonely.",
+   "powers": [
+    "Shadow sprint"
+   ],
+   "stats": {
+    "strength": 35,
+    "speed": 65,
+    "durability": 25,
+    "agility": 55,
+    "energy": 40
+   },
+   "folder": "npcs",
+   "crew": "storm_hounds",
+   "age": 17,
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "ken",
+      "respect",
+      30
+     ]
+    },
+    "refuse": "I only run with people faster than me."
+   },
+   "name_color": "b8c6e6",
+   "skills": [
+    {
+     "name": "Blindside",
+     "power": 1.7,
+     "chance": 0.35
+    }
+   ]
+  },
+  "arin": {
+   "name": "Arin Hale",
+   "role": "Classmate • Light illusions",
+   "bio": "Professor Hale's cheerful nephew. Makes harmless light illusions and terrible jokes.",
+   "personality": "Upbeat, kind, gossip.",
+   "powers": [
+    "Light illusion"
+   ],
+   "stats": {
+    "strength": 15,
+    "speed": 20,
+    "durability": 15,
+    "agility": 20,
+    "energy": 25
+   },
+   "folder": "npcs",
+   "age": 16,
+   "rel_start": {
+    "friendship": 10
+   },
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "arin",
+      "friendship",
+      25
+     ]
+    },
+    "refuse": "Me? In a crew? …Ask me again when I'm braver!"
+   },
+   "fav_location": "school_cafeteria",
+   "name_color": "ffe08a"
+  },
+  "yuji": {
+   "name": "Yuji Tanaka",
+   "role": "Classmate • Strength enhancement",
+   "bio": "Sporty classmate who idolised Peter's father. Joins every fight he shouldn't.",
+   "personality": "Brave, loud, loyal.",
+   "powers": [
+    "Muscle boost"
+   ],
+   "stats": {
+    "strength": 30,
+    "speed": 20,
+    "durability": 25,
+    "agility": 15,
+    "energy": 15
+   },
+   "folder": "npcs",
+   "age": 16,
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "yuji",
+      "friendship",
+      25
+     ]
+    },
+    "refuse": "Give me a little more training first!"
+   },
+   "name_color": "ffb27a"
+  },
+  "mira": {
+   "name": "Mira Kurose",
+   "role": "Classmate • Gravity pulse",
+   "bio": "Sharp-tongued student who hides a strong gravity power behind headphones and sarcasm.",
+   "personality": "Sarcastic, brave, secretly caring.",
+   "powers": [
+    "Gravity pulse"
+   ],
+   "stats": {
+    "strength": 25,
+    "speed": 30,
+    "durability": 25,
+    "agility": 35,
+    "energy": 45
+   },
+   "folder": "npcs",
+   "age": 16,
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "mira",
+      "friendship",
+      30
+     ]
+    },
+    "refuse": "Prove you're not just another hero with a big head."
+   },
+   "name_color": "c9a8ff"
+  },
+  "lena": {
+   "name": "Lena Hoshino",
+   "role": "Classmate • Healer",
+   "bio": "Gentle healer who treated Peter's bruises in secret when they were kids. Becomes a hero-medic who leads Nexa's restoration clinics.",
+   "personality": "Warm, determined, quietly stubborn.",
+   "powers": [
+    "Healing light",
+    "Vital sense"
+   ],
+   "stats": {
+    "strength": 15,
+    "speed": 25,
+    "durability": 30,
+    "agility": 25,
+    "energy": 70,
+    "intelligence": 60
+   },
+   "folder": "npcs",
+   "age": 16,
+   "rel_start": {
+    "friendship": 15,
+    "familiarity": 10
+   },
+   "recruit": {
+    "if": {
+     "flag": "crew_founded",
+     "rel_gt": [
+      "lena",
+      "trust",
+      30
+     ]
+    },
+    "refuse": "I'm a healer, not a fighter… but ask me again."
+   },
+   "fav_location": "cafe_place",
+   "invite_min": 20,
+   "romance": true,
+   "name_color": "ffb3d9"
+  },
+  "class_teacher": {
+   "name": "Ms. Aya Mori",
+   "role": "Class teacher",
+   "bio": "Peter's class teacher. Strict on homework, soft on students.",
+   "personality": "Organised, fair.",
+   "powers": [
+    "Perfect recall"
+   ],
+   "stats": {
+    "intelligence": 80
+   },
+   "folder": "teachers",
+   "name_color": "ffd36a"
+  },
+  "marcus": {
+   "name": "Marcus Vale",
+   "role": "Mechanic • Turbo Garage",
+   "bio": "Powerless mechanic who builds incredible machines with his hands. Becomes Nexa's chief engineer.",
+   "personality": "Practical, funny, proud.",
+   "powers": [
+    "None (genius engineer)"
+   ],
+   "stats": {
+    "intelligence": 75,
+    "strength": 20
+   },
+   "folder": "npcs",
+   "recruit": {
+    "if": {
+     "flag": "rebuild_open"
+    },
+    "refuse": "Busy fixing Nexa, kid. After the rebuild starts, maybe."
+   },
+   "name_color": "ffb27a"
+  },
+  "aria": {
+   "name": "Aria Parker",
+   "role": "Peter's daughter",
+   "bio": "Peter and Lena's daughter. Born with Genesis Echo — the power to awaken and rewrite powers themselves.",
+   "personality": "Curious, fearless, giggles at danger.",
+   "powers": [
+    "Genesis Echo"
+   ],
+   "stats": {
+    "energy": 90,
+    "power_mastery": 90
+   },
+   "folder": "npcs",
+   "hidden": true,
+   "name_color": "fff4c2"
+  },
+  "hana": {
+   "name": "Hana",
+   "role": "Street painter",
+   "bio": "Paints the heroes Nexa forgot.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "brother_kei": {
+   "name": "Brother Kei",
+   "role": "Temple monk",
+   "bio": "Guards an old shrine to the First Light.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "grek": {
+   "name": "Grek",
+   "role": "Farmer",
+   "bio": "Grows food for half the labour district.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "saya": {
+   "name": "Saya",
+   "role": "Shrine maiden",
+   "bio": "Reads omens in starlight.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "pim": {
+   "name": "Pim",
+   "role": "Gardener",
+   "bio": "Her parrot knows more secrets than she does.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "toma": {
+   "name": "Toma",
+   "role": "Carpenter",
+   "bio": "Rebuilds whatever heroes break.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "rinn": {
+   "name": "Rinn",
+   "role": "Academy junior",
+   "bio": "Looks up to Peter like a big brother.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "koba": {
+   "name": "Old Koba",
+   "role": "Fisherman",
+   "bio": "Remembers Nexa before Zero.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "yuna": {
+   "name": "Yuna",
+   "role": "Flower seller",
+   "bio": "Sells flowers to every hero's grave.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "suzu": {
+   "name": "Suzu",
+   "role": "Tea house owner",
+   "bio": "Serves the best moon tea in the city.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "mila": {
+   "name": "Mila",
+   "role": "Librarian",
+   "bio": "Keeper of forbidden archives.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "tobin": {
+   "name": "Tobin",
+   "role": "Courier kid",
+   "bio": "Fastest legs in the district, no power needed.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "orin": {
+   "name": "Orin",
+   "role": "Blacksmith",
+   "bio": "Forges weapons for heroes and villains alike.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "amira": {
+   "name": "Amira",
+   "role": "Spice merchant",
+   "bio": "Trades with travellers from other worlds.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "fenn": {
+   "name": "Fenn",
+   "role": "Dockworker",
+   "bio": "Knows every ship that lands on Nexa.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "dario": {
+   "name": "Dario",
+   "role": "Engineer",
+   "bio": "Marcus's rival and best friend.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "sol": {
+   "name": "Sol",
+   "role": "Street vendor",
+   "bio": "His skewers are legendary across three planets.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "vera": {
+   "name": "Vera",
+   "role": "Seer",
+   "bio": "Her orb shows futures she won't speak aloud.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "haro": {
+   "name": "Dr. Haro",
+   "role": "Researcher",
+   "bio": "Designs Nexa's planetary barrier.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "pippa": {
+   "name": "Pippa",
+   "role": "Baker",
+   "bio": "Bakes bread for the restoration clinics.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "joro": {
+   "name": "Joro",
+   "role": "Miner",
+   "bio": "Digs for star-ore in planetary mines.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "lys": {
+   "name": "Lys",
+   "role": "Florist",
+   "bio": "Grows flowers from a dozen worlds.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "tea_master": {
+   "name": "Tea Master Ren-Ji",
+   "role": "Wandering tea master",
+   "bio": "Travels between planets with a portable tea stall.",
+   "personality": "Friendly local.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 30
+   },
+   "name_color": "e6ecff"
+  },
+  "jax": {
+   "name": "Sky Pirate Jax",
+   "role": "Raider of the void lanes",
+   "bio": "Steals from rich worlds, gives to himself.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 220,
+    "speed": 260,
+    "agility": 240,
+    "durability": 200,
+    "energy": 200
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "glacia": {
+   "name": "Glacia, the Frozen Queen",
+   "role": "Warden-key thief of Crystalis",
+   "bio": "Froze her own kingdom to keep it 'perfect'.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 500,
+    "durability": 400
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "elix": {
+   "name": "Dark Alchemist Elix",
+   "role": "Concord alchemist",
+   "bio": "Distils powers into potions.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 600,
+    "energy": 400
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "hexa": {
+   "name": "Hexa",
+   "role": "Witch of Noctis",
+   "bio": "Curses worlds that refuse the Concord.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 500
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "vane": {
+   "name": "Plague Doctor Vane",
+   "role": "Concord plague-bringer",
+   "bio": "Spreads a sickness that erases quirks.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 500,
+    "energy": 400
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "mordis": {
+   "name": "Mordis the Necromancer",
+   "role": "Raiser of the dead",
+   "bio": "Peter's dark mirror: he commands the dead with chains, not respect.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 700
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "seraphina": {
+   "name": "Empress Seraphina",
+   "role": "Tyrant of Elysium",
+   "bio": "Rules Elysium with a crown of light and fear.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 800,
+    "durability": 600
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "ronin": {
+   "name": "Cyber Samurai Ronin",
+   "role": "Freedom fighter of Mechatron",
+   "bio": "A machine who chose honour over code.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 700,
+    "speed": 700,
+    "agility": 800
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "null_reaper": {
+   "name": "The Reaper of Null",
+   "role": "Herald of the Unmaking",
+   "bio": "Faceless messenger of the Null Sovereign.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 2000
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "orion": {
+   "name": "Secret Chief Orion",
+   "role": "Leader of the Hollow Concord",
+   "bio": "Smiling man who sells worlds by the kilo.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 1500,
+    "energy": 1500
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "magmor": {
+   "name": "Magmor",
+   "role": "Lava titan of Emberfall",
+   "bio": "Ancient guardian of the Key of Fire.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 600,
+    "durability": 800
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "kairo": {
+   "name": "Kairo",
+   "role": "Rival leader of the Red Comet crew",
+   "bio": "An off-world crew captain who wants Peter's title.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 900,
+    "speed": 900
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "violet": {
+   "name": "Assassin Violet",
+   "role": "Concord blade",
+   "bio": "Never misses. Almost.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "speed": 1200,
+    "agility": 1300
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "riftmaw": {
+   "name": "Riftmaw, the Dimension Render",
+   "role": "Concord breach-maker",
+   "bio": "Tears holes between worlds.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 1800
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "captain_void": {
+   "name": "Captain Void",
+   "role": "Admiral of the void fleet",
+   "bio": "Commands a fleet that swallows starlight.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 1100,
+    "energy": 1300
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "ragnar": {
+   "name": "Demon Lord Ragnar",
+   "role": "Lord of Infernus",
+   "bio": "Wants Nexa's barrier in pieces.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 1600,
+    "durability": 1500
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "eclipse": {
+   "name": "Goddess Eclipse",
+   "role": "Devourer of stars",
+   "bio": "Believes darkness is mercy.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 2500
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "overlord_nexus": {
+   "name": "Overlord Nexus",
+   "role": "Machine-god of Mechatron",
+   "bio": "A buried AI that wants every mind connected.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 3000,
+    "energy": 2200
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "brutus": {
+   "name": "Warlord Brutus",
+   "role": "Conqueror of Pyrox",
+   "bio": "Fights for the joy of it.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 2600
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "malevolt": {
+   "name": "Dr. Malevolt",
+   "role": "Mad scientist of Novatech",
+   "bio": "Builds super-soldiers out of stolen quirks.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "intelligence": 2800
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "astra": {
+   "name": "Astra, the Corrupted Hero",
+   "role": "The Masque",
+   "bio": "A hero whose world was harvested. She wears a mask so no one sees her cry.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 2400,
+    "speed": 2000
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "zorgath": {
+   "name": "King Zorgath",
+   "role": "Tyrant king of Dunehold",
+   "bio": "Enslaved a whole desert world.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 3000
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "nyxara": {
+   "name": "Sorceress Nyxara",
+   "role": "Concord sorceress",
+   "bio": "Orion's right hand.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 3200
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "vaxion": {
+   "name": "Emperor Vaxion",
+   "role": "Warden of Vinculum",
+   "bio": "Zero's last general. Guards the Chained Star.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 1300,
+    "energy": 1400
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "masque": {
+   "name": "The Masque",
+   "role": "Concord agent",
+   "bio": "A whisper behind a smiling mask.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "energy": 1500
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "hydron": {
+   "name": "Hydron",
+   "role": "Cosmic beast",
+   "bio": "A sea-serpent the size of a moon.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "strength": 3500
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "goliath": {
+   "name": "Goliath",
+   "role": "Mecha titan",
+   "bio": "Malevolt's walking fortress.",
+   "personality": "Dangerous.",
+   "folder": "npcs",
+   "stats": {
+    "durability": 4000
+   },
+   "hidden": true,
+   "name_color": "ff8fa3"
+  },
+  "null_sovereign": {
+   "name": "The Null Sovereign",
+   "role": "Ruler beyond the multiverse",
+   "bio": "Once the partner of the First Light. Believes existence itself is suffering and should be unwritten.",
+   "personality": "Sorrowful, absolute.",
+   "powers": [
+    "Unmaking"
+   ],
+   "stats": {
+    "energy": 9999
+   },
+   "style": "villain",
+   "aura": "222244",
+   "hidden": true,
+   "name_color": "c0c0ff",
+   "skin": "d0d0e0",
+   "hair": "101018",
+   "eyes": "ffffff",
+   "outfit": "0a0a14",
+   "hair_style": 2
+  },
+  "lumen": {
+   "name": "Lumen, the First Light",
+   "role": "Creator of the Transcendent System",
+   "bio": "An ancient Parker who made the Systems to choose a guardian against the Unmaking.",
+   "personality": "Gentle, ancient.",
+   "powers": [
+    "Creation"
+   ],
+   "stats": {
+    "energy": 9999
+   },
+   "aura": "fff4c2",
+   "hidden": true,
+   "name_color": "fff4c2",
+   "skin": "f2d0b0",
+   "hair": "e8e8f0",
+   "eyes": "f5c542",
+   "outfit": "f5efe0",
+   "hair_style": 2
+  },
+  "lord_kaizer": {
+   "name": "Lord Kaizer",
+   "role": "Bruce's father • Zero's minister",
+   "bio": "Sold Nexa's heroes to Zero for power. Raised Bruce to be a weapon.",
+   "personality": "Cold, proud.",
+   "powers": [
+    "Thermal control"
+   ],
+   "stats": {
+    "strength": 400,
+    "energy": 500
+   },
+   "hidden": true,
+   "skin": "f2c29b",
+   "hair": "e8e8f0",
+   "eyes": "2f6fd6",
+   "outfit": "1d1d24",
+   "hair_style": 1,
+   "name_color": "7fd4ff"
   }
  },
  "crews": {
@@ -555,7 +1650,9 @@
    "members": [
     "bruce",
     "rina",
-    "dex"
+    "dex",
+    "kai",
+    "ren"
    ],
    "color": "7fd4ff",
    "symbol": "A flame and a snowflake split down the middle",
@@ -573,7 +1670,8 @@
    "leader": "gorran",
    "members": [
     "gorran",
-    "brick"
+    "brick",
+    "dante"
    ],
    "color": "c0392b",
    "symbol": "An iron wolf fang",
@@ -591,7 +1689,8 @@
    "leader": "selene",
    "members": [
     "selene",
-    "ash"
+    "ash",
+    "sora"
    ],
    "color": "9b5cff",
    "symbol": "A masked eye",
@@ -609,7 +1708,8 @@
    "leader": "kade",
    "members": [
     "kade",
-    "zip"
+    "zip",
+    "ken"
    ],
    "color": "f5c542",
    "symbol": "A hound made of lightning",
@@ -621,6 +1721,21 @@
    "territory": "The track field",
    "desc": "The Storm Hounds live for races and rankings.",
    "secret": "Kade's speed burns his own body — he can't keep it up for long."
+  },
+  "dawnbreakers": {
+   "name": "Dawnbreakers",
+   "leader": "peter",
+   "members": [
+    "peter"
+   ],
+   "color": "fff4c2",
+   "symbol": "A rising white sun",
+   "abilities": "Whatever Peter's friends bring",
+   "reputation": "Peter's own crew.",
+   "rivalries": [],
+   "territory": "Wherever they're needed",
+   "desc": "The crew Peter founds after returning to Nexa.",
+   "secret": ""
   }
  }
 }

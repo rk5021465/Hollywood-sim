@@ -1,0 +1,62 @@
+{
+ "scenes": [
+  {
+   "id": "c51",
+   "title": "Fractured Crew",
+   "bg": "hero_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 51\nFractured Crew"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "bruce",
+     "e": "angry",
+     "t": "He's a traitor. We take him down."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "He's our friend. We bring him home."
+    },
+    {
+     "s": "lena",
+     "e": "serious",
+     "t": "John's sister — I found her file. Her illness is real. I think I can treat it."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Lena…"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Go get your friend back. I'll handle the medicine."
+    },
+    {
+     "cmd": "rel",
+     "npc": "lena",
+     "add": {
+      "trust": 10
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c51"
+    }
+   ],
+   "next": "c52",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c50"
+   },
+   "hint": "Search Hiddenia and explore for clues."
+  }
+ ]
+}

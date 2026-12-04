@@ -1,0 +1,88 @@
+{
+ "scenes": [
+  {
+   "id": "c88",
+   "title": "The Last Choice",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 88\nThe Last Choice"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "system",
+     "t": "THE TRANSCENDENT SYSTEM REQUESTS A DECISION. Destroy all Systems forever — or become their Keeper."
+    },
+    {
+     "choice": [
+      {
+       "t": "Become the Keeper — protect every world.",
+       "goto": "c88a",
+       "flags": [
+        "keeper"
+       ]
+      },
+      {
+       "t": "Destroy the Systems — let worlds grow on their own.",
+       "goto": "c88b",
+       "flags": [
+        "systems_freed"
+       ]
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "c88a"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "I'll keep watch. Not as a ruler. As a friend."
+    },
+    {
+     "cmd": "goto",
+     "label": "c88e"
+    },
+    {
+     "cmd": "label",
+     "name": "c88b"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "No more chosen ones. Everyone chooses for themselves."
+    },
+    {
+     "cmd": "label",
+     "name": "c88e"
+    },
+    {
+     "s": "aria",
+     "e": "happy",
+     "t": "Daddy, can I help her?"
+    },
+    {
+     "s": "narrator",
+     "t": "Aria takes the Null Sovereign's hand. Genesis Echo flows — not unwriting, but rewriting. The Sovereign's sorrow becomes something gentler. Memory. Rest."
+    },
+    {
+     "s": "null_sovereign",
+     "e": "happy",
+     "t": "…Lumen. You found a better answer than I did."
+    }
+   ],
+   "next": "c89",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

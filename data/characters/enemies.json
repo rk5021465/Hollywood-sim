@@ -286,7 +286,7 @@
    "def": 30,
    "spd": 50,
    "agi": 40,
-   "bg": "city_street_night",
+   "bg": "p1_crews_street",
    "exp": 900,
    "coins": 500,
    "rep": 10
@@ -317,6 +317,5377 @@
      "chance": 0.15
     }
    ]
+  },
+  "pl_emberfall_mob": {
+   "name": "Emberfall Magma Hound",
+   "desc": "A native threat of Emberfall.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_emberfall",
+   "exp": 150,
+   "coins": 120,
+   "planet": "emberfall",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_emberfall_boss": {
+   "name": "Magmor",
+   "desc": "The master of Emberfall.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_emberfall",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "emberfall",
+   "boss_of": "emberfall",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "portrait": "magmor"
+  },
+  "pl_crystalis_mob": {
+   "name": "Crystalis Frost Wraith",
+   "desc": "A native threat of Crystalis.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_crystalis",
+   "exp": 150,
+   "coins": 120,
+   "planet": "crystalis",
+   "drop": {
+    "frost_gem": 1
+   }
+  },
+  "pl_crystalis_boss": {
+   "name": "Glacia, the Frozen Queen",
+   "desc": "The master of Crystalis.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_crystalis",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "crystalis",
+   "boss_of": "crystalis",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "frost_gem": 3,
+    "quirk_core": 1
+   },
+   "portrait": "glacia"
+  },
+  "pl_elysium_mob": {
+   "name": "Elysium Rogue Knight",
+   "desc": "A native threat of Elysium.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_elysium",
+   "exp": 150,
+   "coins": 120,
+   "planet": "elysium",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_elysium_boss": {
+   "name": "Empress Seraphina",
+   "desc": "The master of Elysium.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_elysium",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "elysium",
+   "boss_of": "elysium",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "portrait": "seraphina"
+  },
+  "pl_xenora_mob": {
+   "name": "Xenora Jungle Brute",
+   "desc": "A native threat of Xenora.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_xenora",
+   "exp": 150,
+   "coins": 120,
+   "planet": "xenora",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_xenora_boss": {
+   "name": "Plague Doctor Vane",
+   "desc": "The master of Xenora.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_xenora",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "xenora",
+   "boss_of": "xenora",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "portrait": "vane"
+  },
+  "pl_verdant_mob": {
+   "name": "Verdant Thornback",
+   "desc": "A native threat of Verdant.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_verdant",
+   "exp": 150,
+   "coins": 120,
+   "planet": "verdant",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_verdant_boss": {
+   "name": "Overseer Verdant",
+   "desc": "The master of Verdant.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_verdant",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "verdant",
+   "boss_of": "verdant",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_aquara_mob": {
+   "name": "Aquara Abyssal Eel",
+   "desc": "A native threat of Aquara.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_aquara",
+   "exp": 150,
+   "coins": 120,
+   "planet": "aquara",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_aquara_boss": {
+   "name": "Devourer Aquara",
+   "desc": "The master of Aquara.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_aquara",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "aquara",
+   "boss_of": "aquara",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_skyreach_mob": {
+   "name": "Skyreach Sky Manta",
+   "desc": "A native threat of Skyreach.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_skyreach",
+   "exp": 150,
+   "coins": 120,
+   "planet": "skyreach",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_skyreach_boss": {
+   "name": "Sky Pirate Jax",
+   "desc": "The master of Skyreach.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_skyreach",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "skyreach",
+   "boss_of": "skyreach",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "portrait": "jax"
+  },
+  "pl_noctis_mob": {
+   "name": "Noctis Shade Stalker",
+   "desc": "A native threat of Noctis.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_noctis",
+   "exp": 150,
+   "coins": 120,
+   "planet": "noctis",
+   "drop": {
+    "shadow_essence": 1
+   }
+  },
+  "pl_noctis_boss": {
+   "name": "Hexa",
+   "desc": "The master of Noctis.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_noctis",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "noctis",
+   "boss_of": "noctis",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "shadow_essence": 3,
+    "quirk_core": 1
+   },
+   "portrait": "hexa"
+  },
+  "pl_prismora_mob": {
+   "name": "Prismora Prism Stalker",
+   "desc": "A native threat of Prismora.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_prismora",
+   "exp": 150,
+   "coins": 120,
+   "planet": "prismora",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_prismora_boss": {
+   "name": "Behemoth Prismora",
+   "desc": "The master of Prismora.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_prismora",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "prismora",
+   "boss_of": "prismora",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_sylvara_mob": {
+   "name": "Sylvara Thornback",
+   "desc": "A native threat of Sylvara.",
+   "color": "556677",
+   "hp": 300,
+   "atk": 80,
+   "def": 8,
+   "spd": 45,
+   "agi": 30,
+   "bg": "planet_img_sylvara",
+   "exp": 150,
+   "coins": 120,
+   "planet": "sylvara",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_sylvara_boss": {
+   "name": "Monarch Sylvara",
+   "desc": "The master of Sylvara.",
+   "hp": 900,
+   "atk": 120,
+   "def": 12,
+   "spd": 58,
+   "agi": 42,
+   "bg": "planet_img_sylvara",
+   "music": "boss",
+   "exp": 600,
+   "coins": 600,
+   "planet": "sylvara",
+   "boss_of": "sylvara",
+   "rep": 4,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_mechatron_mob": {
+   "name": "Mechatron Rogue Drone",
+   "desc": "A native threat of Mechatron.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_mechatron",
+   "exp": 424,
+   "coins": 240,
+   "planet": "mechatron",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_mechatron_boss": {
+   "name": "Overlord Nexus",
+   "desc": "The master of Mechatron.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_mechatron",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "mechatron",
+   "boss_of": "mechatron",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "portrait": "overlord_nexus"
+  },
+  "pl_voidara_mob": {
+   "name": "Voidara Void Phantom",
+   "desc": "A native threat of Voidara.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_voidara",
+   "exp": 424,
+   "coins": 240,
+   "planet": "voidara",
+   "drop": {
+    "void_dust": 1
+   }
+  },
+  "pl_voidara_boss": {
+   "name": "Captain Void",
+   "desc": "The master of Voidara.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_voidara",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "voidara",
+   "boss_of": "voidara",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "void_dust": 3,
+    "quirk_core": 1
+   },
+   "portrait": "captain_void"
+  },
+  "pl_royalis_mob": {
+   "name": "Royalis Rogue Knight",
+   "desc": "A native threat of Royalis.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_royalis",
+   "exp": 424,
+   "coins": 240,
+   "planet": "royalis",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_royalis_boss": {
+   "name": "Sorceress Nyxara",
+   "desc": "The master of Royalis.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_royalis",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "royalis",
+   "boss_of": "royalis",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "portrait": "nyxara"
+  },
+  "pl_infernus_mob": {
+   "name": "Infernus Magma Hound",
+   "desc": "A native threat of Infernus.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_infernus",
+   "exp": 424,
+   "coins": 240,
+   "planet": "infernus",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_infernus_boss": {
+   "name": "Demon Lord Ragnar",
+   "desc": "The master of Infernus.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_infernus",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "infernus",
+   "boss_of": "infernus",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "portrait": "ragnar"
+  },
+  "pl_coralis_mob": {
+   "name": "Coralis Abyssal Eel",
+   "desc": "A native threat of Coralis.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_coralis",
+   "exp": 424,
+   "coins": 240,
+   "planet": "coralis",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_coralis_boss": {
+   "name": "Hydron",
+   "desc": "The master of Coralis.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_coralis",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "coralis",
+   "boss_of": "coralis",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "portrait": "hydron"
+  },
+  "pl_darkholm_mob": {
+   "name": "Darkholm Shade Stalker",
+   "desc": "A native threat of Darkholm.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_darkholm",
+   "exp": 424,
+   "coins": 240,
+   "planet": "darkholm",
+   "drop": {
+    "shadow_essence": 1
+   }
+  },
+  "pl_darkholm_boss": {
+   "name": "Mordis the Necromancer",
+   "desc": "The master of Darkholm.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_darkholm",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "darkholm",
+   "boss_of": "darkholm",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "shadow_essence": 3,
+    "quirk_core": 1
+   },
+   "portrait": "mordis"
+  },
+  "pl_hiddenia_mob": {
+   "name": "Hiddenia Ruin Golem",
+   "desc": "A native threat of Hiddenia.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_hiddenia",
+   "exp": 424,
+   "coins": 240,
+   "planet": "hiddenia",
+   "drop": {
+    "ancient_relic": 1
+   }
+  },
+  "pl_hiddenia_boss": {
+   "name": "Sentinel Hiddenia",
+   "desc": "The master of Hiddenia.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_hiddenia",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "hiddenia",
+   "boss_of": "hiddenia",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ancient_relic": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_floraxis_mob": {
+   "name": "Floraxis Jungle Brute",
+   "desc": "A native threat of Floraxis.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_floraxis",
+   "exp": 424,
+   "coins": 240,
+   "planet": "floraxis",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_floraxis_boss": {
+   "name": "Archon Floraxis",
+   "desc": "The master of Floraxis.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_floraxis",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "floraxis",
+   "boss_of": "floraxis",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_amethyra_mob": {
+   "name": "Amethyra Prism Stalker",
+   "desc": "A native threat of Amethyra.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_amethyra",
+   "exp": 424,
+   "coins": 240,
+   "planet": "amethyra",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_amethyra_boss": {
+   "name": "Behemoth Amethyra",
+   "desc": "The master of Amethyra.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_amethyra",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "amethyra",
+   "boss_of": "amethyra",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_zephyr_mob": {
+   "name": "Zephyr Storm Harpy",
+   "desc": "A native threat of Zephyr.",
+   "color": "556677",
+   "hp": 819,
+   "atk": 126,
+   "def": 16,
+   "spd": 60,
+   "agi": 40,
+   "bg": "planet_img_zephyr",
+   "exp": 424,
+   "coins": 240,
+   "planet": "zephyr",
+   "drop": {
+    "storm_cell": 1
+   }
+  },
+  "pl_zephyr_boss": {
+   "name": "Monarch Zephyr",
+   "desc": "The master of Zephyr.",
+   "hp": 2457,
+   "atk": 189,
+   "def": 24,
+   "spd": 76,
+   "agi": 54,
+   "bg": "planet_img_zephyr",
+   "music": "boss",
+   "exp": 1697,
+   "coins": 1200,
+   "planet": "zephyr",
+   "boss_of": "zephyr",
+   "rep": 5,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "storm_cell": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_eclipsar_mob": {
+   "name": "Eclipsar Void Phantom",
+   "desc": "A native threat of Eclipsar.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_eclipsar",
+   "exp": 779,
+   "coins": 360,
+   "planet": "eclipsar",
+   "drop": {
+    "void_dust": 1
+   }
+  },
+  "pl_eclipsar_boss": {
+   "name": "Goddess Eclipse",
+   "desc": "The master of Eclipsar.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_eclipsar",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "eclipsar",
+   "boss_of": "eclipsar",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "void_dust": 3,
+    "quirk_core": 1
+   },
+   "portrait": "eclipse"
+  },
+  "pl_dunehold_mob": {
+   "name": "Dunehold Dune Scorpion",
+   "desc": "A native threat of Dunehold.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_dunehold",
+   "exp": 779,
+   "coins": 360,
+   "planet": "dunehold",
+   "drop": {
+    "ore_iron": 1
+   }
+  },
+  "pl_dunehold_boss": {
+   "name": "King Zorgath",
+   "desc": "The master of Dunehold.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_dunehold",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "dunehold",
+   "boss_of": "dunehold",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_iron": 3,
+    "quirk_core": 1
+   },
+   "portrait": "zorgath"
+  },
+  "pl_pyrox_mob": {
+   "name": "Pyrox Magma Hound",
+   "desc": "A native threat of Pyrox.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_pyrox",
+   "exp": 779,
+   "coins": 360,
+   "planet": "pyrox",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_pyrox_boss": {
+   "name": "Warlord Brutus",
+   "desc": "The master of Pyrox.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_pyrox",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "pyrox",
+   "boss_of": "pyrox",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "portrait": "brutus"
+  },
+  "pl_novatech_mob": {
+   "name": "Novatech Rogue Drone",
+   "desc": "A native threat of Novatech.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_novatech",
+   "exp": 779,
+   "coins": 360,
+   "planet": "novatech",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_novatech_boss": {
+   "name": "Dr. Malevolt",
+   "desc": "The master of Novatech.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_novatech",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "novatech",
+   "boss_of": "novatech",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "portrait": "malevolt"
+  },
+  "pl_quantum_mob": {
+   "name": "Quantum Rogue Drone",
+   "desc": "A native threat of Quantum.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_quantum",
+   "exp": 779,
+   "coins": 360,
+   "planet": "quantum",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_quantum_boss": {
+   "name": "Goliath",
+   "desc": "The master of Quantum.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_quantum",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "quantum",
+   "boss_of": "quantum",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "portrait": "goliath"
+  },
+  "pl_umbra_mob": {
+   "name": "Umbra Shade Stalker",
+   "desc": "A native threat of Umbra.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_umbra",
+   "exp": 779,
+   "coins": 360,
+   "planet": "umbra",
+   "drop": {
+    "shadow_essence": 1
+   }
+  },
+  "pl_umbra_boss": {
+   "name": "Riftmaw, the Dimension Render",
+   "desc": "The master of Umbra.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_umbra",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "umbra",
+   "boss_of": "umbra",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "shadow_essence": 3,
+    "quirk_core": 1
+   },
+   "portrait": "riftmaw"
+  },
+  "pl_aetheria_mob": {
+   "name": "Aetheria Sky Manta",
+   "desc": "A native threat of Aetheria.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_aetheria",
+   "exp": 779,
+   "coins": 360,
+   "planet": "aetheria",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_aetheria_boss": {
+   "name": "Astra, the Corrupted Hero",
+   "desc": "The master of Aetheria.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_aetheria",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "aetheria",
+   "boss_of": "aetheria",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "portrait": "astra"
+  },
+  "pl_ancientia_mob": {
+   "name": "Ancientia Ruin Golem",
+   "desc": "A native threat of Ancientia.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_ancientia",
+   "exp": 779,
+   "coins": 360,
+   "planet": "ancientia",
+   "drop": {
+    "ancient_relic": 1
+   }
+  },
+  "pl_ancientia_boss": {
+   "name": "Archon Ancientia",
+   "desc": "The master of Ancientia.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_ancientia",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "ancientia",
+   "boss_of": "ancientia",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ancient_relic": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_cosmora_mob": {
+   "name": "Cosmora Star Leech",
+   "desc": "A native threat of Cosmora.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_cosmora",
+   "exp": 779,
+   "coins": 360,
+   "planet": "cosmora",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_cosmora_boss": {
+   "name": "Secret Chief Orion",
+   "desc": "The master of Cosmora.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_cosmora",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "cosmora",
+   "boss_of": "cosmora",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "portrait": "orion"
+  },
+  "pl_aurion_mob": {
+   "name": "Aurion Star Leech",
+   "desc": "A native threat of Aurion.",
+   "color": "556677",
+   "hp": 1475,
+   "atk": 182,
+   "def": 24,
+   "spd": 75,
+   "agi": 50,
+   "bg": "planet_img_aurion",
+   "exp": 779,
+   "coins": 360,
+   "planet": "aurion",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_aurion_boss": {
+   "name": "Monarch Aurion",
+   "desc": "The master of Aurion.",
+   "hp": 4425,
+   "atk": 273,
+   "def": 36,
+   "spd": 94,
+   "agi": 66,
+   "bg": "planet_img_aurion",
+   "music": "boss",
+   "exp": 3117,
+   "coins": 1800,
+   "planet": "aurion",
+   "boss_of": "aurion",
+   "rep": 6,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_keliven_mob": {
+   "name": "Keliven Prism Stalker",
+   "desc": "A native threat of Keliven.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_amethyra",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "keliven",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_keliven_boss": {
+   "name": "Tyrant Keliven",
+   "desc": "The master of Keliven.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_amethyra",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "keliven",
+   "boss_of": "keliven",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_ulamar_mob": {
+   "name": "Ulamar Magma Hound",
+   "desc": "A native threat of Ulamar.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_infernus",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "ulamar",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_ulamar_boss": {
+   "name": "Warden Ulamar",
+   "desc": "The master of Ulamar.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_infernus",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "ulamar",
+   "boss_of": "ulamar",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_rhoezul_mob": {
+   "name": "Rhoezul Abyssal Eel",
+   "desc": "A native threat of Rhoezul.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_aquara",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "rhoezul",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_rhoezul_boss": {
+   "name": "Colossus Rhoezul",
+   "desc": "The master of Rhoezul.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_aquara",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "rhoezul",
+   "boss_of": "rhoezul",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_sylanara_mob": {
+   "name": "Sylanara Thornback",
+   "desc": "A native threat of Sylanara.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_verdant",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "sylanara",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_sylanara_boss": {
+   "name": "Matriarch Sylanara",
+   "desc": "The master of Sylanara.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_verdant",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "sylanara",
+   "boss_of": "sylanara",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_beledris_mob": {
+   "name": "Beledris Dune Scorpion",
+   "desc": "A native threat of Beledris.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_dunehold",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "beledris",
+   "drop": {
+    "ore_iron": 1
+   }
+  },
+  "pl_beledris_boss": {
+   "name": "Overseer Beledris",
+   "desc": "The master of Beledris.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_dunehold",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "beledris",
+   "boss_of": "beledris",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_iron": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_nyxequor_mob": {
+   "name": "Nyxequor Frost Wraith",
+   "desc": "A native threat of Nyxequor.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_crystalis",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "nyxequor",
+   "drop": {
+    "frost_gem": 1
+   }
+  },
+  "pl_nyxequor_boss": {
+   "name": "Devourer Nyxequor",
+   "desc": "The master of Nyxequor.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_crystalis",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "nyxequor",
+   "boss_of": "nyxequor",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "frost_gem": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_coriathos_mob": {
+   "name": "Coriathos Storm Harpy",
+   "desc": "A native threat of Coriathos.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_zephyr",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "coriathos",
+   "drop": {
+    "storm_cell": 1
+   }
+  },
+  "pl_coriathos_boss": {
+   "name": "Sentinel Coriathos",
+   "desc": "The master of Coriathos.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_zephyr",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "coriathos",
+   "boss_of": "coriathos",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "storm_cell": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_sylequor_mob": {
+   "name": "Sylequor Void Phantom",
+   "desc": "A native threat of Sylequor.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_voidara",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "sylequor",
+   "drop": {
+    "void_dust": 1
+   }
+  },
+  "pl_sylequor_boss": {
+   "name": "Archon Sylequor",
+   "desc": "The master of Sylequor.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_voidara",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "sylequor",
+   "boss_of": "sylequor",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "void_dust": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_ulaven_mob": {
+   "name": "Ulaven Rogue Drone",
+   "desc": "A native threat of Ulaven.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_quantum",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "ulaven",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_ulaven_boss": {
+   "name": "Behemoth Ulaven",
+   "desc": "The master of Ulaven.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_quantum",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "ulaven",
+   "boss_of": "ulaven",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_belothos_mob": {
+   "name": "Belothos Sky Manta",
+   "desc": "A native threat of Belothos.",
+   "color": "556677",
+   "hp": 2239,
+   "atk": 244,
+   "def": 32,
+   "spd": 90,
+   "agi": 60,
+   "bg": "planet_img_skyreach",
+   "exp": 1200,
+   "coins": 480,
+   "planet": "belothos",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_belothos_boss": {
+   "name": "Monarch Belothos",
+   "desc": "The master of Belothos.",
+   "hp": 6717,
+   "atk": 366,
+   "def": 48,
+   "spd": 112,
+   "agi": 78,
+   "bg": "planet_img_skyreach",
+   "music": "boss",
+   "exp": 4800,
+   "coins": 2400,
+   "planet": "belothos",
+   "boss_of": "belothos",
+   "rep": 7,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_rhoitora_mob": {
+   "name": "Rhoitora Ruin Golem",
+   "desc": "A native threat of Rhoitora.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_ancientia",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "rhoitora",
+   "drop": {
+    "ancient_relic": 1
+   }
+  },
+  "pl_rhoitora_boss": {
+   "name": "Tyrant Rhoitora",
+   "desc": "The master of Rhoitora.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_ancientia",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "rhoitora",
+   "boss_of": "rhoitora",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ancient_relic": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_nyxidun_mob": {
+   "name": "Nyxidun Star Leech",
+   "desc": "A native threat of Nyxidun.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_cosmora",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "nyxidun",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_nyxidun_boss": {
+   "name": "Warden Nyxidun",
+   "desc": "The master of Nyxidun.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_cosmora",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "nyxidun",
+   "boss_of": "nyxidun",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_sylulith_mob": {
+   "name": "Sylulith Jungle Brute",
+   "desc": "A native threat of Sylulith.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_floraxis",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "sylulith",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_sylulith_boss": {
+   "name": "Colossus Sylulith",
+   "desc": "The master of Sylulith.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_floraxis",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "sylulith",
+   "boss_of": "sylulith",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_draozul_mob": {
+   "name": "Draozul Shade Stalker",
+   "desc": "A native threat of Draozul.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_noctis",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "draozul",
+   "drop": {
+    "shadow_essence": 1
+   }
+  },
+  "pl_draozul_boss": {
+   "name": "Matriarch Draozul",
+   "desc": "The master of Draozul.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_noctis",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "draozul",
+   "boss_of": "draozul",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "shadow_essence": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_draethos_mob": {
+   "name": "Draethos Rogue Knight",
+   "desc": "A native threat of Draethos.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_elysium",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "draethos",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_draethos_boss": {
+   "name": "Overseer Draethos",
+   "desc": "The master of Draethos.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_elysium",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "draethos",
+   "boss_of": "draethos",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_talomos_mob": {
+   "name": "Talomos Prism Stalker",
+   "desc": "A native threat of Talomos.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_prismora",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "talomos",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_talomos_boss": {
+   "name": "Devourer Talomos",
+   "desc": "The master of Talomos.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_prismora",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "talomos",
+   "boss_of": "talomos",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_veliaphar_mob": {
+   "name": "Veliaphar Magma Hound",
+   "desc": "A native threat of Veliaphar.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_infernus",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "veliaphar",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_veliaphar_boss": {
+   "name": "Sentinel Veliaphar",
+   "desc": "The master of Veliaphar.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_infernus",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "veliaphar",
+   "boss_of": "veliaphar",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_oroouzul_mob": {
+   "name": "Oroouzul Abyssal Eel",
+   "desc": "A native threat of Oroouzul.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_coralis",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "oroouzul",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_oroouzul_boss": {
+   "name": "Archon Oroouzul",
+   "desc": "The master of Oroouzul.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_coralis",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "oroouzul",
+   "boss_of": "oroouzul",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_jorolith_mob": {
+   "name": "Jorolith Thornback",
+   "desc": "A native threat of Jorolith.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_sylvara",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "jorolith",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_jorolith_boss": {
+   "name": "Behemoth Jorolith",
+   "desc": "The master of Jorolith.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_sylvara",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "jorolith",
+   "boss_of": "jorolith",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_wyromar_mob": {
+   "name": "Wyromar Dune Scorpion",
+   "desc": "A native threat of Wyromar.",
+   "color": "556677",
+   "hp": 3094,
+   "atk": 313,
+   "def": 40,
+   "spd": 105,
+   "agi": 70,
+   "bg": "planet_img_dunehold",
+   "exp": 1677,
+   "coins": 600,
+   "planet": "wyromar",
+   "drop": {
+    "ore_iron": 1
+   }
+  },
+  "pl_wyromar_boss": {
+   "name": "Monarch Wyromar",
+   "desc": "The master of Wyromar.",
+   "hp": 9282,
+   "atk": 469,
+   "def": 60,
+   "spd": 130,
+   "agi": 90,
+   "bg": "planet_img_dunehold",
+   "music": "boss",
+   "exp": 6708,
+   "coins": 3000,
+   "planet": "wyromar",
+   "boss_of": "wyromar",
+   "rep": 8,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_iron": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_sylumos_mob": {
+   "name": "Sylumos Frost Wraith",
+   "desc": "A native threat of Sylumos.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_crystalis",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "sylumos",
+   "drop": {
+    "frost_gem": 1
+   }
+  },
+  "pl_sylumos_boss": {
+   "name": "Tyrant Sylumos",
+   "desc": "The master of Sylumos.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_crystalis",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "sylumos",
+   "boss_of": "sylumos",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "frost_gem": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_keloutora_mob": {
+   "name": "Keloutora Storm Harpy",
+   "desc": "A native threat of Keloutora.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_zephyr",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "keloutora",
+   "drop": {
+    "storm_cell": 1
+   }
+  },
+  "pl_keloutora_boss": {
+   "name": "Warden Keloutora",
+   "desc": "The master of Keloutora.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_zephyr",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "keloutora",
+   "boss_of": "keloutora",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "storm_cell": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_taledun_mob": {
+   "name": "Taledun Void Phantom",
+   "desc": "A native threat of Taledun.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_eclipsar",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "taledun",
+   "drop": {
+    "void_dust": 1
+   }
+  },
+  "pl_taledun_boss": {
+   "name": "Colossus Taledun",
+   "desc": "The master of Taledun.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_eclipsar",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "taledun",
+   "boss_of": "taledun",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "void_dust": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_quaialith_mob": {
+   "name": "Quaialith Rogue Drone",
+   "desc": "A native threat of Quaialith.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_quantum",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "quaialith",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_quaialith_boss": {
+   "name": "Matriarch Quaialith",
+   "desc": "The master of Quaialith.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_quantum",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "quaialith",
+   "boss_of": "quaialith",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_yoraevex_mob": {
+   "name": "Yoraevex Sky Manta",
+   "desc": "A native threat of Yoraevex.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_aetheria",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "yoraevex",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_yoraevex_boss": {
+   "name": "Overseer Yoraevex",
+   "desc": "The master of Yoraevex.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_aetheria",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "yoraevex",
+   "boss_of": "yoraevex",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_praiathos_mob": {
+   "name": "Praiathos Ruin Golem",
+   "desc": "A native threat of Praiathos.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_hiddenia",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "praiathos",
+   "drop": {
+    "ancient_relic": 1
+   }
+  },
+  "pl_praiathos_boss": {
+   "name": "Devourer Praiathos",
+   "desc": "The master of Praiathos.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_hiddenia",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "praiathos",
+   "boss_of": "praiathos",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ancient_relic": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_velephar_mob": {
+   "name": "Velephar Star Leech",
+   "desc": "A native threat of Velephar.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_aurion",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "velephar",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_velephar_boss": {
+   "name": "Sentinel Velephar",
+   "desc": "The master of Velephar.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_aurion",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "velephar",
+   "boss_of": "velephar",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_kelaemos_mob": {
+   "name": "Kelaemos Jungle Brute",
+   "desc": "A native threat of Kelaemos.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_xenora",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "kelaemos",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_kelaemos_boss": {
+   "name": "Archon Kelaemos",
+   "desc": "The master of Kelaemos.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_xenora",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "kelaemos",
+   "boss_of": "kelaemos",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_syloumar_mob": {
+   "name": "Syloumar Shade Stalker",
+   "desc": "A native threat of Syloumar.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_noctis",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "syloumar",
+   "drop": {
+    "shadow_essence": 1
+   }
+  },
+  "pl_syloumar_boss": {
+   "name": "Behemoth Syloumar",
+   "desc": "The master of Syloumar.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_noctis",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "syloumar",
+   "boss_of": "syloumar",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "shadow_essence": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_corumos_mob": {
+   "name": "Corumos Rogue Knight",
+   "desc": "A native threat of Corumos.",
+   "color": "556677",
+   "hp": 4031,
+   "atk": 386,
+   "def": 48,
+   "spd": 120,
+   "agi": 80,
+   "bg": "planet_img_royalis",
+   "exp": 2204,
+   "coins": 720,
+   "planet": "corumos",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_corumos_boss": {
+   "name": "Monarch Corumos",
+   "desc": "The master of Corumos.",
+   "hp": 12093,
+   "atk": 579,
+   "def": 72,
+   "spd": 148,
+   "agi": 102,
+   "bg": "planet_img_royalis",
+   "music": "boss",
+   "exp": 8818,
+   "coins": 3600,
+   "planet": "corumos",
+   "boss_of": "corumos",
+   "rep": 9,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_wyrethos_mob": {
+   "name": "Wyrethos Prism Stalker",
+   "desc": "A native threat of Wyrethos.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_amethyra",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "wyrethos",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_wyrethos_boss": {
+   "name": "Tyrant Wyrethos",
+   "desc": "The master of Wyrethos.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_amethyra",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "wyrethos",
+   "boss_of": "wyrethos",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_xanugard_mob": {
+   "name": "Xanugard Magma Hound",
+   "desc": "A native threat of Xanugard.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_infernus",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "xanugard",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_xanugard_boss": {
+   "name": "Warden Xanugard",
+   "desc": "The master of Xanugard.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_infernus",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "xanugard",
+   "boss_of": "xanugard",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_joriazul_mob": {
+   "name": "Joriazul Abyssal Eel",
+   "desc": "A native threat of Joriazul.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_aquara",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "joriazul",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_joriazul_boss": {
+   "name": "Colossus Joriazul",
+   "desc": "The master of Joriazul.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_aquara",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "joriazul",
+   "boss_of": "joriazul",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_arouzul_mob": {
+   "name": "Arouzul Thornback",
+   "desc": "A native threat of Arouzul.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_verdant",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "arouzul",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_arouzul_boss": {
+   "name": "Matriarch Arouzul",
+   "desc": "The master of Arouzul.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_verdant",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "arouzul",
+   "boss_of": "arouzul",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_fenemos_mob": {
+   "name": "Fenemos Dune Scorpion",
+   "desc": "A native threat of Fenemos.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_dunehold",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "fenemos",
+   "drop": {
+    "ore_iron": 1
+   }
+  },
+  "pl_fenemos_boss": {
+   "name": "Overseer Fenemos",
+   "desc": "The master of Fenemos.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_dunehold",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "fenemos",
+   "boss_of": "fenemos",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_iron": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_belotora_mob": {
+   "name": "Belotora Frost Wraith",
+   "desc": "A native threat of Belotora.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_crystalis",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "belotora",
+   "drop": {
+    "frost_gem": 1
+   }
+  },
+  "pl_belotora_boss": {
+   "name": "Devourer Belotora",
+   "desc": "The master of Belotora.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_crystalis",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "belotora",
+   "boss_of": "belotora",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "frost_gem": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_elyoven_mob": {
+   "name": "Elyoven Storm Harpy",
+   "desc": "A native threat of Elyoven.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_zephyr",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "elyoven",
+   "drop": {
+    "storm_cell": 1
+   }
+  },
+  "pl_elyoven_boss": {
+   "name": "Sentinel Elyoven",
+   "desc": "The master of Elyoven.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_zephyr",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "elyoven",
+   "boss_of": "elyoven",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "storm_cell": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_moroumar_mob": {
+   "name": "Moroumar Void Phantom",
+   "desc": "A native threat of Moroumar.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_voidara",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "moroumar",
+   "drop": {
+    "void_dust": 1
+   }
+  },
+  "pl_moroumar_boss": {
+   "name": "Archon Moroumar",
+   "desc": "The master of Moroumar.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_voidara",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "moroumar",
+   "boss_of": "moroumar",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "void_dust": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_fenouven_mob": {
+   "name": "Fenouven Rogue Drone",
+   "desc": "A native threat of Fenouven.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_quantum",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "fenouven",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_fenouven_boss": {
+   "name": "Behemoth Fenouven",
+   "desc": "The master of Fenouven.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_quantum",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "fenouven",
+   "boss_of": "fenouven",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_rhouvex_mob": {
+   "name": "Rhouvex Sky Manta",
+   "desc": "A native threat of Rhouvex.",
+   "color": "556677",
+   "hp": 5040,
+   "atk": 464,
+   "def": 56,
+   "spd": 135,
+   "agi": 90,
+   "bg": "planet_img_skyreach",
+   "exp": 2778,
+   "coins": 840,
+   "planet": "rhouvex",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_rhouvex_boss": {
+   "name": "Monarch Rhouvex",
+   "desc": "The master of Rhouvex.",
+   "hp": 15120,
+   "atk": 696,
+   "def": 84,
+   "spd": 166,
+   "agi": 114,
+   "bg": "planet_img_skyreach",
+   "music": "boss",
+   "exp": 11112,
+   "coins": 4200,
+   "planet": "rhouvex",
+   "boss_of": "rhouvex",
+   "rep": 10,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_nyxudris_mob": {
+   "name": "Nyxudris Ruin Golem",
+   "desc": "A native threat of Nyxudris.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_ancientia",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "nyxudris",
+   "drop": {
+    "ancient_relic": 1
+   }
+  },
+  "pl_nyxudris_boss": {
+   "name": "Tyrant Nyxudris",
+   "desc": "The master of Nyxudris.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_ancientia",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "nyxudris",
+   "boss_of": "nyxudris",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ancient_relic": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_lumiaquor_mob": {
+   "name": "Lumiaquor Star Leech",
+   "desc": "A native threat of Lumiaquor.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_cosmora",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "lumiaquor",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_lumiaquor_boss": {
+   "name": "Warden Lumiaquor",
+   "desc": "The master of Lumiaquor.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_cosmora",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "lumiaquor",
+   "boss_of": "lumiaquor",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_elyelith_mob": {
+   "name": "Elyelith Jungle Brute",
+   "desc": "A native threat of Elyelith.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_floraxis",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "elyelith",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_elyelith_boss": {
+   "name": "Colossus Elyelith",
+   "desc": "The master of Elyelith.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_floraxis",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "elyelith",
+   "boss_of": "elyelith",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_elyoquor_mob": {
+   "name": "Elyoquor Shade Stalker",
+   "desc": "A native threat of Elyoquor.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_noctis",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "elyoquor",
+   "drop": {
+    "shadow_essence": 1
+   }
+  },
+  "pl_elyoquor_boss": {
+   "name": "Matriarch Elyoquor",
+   "desc": "The master of Elyoquor.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_noctis",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "elyoquor",
+   "boss_of": "elyoquor",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "shadow_essence": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_aroulith_mob": {
+   "name": "Aroulith Rogue Knight",
+   "desc": "A native threat of Aroulith.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_elysium",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "aroulith",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_aroulith_boss": {
+   "name": "Overseer Aroulith",
+   "desc": "The master of Aroulith.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_elysium",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "aroulith",
+   "boss_of": "aroulith",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_ixiuris_mob": {
+   "name": "Ixiuris Prism Stalker",
+   "desc": "A native threat of Ixiuris.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_prismora",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "ixiuris",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_ixiuris_boss": {
+   "name": "Devourer Ixiuris",
+   "desc": "The master of Ixiuris.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_prismora",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "ixiuris",
+   "boss_of": "ixiuris",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_elyiazul_mob": {
+   "name": "Elyiazul Magma Hound",
+   "desc": "A native threat of Elyiazul.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_infernus",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "elyiazul",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_elyiazul_boss": {
+   "name": "Sentinel Elyiazul",
+   "desc": "The master of Elyiazul.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_infernus",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "elyiazul",
+   "boss_of": "elyiazul",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_talaevex_mob": {
+   "name": "Talaevex Abyssal Eel",
+   "desc": "A native threat of Talaevex.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_coralis",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "talaevex",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_talaevex_boss": {
+   "name": "Archon Talaevex",
+   "desc": "The master of Talaevex.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_coralis",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "talaevex",
+   "boss_of": "talaevex",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_wyragard_mob": {
+   "name": "Wyragard Thornback",
+   "desc": "A native threat of Wyragard.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_sylvara",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "wyragard",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_wyragard_boss": {
+   "name": "Behemoth Wyragard",
+   "desc": "The master of Wyragard.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_sylvara",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "wyragard",
+   "boss_of": "wyragard",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_yoriaven_mob": {
+   "name": "Yoriaven Dune Scorpion",
+   "desc": "A native threat of Yoriaven.",
+   "color": "556677",
+   "hp": 6117,
+   "atk": 546,
+   "def": 64,
+   "spd": 150,
+   "agi": 100,
+   "bg": "planet_img_dunehold",
+   "exp": 3394,
+   "coins": 960,
+   "planet": "yoriaven",
+   "drop": {
+    "ore_iron": 1
+   }
+  },
+  "pl_yoriaven_boss": {
+   "name": "Monarch Yoriaven",
+   "desc": "The master of Yoriaven.",
+   "hp": 18351,
+   "atk": 819,
+   "def": 96,
+   "spd": 184,
+   "agi": 126,
+   "bg": "planet_img_dunehold",
+   "music": "boss",
+   "exp": 13576,
+   "coins": 4800,
+   "planet": "yoriaven",
+   "boss_of": "yoriaven",
+   "rep": 11,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_iron": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_moriadun_mob": {
+   "name": "Moriadun Frost Wraith",
+   "desc": "A native threat of Moriadun.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_crystalis",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "moriadun",
+   "drop": {
+    "frost_gem": 1
+   }
+  },
+  "pl_moriadun_boss": {
+   "name": "Tyrant Moriadun",
+   "desc": "The master of Moriadun.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_crystalis",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "moriadun",
+   "boss_of": "moriadun",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "frost_gem": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_galenara_mob": {
+   "name": "Galenara Storm Harpy",
+   "desc": "A native threat of Galenara.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_zephyr",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "galenara",
+   "drop": {
+    "storm_cell": 1
+   }
+  },
+  "pl_galenara_boss": {
+   "name": "Warden Galenara",
+   "desc": "The master of Galenara.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_zephyr",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "galenara",
+   "boss_of": "galenara",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "storm_cell": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_oroidun_mob": {
+   "name": "Oroidun Void Phantom",
+   "desc": "A native threat of Oroidun.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_eclipsar",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "oroidun",
+   "drop": {
+    "void_dust": 1
+   }
+  },
+  "pl_oroidun_boss": {
+   "name": "Colossus Oroidun",
+   "desc": "The master of Oroidun.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_eclipsar",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "oroidun",
+   "boss_of": "oroidun",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "void_dust": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_keladun_mob": {
+   "name": "Keladun Rogue Drone",
+   "desc": "A native threat of Keladun.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_quantum",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "keladun",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_keladun_boss": {
+   "name": "Matriarch Keladun",
+   "desc": "The master of Keladun.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_quantum",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "keladun",
+   "boss_of": "keladun",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_aridun_mob": {
+   "name": "Aridun Sky Manta",
+   "desc": "A native threat of Aridun.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_aetheria",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "aridun",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_aridun_boss": {
+   "name": "Overseer Aridun",
+   "desc": "The master of Aridun.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_aetheria",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "aridun",
+   "boss_of": "aridun",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_lumamar_mob": {
+   "name": "Lumamar Ruin Golem",
+   "desc": "A native threat of Lumamar.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_hiddenia",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "lumamar",
+   "drop": {
+    "ancient_relic": 1
+   }
+  },
+  "pl_lumamar_boss": {
+   "name": "Devourer Lumamar",
+   "desc": "The master of Lumamar.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_hiddenia",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "lumamar",
+   "boss_of": "lumamar",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ancient_relic": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_galiavex_mob": {
+   "name": "Galiavex Star Leech",
+   "desc": "A native threat of Galiavex.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_aurion",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "galiavex",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_galiavex_boss": {
+   "name": "Sentinel Galiavex",
+   "desc": "The master of Galiavex.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_aurion",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "galiavex",
+   "boss_of": "galiavex",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_uluzul_mob": {
+   "name": "Uluzul Jungle Brute",
+   "desc": "A native threat of Uluzul.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_xenora",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "uluzul",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_uluzul_boss": {
+   "name": "Archon Uluzul",
+   "desc": "The master of Uluzul.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_xenora",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "uluzul",
+   "boss_of": "uluzul",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_talaemos_mob": {
+   "name": "Talaemos Shade Stalker",
+   "desc": "A native threat of Talaemos.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_noctis",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "talaemos",
+   "drop": {
+    "shadow_essence": 1
+   }
+  },
+  "pl_talaemos_boss": {
+   "name": "Behemoth Talaemos",
+   "desc": "The master of Talaemos.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_noctis",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "talaemos",
+   "boss_of": "talaemos",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "shadow_essence": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_draemos_mob": {
+   "name": "Draemos Rogue Knight",
+   "desc": "A native threat of Draemos.",
+   "color": "556677",
+   "hp": 7257,
+   "atk": 632,
+   "def": 72,
+   "spd": 165,
+   "agi": 110,
+   "bg": "planet_img_royalis",
+   "exp": 4050,
+   "coins": 1080,
+   "planet": "draemos",
+   "drop": {
+    "ore_star": 1
+   }
+  },
+  "pl_draemos_boss": {
+   "name": "Monarch Draemos",
+   "desc": "The master of Draemos.",
+   "hp": 21771,
+   "atk": 948,
+   "def": 108,
+   "spd": 202,
+   "agi": 138,
+   "bg": "planet_img_royalis",
+   "music": "boss",
+   "exp": 16200,
+   "coins": 5400,
+   "planet": "draemos",
+   "boss_of": "draemos",
+   "rep": 12,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_star": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_orooumos_mob": {
+   "name": "Orooumos Prism Stalker",
+   "desc": "A native threat of Orooumos.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_amethyra",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "orooumos",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_orooumos_boss": {
+   "name": "Tyrant Orooumos",
+   "desc": "The master of Orooumos.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_amethyra",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "orooumos",
+   "boss_of": "orooumos",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_jorevex_mob": {
+   "name": "Jorevex Magma Hound",
+   "desc": "A native threat of Jorevex.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_infernus",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "jorevex",
+   "drop": {
+    "ember_core": 1
+   }
+  },
+  "pl_jorevex_boss": {
+   "name": "Warden Jorevex",
+   "desc": "The master of Jorevex.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_infernus",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "jorevex",
+   "boss_of": "jorevex",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ember_core": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_draaesian_mob": {
+   "name": "Draaesian Abyssal Eel",
+   "desc": "A native threat of Draaesian.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_aquara",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "draaesian",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_draaesian_boss": {
+   "name": "Colossus Draaesian",
+   "desc": "The master of Draaesian.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_aquara",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "draaesian",
+   "boss_of": "draaesian",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_prairis_mob": {
+   "name": "Prairis Thornback",
+   "desc": "A native threat of Prairis.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_verdant",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "prairis",
+   "drop": {
+    "life_seed": 1
+   }
+  },
+  "pl_prairis_boss": {
+   "name": "Matriarch Prairis",
+   "desc": "The master of Prairis.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_verdant",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "prairis",
+   "boss_of": "prairis",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "life_seed": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_galaevex_mob": {
+   "name": "Galaevex Dune Scorpion",
+   "desc": "A native threat of Galaevex.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_dunehold",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "galaevex",
+   "drop": {
+    "ore_iron": 1
+   }
+  },
+  "pl_galaevex_boss": {
+   "name": "Overseer Galaevex",
+   "desc": "The master of Galaevex.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_dunehold",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "galaevex",
+   "boss_of": "galaevex",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "ore_iron": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_wyratora_mob": {
+   "name": "Wyratora Frost Wraith",
+   "desc": "A native threat of Wyratora.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_crystalis",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "wyratora",
+   "drop": {
+    "frost_gem": 1
+   }
+  },
+  "pl_wyratora_boss": {
+   "name": "Devourer Wyratora",
+   "desc": "The master of Wyratora.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_crystalis",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "wyratora",
+   "boss_of": "wyratora",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "frost_gem": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_ulesian_mob": {
+   "name": "Ulesian Storm Harpy",
+   "desc": "A native threat of Ulesian.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_zephyr",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "ulesian",
+   "drop": {
+    "storm_cell": 1
+   }
+  },
+  "pl_ulesian_boss": {
+   "name": "Sentinel Ulesian",
+   "desc": "The master of Ulesian.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_zephyr",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "ulesian",
+   "boss_of": "ulesian",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "storm_cell": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_quaaelith_mob": {
+   "name": "Quaaelith Void Phantom",
+   "desc": "A native threat of Quaaelith.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_voidara",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "quaaelith",
+   "drop": {
+    "void_dust": 1
+   }
+  },
+  "pl_quaaelith_boss": {
+   "name": "Archon Quaaelith",
+   "desc": "The master of Quaaelith.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_voidara",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "quaaelith",
+   "boss_of": "quaaelith",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "void_dust": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_lumophar_mob": {
+   "name": "Lumophar Rogue Drone",
+   "desc": "A native threat of Lumophar.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_quantum",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "lumophar",
+   "drop": {
+    "tech_chip": 1
+   }
+  },
+  "pl_lumophar_boss": {
+   "name": "Behemoth Lumophar",
+   "desc": "The master of Lumophar.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_quantum",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "lumophar",
+   "boss_of": "lumophar",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "tech_chip": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "pl_ulonara_mob": {
+   "name": "Ulonara Sky Manta",
+   "desc": "A native threat of Ulonara.",
+   "color": "556677",
+   "hp": 8455,
+   "atk": 721,
+   "def": 80,
+   "spd": 180,
+   "agi": 120,
+   "bg": "planet_img_skyreach",
+   "exp": 4743,
+   "coins": 1200,
+   "planet": "ulonara",
+   "drop": {
+    "crystal_shard": 1
+   }
+  },
+  "pl_ulonara_boss": {
+   "name": "Monarch Ulonara",
+   "desc": "The master of Ulonara.",
+   "hp": 25365,
+   "atk": 1081,
+   "def": 120,
+   "spd": 220,
+   "agi": 150,
+   "bg": "planet_img_skyreach",
+   "music": "boss",
+   "exp": 18973,
+   "coins": 6000,
+   "planet": "ulonara",
+   "boss_of": "ulonara",
+   "rep": 13,
+   "skills": [
+    {
+     "name": "Signature Strike",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Rage",
+     "power": 2.4,
+     "chance": 0.12
+    }
+   ],
+   "drop": {
+    "crystal_shard": 3,
+    "quirk_core": 1
+   },
+   "color": "553344",
+   "aura": "e9406c"
+  },
+  "zero_captain": {
+   "name": "Zero's Enforcer Captain",
+   "hp": 2500,
+   "atk": 140,
+   "def": 40,
+   "spd": 120,
+   "agi": 90,
+   "exp": 2500,
+   "coins": 1500,
+   "bg": "cg_portal_opening",
+   "music": "boss",
+   "desc": "The commander of Zero's invasion force.",
+   "color": "2a1a3a",
+   "aura": "8a1f6a"
+  },
+  "lord_kaizer": {
+   "name": "Lord Kaizer",
+   "hp": 4000,
+   "atk": 180,
+   "def": 60,
+   "spd": 160,
+   "agi": 120,
+   "exp": 4000,
+   "coins": 3000,
+   "bg": "villain_hq",
+   "music": "boss",
+   "desc": "Bruce's father, burning with stolen power.",
+   "portrait": "lord_kaizer"
+  },
+  "zero_phase1": {
+   "name": "Zero (Absorbed Light)",
+   "hp": 30000,
+   "atk": 900,
+   "def": 120,
+   "spd": 400,
+   "agi": 300,
+   "exp": 0,
+   "coins": 0,
+   "bg": "p1_zero_vs_peter",
+   "music": "boss",
+   "desc": "Zero, wielding your father's stolen power.",
+   "portrait": "zero"
+  },
+  "zero_final": {
+   "name": "ZERO",
+   "hp": 18000,
+   "atk": 260,
+   "def": 80,
+   "spd": 250,
+   "agi": 180,
+   "exp": 20000,
+   "coins": 50000,
+   "bg": "gg_zero_confront",
+   "music": "boss",
+   "desc": "The conqueror of Nexa. Final battle.",
+   "portrait": "zero",
+   "skills": [
+    {
+     "name": "Absorb",
+     "power": 1.6,
+     "chance": 0.3
+    },
+    {
+     "name": "Null Ki",
+     "power": 2.2,
+     "chance": 0.15
+    }
+   ]
+  },
+  "stone_warden": {
+   "name": "Stone Warden",
+   "hp": 6000,
+   "atk": 200,
+   "def": 80,
+   "spd": 120,
+   "agi": 60,
+   "exp": 5000,
+   "coins": 2000,
+   "bg": "ancient_temple",
+   "music": "boss",
+   "desc": "One of the cave statues. It remembers you.",
+   "color": "2a1a3a",
+   "aura": "8a1f6a",
+   "style": "statue",
+   "drop": {
+    "warden_key": 1
+   }
+  },
+  "vaxion": {
+   "name": "Emperor Vaxion",
+   "hp": 12000,
+   "atk": 260,
+   "def": 90,
+   "spd": 220,
+   "agi": 160,
+   "exp": 9000,
+   "coins": 8000,
+   "bg": "villain_hq",
+   "music": "boss",
+   "desc": "Zero's last general, warden of Vinculum.",
+   "portrait": "vaxion"
+  },
+  "john_mirror": {
+   "name": "John (Copied Transcendence)",
+   "hp": 99999,
+   "atk": 600,
+   "def": 200,
+   "spd": 400,
+   "agi": 400,
+   "exp": 0,
+   "coins": 0,
+   "bg": "mirror_realm",
+   "music": "boss",
+   "desc": "John, wearing your own powers like armour.",
+   "portrait": "john"
+  },
+  "astra": {
+   "name": "Astra, the Corrupted Hero",
+   "hp": 26000,
+   "atk": 380,
+   "def": 120,
+   "spd": 320,
+   "agi": 300,
+   "exp": 20000,
+   "coins": 15000,
+   "bg": "planet_img_aetheria",
+   "music": "boss",
+   "desc": "She fights like someone with nothing left to lose.",
+   "portrait": "astra"
+  },
+  "concord_probe": {
+   "name": "Concord Siege Probe",
+   "hp": 15000,
+   "atk": 300,
+   "def": 150,
+   "spd": 150,
+   "agi": 80,
+   "exp": 8000,
+   "coins": 5000,
+   "bg": "nexa_capital",
+   "music": "boss",
+   "desc": "A planet-cracking probe.",
+   "color": "4a4a66",
+   "aura": "8a1f6a",
+   "style": "statue"
+  },
+  "concord_scout": {
+   "name": "Concord Scout",
+   "hp": 1800,
+   "atk": 120,
+   "def": 30,
+   "spd": 120,
+   "agi": 90,
+   "exp": 900,
+   "coins": 700,
+   "bg": "planet_img_quantum",
+   "music": "boss",
+   "desc": "A Hollow Concord scout.",
+   "color": "2a1a3a",
+   "aura": "8a1f6a"
+  },
+  "concord_raider": {
+   "name": "Concord Raider",
+   "hp": 6000,
+   "atk": 260,
+   "def": 60,
+   "spd": 180,
+   "agi": 140,
+   "exp": 3000,
+   "coins": 2000,
+   "bg": "planet_img_voidara",
+   "music": "boss",
+   "desc": "A Hollow Concord raider.",
+   "color": "2a1a3a",
+   "aura": "8a1f6a"
+  },
+  "pro_fighter": {
+   "name": "Arena Champion",
+   "hp": 3000,
+   "atk": 180,
+   "def": 50,
+   "spd": 150,
+   "agi": 120,
+   "exp": 1200,
+   "coins": 0,
+   "bg": "school_arena",
+   "music": "boss",
+   "desc": "A professional arena fighter.",
+   "color": "2a1a3a",
+   "aura": "8a1f6a"
+  },
+  "null_vanguard": {
+   "name": "Null Vanguard",
+   "hp": 40000,
+   "atk": 520,
+   "def": 160,
+   "spd": 380,
+   "agi": 300,
+   "exp": 30000,
+   "coins": 20000,
+   "bg": "cosmic_dimension",
+   "music": "boss",
+   "desc": "Soldiers from beyond existence.",
+   "color": "111122",
+   "aura": "c0c0ff",
+   "style": "shadow"
+  },
+  "null_general": {
+   "name": "Null General",
+   "hp": 80000,
+   "atk": 700,
+   "def": 220,
+   "spd": 450,
+   "agi": 350,
+   "exp": 60000,
+   "coins": 40000,
+   "bg": "cosmic_dimension",
+   "music": "boss",
+   "desc": "A general of the Unmaking.",
+   "color": "111122",
+   "aura": "c0c0ff",
+   "style": "shadow"
+  },
+  "null_sovereign": {
+   "name": "THE NULL SOVEREIGN",
+   "hp": 250000,
+   "atk": 1100,
+   "def": 300,
+   "spd": 700,
+   "agi": 600,
+   "exp": 200000,
+   "coins": 0,
+   "bg": "cosmic_dimension",
+   "music": "boss",
+   "desc": "The end of all things.",
+   "portrait": "null_sovereign",
+   "skills": [
+    {
+     "name": "Unwrite",
+     "power": 1.8,
+     "chance": 0.3
+    },
+    {
+     "name": "Erase Star",
+     "power": 2.6,
+     "chance": 0.12
+    }
+   ]
+  },
+  "orion_boss": {
+   "name": "Secret Chief Orion",
+   "hp": 60000,
+   "atk": 600,
+   "def": 200,
+   "spd": 400,
+   "agi": 350,
+   "exp": 50000,
+   "coins": 60000,
+   "bg": "planet_img_cosmora",
+   "music": "boss",
+   "desc": "",
+   "portrait": "orion"
+  },
+  "kairo_duel": {
+   "name": "Kairo of the Red Comet",
+   "hp": 14000,
+   "atk": 300,
+   "def": 90,
+   "spd": 300,
+   "agi": 260,
+   "exp": 9000,
+   "coins": 6000,
+   "bg": "school_arena",
+   "music": "boss",
+   "desc": "",
+   "portrait": "kairo"
+  },
+  "violet_duel": {
+   "name": "Assassin Violet",
+   "hp": 16000,
+   "atk": 320,
+   "def": 80,
+   "spd": 420,
+   "agi": 420,
+   "exp": 10000,
+   "coins": 8000,
+   "bg": "city_street_night",
+   "music": "boss",
+   "desc": "",
+   "portrait": "violet"
   }
  },
  "shadows": {

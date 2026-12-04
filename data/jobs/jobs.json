@@ -118,6 +118,16 @@
       "120 °C"
      ],
      "answer": 1
+    },
+    {
+     "q": "Which is a renewable energy source?",
+     "options": [
+      "Coal",
+      "Solar",
+      "Oil",
+      "Gas"
+     ],
+     "answer": 1
     }
    ],
    "mathematics": [
@@ -378,6 +388,277 @@
      "answer": 1
     }
    ]
+  },
+  "security_guard": {
+   "name": "Security Guard",
+   "location": "employment_centre",
+   "slots": [
+    2,
+    3
+   ],
+   "pay": 70,
+   "exp": 12,
+   "energy": 20,
+   "task": "logic",
+   "desc": "Watch the cameras and spot what's wrong.",
+   "if": {
+    "stat_gt": [
+     "durability",
+     10
+    ]
+   },
+   "locked_text": "Requirement: stat_gt ['durability', 10]",
+   "stats": {
+    "durability": 1
+   }
+  },
+  "police_officer": {
+   "name": "Police Officer",
+   "location": "employment_centre",
+   "slots": [
+    0,
+    1,
+    2
+   ],
+   "pay": 110,
+   "exp": 16,
+   "energy": 25,
+   "task": "combat",
+   "desc": "Patrol Downtown and stop a street criminal.",
+   "if": {
+    "level_gt": 8
+   },
+   "locked_text": "Requirement: level_gt 8",
+   "stats": {
+    "strength": 1
+   },
+   "enemy": "street_thug",
+   "rep": {
+    "public": 1
+   }
+  },
+  "hero_assistant": {
+   "name": "Hero Assistant",
+   "location": "hero_hq",
+   "slots": [
+    0,
+    1
+   ],
+   "pay": 120,
+   "exp": 18,
+   "energy": 20,
+   "task": "quiz_power",
+   "desc": "Help registered heroes with reports and rescues.",
+   "if": {
+    "chapter_gt": 5
+   },
+   "locked_text": "Requirement: chapter_gt 5",
+   "stats": {
+    "intelligence": 1
+   },
+   "rep": {
+    "hero": 1
+   }
+  },
+  "rescue_worker": {
+   "name": "Rescue Worker",
+   "location": "employment_centre",
+   "slots": [
+    0,
+    1,
+    2
+   ],
+   "pay": 100,
+   "exp": 16,
+   "energy": 25,
+   "task": "route",
+   "desc": "Find the fastest route to people in danger.",
+   "if": {
+    "stat_gt": [
+     "stamina",
+     12
+    ]
+   },
+   "locked_text": "Requirement: stat_gt ['stamina', 12]",
+   "stats": {
+    "stamina": 1
+   },
+   "rep": {
+    "public": 1
+   }
+  },
+  "monster_hunter": {
+   "name": "Monster Hunter",
+   "location": "employment_centre",
+   "slots": [
+    1,
+    2,
+    3
+   ],
+   "pay": 300,
+   "exp": 30,
+   "energy": 30,
+   "task": "combat",
+   "desc": "Hunt dangerous creatures for bounties.",
+   "if": {
+    "level_gt": 15
+   },
+   "locked_text": "Requirement: level_gt 15",
+   "stats": {
+    "strength": 1
+   },
+   "enemy": "space_pirate"
+  },
+  "space_explorer": {
+   "name": "Space Explorer",
+   "location": "employment_centre",
+   "slots": [
+    0,
+    1,
+    2
+   ],
+   "pay": 900,
+   "exp": 60,
+   "energy": 30,
+   "task": "combat",
+   "desc": "Chart unknown planets and survive what lives there.",
+   "if": {
+    "flag": "planets_tier_1"
+   },
+   "locked_text": "Requirement: flag planets_tier_1",
+   "stats": {
+    "agility": 1
+   },
+   "enemy": "concord_scout"
+  },
+  "research_assistant": {
+   "name": "Research Assistant",
+   "location": "employment_centre",
+   "slots": [
+    0,
+    1
+   ],
+   "pay": 150,
+   "exp": 18,
+   "energy": 15,
+   "task": "quiz_science",
+   "desc": "Run experiments with Dr. Haro's team.",
+   "if": {
+    "stat_gt": [
+     "intelligence",
+     25
+    ]
+   },
+   "locked_text": "Requirement: stat_gt ['intelligence', 25]",
+   "stats": {
+    "intelligence": 2
+   }
+  },
+  "mechanic": {
+   "name": "Mechanic",
+   "location": "garage_shop",
+   "slots": [
+    1,
+    2
+   ],
+   "pay": 90,
+   "exp": 14,
+   "energy": 20,
+   "task": "logic",
+   "desc": "Help Marcus fix engines and hover-cars.",
+   "stats": {
+    "strength": 1
+   }
+  },
+  "engineer": {
+   "name": "Engineer",
+   "location": "employment_centre",
+   "slots": [
+    0,
+    1
+   ],
+   "pay": 260,
+   "exp": 26,
+   "energy": 20,
+   "task": "math",
+   "desc": "Design parts for Nexa's reconstruction.",
+   "if": {
+    "flag": "rebuild_open"
+   },
+   "locked_text": "Requirement: flag rebuild_open",
+   "stats": {
+    "intelligence": 2
+   }
+  },
+  "government_officer": {
+   "name": "Government Officer",
+   "location": "employment_centre",
+   "slots": [
+    0,
+    1
+   ],
+   "pay": 400,
+   "exp": 30,
+   "energy": 15,
+   "task": "quiz_history",
+   "desc": "Draft laws for the new council.",
+   "if": {
+    "flag": "rebuild_open"
+   },
+   "locked_text": "Requirement: flag rebuild_open",
+   "stats": {
+    "intelligence": 2
+   },
+   "rep": {
+    "public": 2
+   }
+  },
+  "professional_fighter": {
+   "name": "Professional Fighter",
+   "location": "school_arena",
+   "slots": [
+    1,
+    2,
+    3
+   ],
+   "pay": 500,
+   "exp": 40,
+   "energy": 30,
+   "task": "combat",
+   "desc": "Fight in sanctioned arena matches.",
+   "if": {
+    "level_gt": 20
+   },
+   "locked_text": "Requirement: level_gt 20",
+   "stats": {
+    "strength": 2
+   },
+   "enemy": "pro_fighter",
+   "rep": {
+    "combat": 2
+   }
+  },
+  "interplanetary_mission": {
+   "name": "Interplanetary Mission Worker",
+   "location": "employment_centre",
+   "slots": [
+    0,
+    1,
+    2
+   ],
+   "pay": 1500,
+   "exp": 90,
+   "energy": 35,
+   "task": "combat",
+   "desc": "Escort convoys between allied worlds.",
+   "if": {
+    "flag": "planets_tier_2"
+   },
+   "locked_text": "Requirement: flag planets_tier_2",
+   "stats": {
+    "speed": 1
+   },
+   "enemy": "concord_raider"
   }
  }
 }

@@ -1,0 +1,85 @@
+{
+ "scenes": [
+  {
+   "id": "c30",
+   "title": "The Hero Without Powers",
+   "bg": "home_living",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 30\nThe Hero Without Powers"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "father",
+     "e": "sad",
+     "t": "Funny. Now I'm the powerless one in the family."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Your power is sealed inside Zero's prison. If I break the seal, Zero might break free too."
+    },
+    {
+     "s": "father",
+     "e": "normal",
+     "t": "Then leave it. I spent seventeen years as a statue. I can spend a few as a dad."
+    },
+    {
+     "choice": [
+      {
+       "t": "\"I'll find a way that doesn't free Zero.\"",
+       "goto": "c30a",
+       "flags": [
+        "seal_kept"
+       ]
+      },
+      {
+       "t": "\"Nexa needs you. I'll risk it later.\"",
+       "goto": "c30b",
+       "flags": [
+        "seal_risk"
+       ]
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "c30a"
+    },
+    {
+     "s": "father",
+     "e": "happy",
+     "t": "That's my boy."
+    },
+    {
+     "cmd": "goto",
+     "label": "c30e"
+    },
+    {
+     "cmd": "label",
+     "name": "c30b"
+    },
+    {
+     "s": "father",
+     "e": "serious",
+     "t": "Careful, Peter. Some doors are better left shut."
+    },
+    {
+     "cmd": "label",
+     "name": "c30e"
+    }
+   ],
+   "next": "c31",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c29"
+   },
+   "hint": "Talk to your father at home and train."
+  }
+ ]
+}

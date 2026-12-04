@@ -2,7 +2,7 @@ extends Node
 ## Ability card collection: granting, duplicates, levels, upgrades,
 ## evolution (Beyond Transcendent), combinations and the 4-slot skill loadout.
 
-const LOADOUT_SIZE := 4
+const LOADOUT_SIZE := 999   # unlimited equipping (expansion)
 
 
 func owned() -> Dictionary:
@@ -154,7 +154,7 @@ func toggle_loadout(id: String) -> void:
 	elif lo.size() < LOADOUT_SIZE and Data.card(id).has("active"):
 		lo.append(id)
 	else:
-		Game.notify("Loadout full (4). Remove a card first.", "warn")
+		Game.notify("This card has no battle skill to equip.", "warn")
 	Events.stats_changed.emit()
 
 

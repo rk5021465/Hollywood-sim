@@ -25,6 +25,10 @@ var achievements: Dictionary = {}
 var titles: Dictionary = {}
 var calendar: Dictionary = {}
 var asset_registry: Dictionary = {}
+var planets: Dictionary = {}
+var planet_order: Array = []
+var facilities: Dictionary = {}
+var music_alias: Dictionary = {}
 var scenes: Dictionary = {}      # scene_id -> scene dict
 var chapters: Array = []         # [{n, title, file}]
 var load_errors: Array = []
@@ -73,6 +77,11 @@ func _ready() -> void:
 	titles = pr.get("titles", {})
 	calendar = load_json("res://data/calendar/calendar.json")
 	asset_registry = load_json("res://data/asset_registry.json").get("assets", {})
+	var pl = load_json("res://data/world/planets.json")
+	planets = pl.get("planets", {})
+	planet_order = pl.get("order", [])
+	facilities = load_json("res://data/world/facilities.json").get("facilities", {})
+	music_alias = load_json("res://data/audio_map.json").get("music", {})
 	var ch = load_json("res://data/story/chapters.json")
 	chapters = ch.get("chapters", [])
 	for chap in chapters:

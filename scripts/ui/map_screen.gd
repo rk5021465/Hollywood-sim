@@ -30,6 +30,8 @@ func setup(_args: Dictionary) -> void:
 		b.custom_minimum_size = Vector2(180, 60)
 		b.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 		tabs.add_child(b)
+	if Game.has_flag("can_teleport"):
+		root.add_child(UI.holo_btn("🌌  World Map — The Hundred Worlds", func(): main.push("world_map"), UI.HOLO_PURPLE, 64))
 	map_area = Control.new()
 	map_area.custom_minimum_size = Vector2(0, 560)
 	map_area.clip_contents = true

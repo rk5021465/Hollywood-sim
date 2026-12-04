@@ -1,0 +1,99 @@
+{
+ "scenes": [
+  {
+   "id": "c18",
+   "title": "The Absorbed Light",
+   "bg": "p1_zero_vs_peter",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 18\nThe Absorbed Light"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "zero",
+     "e": "happy",
+     "t": "You're looking for your father? He's right here."
+    },
+    {
+     "s": "narrator",
+     "t": "Zero opens his hand. Silver light coils around it — the same light Peter felt in his own body at the Inter-Class Trial."
+    },
+    {
+     "s": "zero",
+     "e": "normal",
+     "t": "I took his power. Every ounce. Shall I show you what your father felt like?"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "label",
+     "name": "retry4"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "zero_phase1",
+     "win": "win4",
+     "lose": "lose4",
+     "replay": "win4"
+    },
+    {
+     "cmd": "label",
+     "name": "lose4"
+    },
+    {
+     "cmd": "label",
+     "name": "win4"
+    },
+    {
+     "s": "narrator",
+     "t": "Zero moves like Peter's father — on instinct alone. Every punch Peter throws, Zero is already gone."
+    },
+    {
+     "s": "zero",
+     "e": "happy",
+     "t": "Seventeen years I've worn him. He fits so well."
+    },
+    {
+     "s": "peter",
+     "e": "angry",
+     "t": "Give. Him. BACK."
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "narrator",
+     "t": "White light explodes from the ring. For one instant, Zero bleeds. He steps back into his portal, smiling."
+    },
+    {
+     "s": "zero",
+     "e": "serious",
+     "t": "The Black Spire, little Parker. Come and take him."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "I'm not strong enough. Not yet. But I will be.",
+     "think": true
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c18"
+    }
+   ],
+   "next": "c19",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c17"
+   },
+   "hint": "Explore and defeat a regime enforcer at night Downtown."
+  }
+ ]
+}

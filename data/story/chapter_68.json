@@ -1,0 +1,54 @@
+{
+ "scenes": [
+  {
+   "id": "c68",
+   "title": "The Fall of Darkholm",
+   "bg": "planet_img_darkholm",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 68\nThe Fall of Darkholm"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "planets_tier_6"
+     ],
+     "unset": []
+    },
+    {
+     "s": "bruce",
+     "e": "serious",
+     "t": "Something's changing in me, Parker. Fire and ice… they're starting to merge."
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "narrator",
+     "t": "Bruce's flames turn white-blue: Frostfire Ascension."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Show-off."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c68"
+    }
+   ],
+   "next": "c69",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c67"
+   },
+   "hint": "Defeat Mordis on Darkholm."
+  }
+ ]
+}

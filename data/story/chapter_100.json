@@ -1,0 +1,62 @@
+{
+ "scenes": [
+  {
+   "id": "c100",
+   "title": "Transcendent",
+   "bg": "gg_power_reveal",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 100\nTranscendent"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "Peter Parker — once the powerless boy at the bottom of the rankings — looks out at a universe that keeps growing."
+    },
+    {
+     "s": "aria",
+     "e": "happy",
+     "t": "Daddy, what happens next?"
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Whatever we write."
+    },
+    {
+     "s": "system",
+     "t": "CHAPTER 100 COMPLETE. The universe continues: free play, the Hundred Worlds, jobs, crew and family remain open. New chapters will arrive in future updates."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "chapter_100"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "reward",
+     "r": {
+      "exp": 500000,
+      "coins": 1000000,
+      "title": "keeper",
+      "items": {
+       "wpn_genesis_edge": 1
+      }
+     }
+    }
+   ],
+   "next": "",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c99"
+   },
+   "hint": "Explore 3 times"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "scenes": [
+  {
+   "id": "c28",
+   "title": "Escape from Vinculum",
+   "bg": "planet_img_noctis",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 28\nEscape from Vinculum"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "shake"
+    },
+    {
+     "s": "system",
+     "t": "WARNING: Prison core collapsing. Evacuate."
+    },
+    {
+     "s": "father",
+     "e": "serious",
+     "t": "My power's gone. Zero took all of it. I'll slow you down."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Then I'll carry you. You carried me first."
+    },
+    {
+     "cmd": "label",
+     "name": "retry9"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "pl_noctis_mob",
+     "win": "win9",
+     "lose": "lose9",
+     "replay": "win9",
+     "allies": [
+      "mother",
+      "father"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose9"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry9"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win9"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win9"
+    },
+    {
+     "s": "narrator",
+     "t": "Bruce's portal tears open at the last moment. 'Did someone order an exit?'"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "father_rescued"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "news",
+     "key": "father_returns"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c28"
+    }
+   ],
+   "next": "c29",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

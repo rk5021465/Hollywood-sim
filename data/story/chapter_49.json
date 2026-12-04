@@ -1,0 +1,61 @@
+{
+ "scenes": [
+  {
+   "id": "c49",
+   "title": "The Open Vault",
+   "bg": "hero_hq_interior",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 49\nThe Open Vault"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "captain_solaris",
+     "e": "serious",
+     "t": "The Warden Keys are gone. All three. The vault wasn't forced — it was opened."
+    },
+    {
+     "s": "bruce",
+     "e": "angry",
+     "t": "By someone with access."
+    },
+    {
+     "s": "narrator",
+     "t": "The security footage shows a blurred figure copying the vault-keeper's handprint."
+    },
+    {
+     "s": "bruce",
+     "e": "serious",
+     "t": "Only one person on Nexa copies handprints, Parker."
+    },
+    {
+     "s": "peter",
+     "e": "angry",
+     "t": "It wasn't John."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "vault_robbed"
+     ],
+     "unset": []
+    }
+   ],
+   "next": "c50",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c48",
+    "facility_gt": [
+     "nexa_barrier",
+     0
+    ]
+   },
+   "hint": "Upgrade the Nexa Barrier."
+  }
+ ]
+}

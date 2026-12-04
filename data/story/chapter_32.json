@@ -1,0 +1,64 @@
+{
+ "scenes": [
+  {
+   "id": "c32",
+   "title": "Light for the Powerless",
+   "bg": "hospital_lobby",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 32\nLight for the Powerless"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "lena",
+     "e": "serious",
+     "t": "I've been studying the freed workers. Their powers aren't missing, Peter — they're asleep. Zero's regime suppressed them for years."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Asleep… the White Light could wake them."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Then let's wake them. One person at a time if we have to."
+    },
+    {
+     "s": "system",
+     "t": "RESTORATION SYSTEM UNLOCKED. Use ‘Restore Powers’ at the Reconstruction Office."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "restoration_open"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "rel",
+     "npc": "lena",
+     "add": {
+      "trust": 10,
+      "friendship": 5
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c32"
+    }
+   ],
+   "next": "c33",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c31"
+   },
+   "hint": "Go to the Reconstruction Office and build a facility."
+  }
+ ]
+}

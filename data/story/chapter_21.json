@@ -1,0 +1,74 @@
+{
+ "scenes": [
+  {
+   "id": "c21",
+   "title": "Ashes and Dawn",
+   "bg": "nexa_capital",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 21\nAshes and Dawn"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "The labour trucks stop running. The gates of the labour districts open."
+    },
+    {
+     "s": "koba",
+     "e": "sad",
+     "t": "Seventeen years… I never thought I'd see the sea without a guard behind me."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Peter? Peter Parker! You — you're the one who…"
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Lena? Lena Hoshino? You used to patch my knees behind the gym."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "And you still look like you need it. I run a clinic for the freed workers now. Come visit."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "met_lena"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "rel",
+     "npc": "lena",
+     "add": {
+      "friendship": 15,
+      "familiarity": 10
+     }
+    },
+    {
+     "s": "bruce",
+     "e": "happy",
+     "t": "Hospital food is terrible, Parker. You owe me a ramen."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c21"
+    }
+   ],
+   "next": "c22",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c20"
+   },
+   "hint": "Talk to people and visit the park."
+  }
+ ]
+}

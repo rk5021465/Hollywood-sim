@@ -41,6 +41,7 @@ func refresh() -> void:
 		match kind:
 			"pets": _pet_row(str(id))
 			"houses": _house_row(str(id))
+			"forge": _forge_row(str(id))
 			_: _item_row(str(id))
 
 
@@ -183,5 +184,46 @@ func _buy_house(id: String) -> void:
 	Game.notify("You now own %s! Move in from My Home." % hd.get("name", id), "event")
 	Game.add_news("player_bought_property", false)
 	Events.fire("buy_house")
+	Game.check_achievements()
+	refresh()
+
+
+func _forge_row(id: String) -> void:
+	var it: Dictionary = Data.items.get(id, {})
+	var recipe: Dictionary = shop.get("recipes", {}).get(id, {})
+	var h := _row_panel()
+	h.add_child(_thumb("shops", id, Color("664433")))
+	var v := UI.vbox(4)
+	h.add_child(v)
+	v.add_child(UI.label("%s  [%s]" % [it.get("name", id), str(it.get("rarity", "")).capitalize()], 22, Data.RARITY_COLORS.get(str(it.get("rarity", "common")), Color.WHITE)))
+	var need: Array = []
+	var ok := true
+	for m in recipe.keys():
+		var have := int(Game.s.inventory.get(m, 0))
+		ok = ok and have >= int(recipe[m])
+		need.append("%d× %s (%d)" % [int(recipe[m]), Data.items.get(m, {}).get("name", m), have])
+	var cost := int(it.get("price", 0)) / 3
+	v.add_child(UI.label(str(it.get("desc", "")) + "\nNeeds: " + ", ".join(need), 17, Color("b8c6e6")))
+	var owned := Game.has_item(id) or str(Game.s.equipment.get("weapon", "")) == id
+	var b := _buy_btn(cost, _craft.bind(id, recipe, cost), owned)
+	if not owned:
+		b.text = "Craft ◈%d" % cost
+		b.disabled = not ok
+	h.add_child(b)
+
+
+func _craft(id: String, recipe: Dictionary, cost: int) -> void:
+	for m in recipe.keys():
+		if int(Game.s.inventory.get(m, 0)) < int(recipe[m]):
+			Game.notify("Missing materials.", "warn")
+			return
+	if not Game.spend_coins(cost, "forged " + str(Data.items.get(id, {}).get("name", id))):
+		return
+	for m in recipe.keys():
+		Game.remove_item(m, int(recipe[m]))
+	Game.add_item(id)
+	Audio.play_sfx("card_rare")
+	Game.notify("Orin forged %s!" % Data.items.get(id, {}).get("name", id), "achievement")
+	Events.fire("craft")
 	Game.check_achievements()
 	refresh()

@@ -63,7 +63,7 @@ func _tabs() -> Array:
 	if not Game.has_flag("system_active"):
 		return [["inventory", "Bag"]]
 	var t := [["status", "Status"], ["quests", "Quests"], ["cards", "Cards"], ["skills", "Skills"], ["inventory", "Inventory"],
-		["achievements", "Achievements"], ["titles", "Titles"], ["shop", "Shop"], ["notifications", "Alerts"], ["history", "History"]]
+		["weapons", "Weapons"], ["crew", "Crew"], ["achievements", "Achievements"], ["titles", "Titles"], ["shop", "Shop"], ["notifications", "Alerts"], ["history", "History"]]
 	if Cards.owns("arise") or Game.s.shadows.size() > 0:
 		t.insert(4, ["shadows", "Shadow Army"])
 	if bool(Game.s.ring.get("unlocked", false)):
@@ -94,6 +94,8 @@ func refresh() -> void:
 		"history": _list(Game.s.history, "No history yet.")
 		"shadows": _shadows()
 		"lantern": _lantern()
+		"weapons": _weapons()
+		"crew": _crew()
 
 
 func _set_tab(t: String) -> void:
@@ -371,7 +373,7 @@ func _combo_menu() -> void:
 # ---------------------------------------------------------------- skills
 func _skills() -> void:
 	var v := _panel(GOLD)
-	v.add_child(_l("SKILL LOADOUT (%d/%d) — used in battles" % [Game.s.loadout.size(), Cards.LOADOUT_SIZE], 22, GOLD))
+	v.add_child(_l("SKILL LOADOUT (%d equipped, no limit) — used in battles" % Game.s.loadout.size(), 22, GOLD))
 	for id in Game.s.loadout:
 		var a: Dictionary = Data.card(id).get("active", {})
 		v.add_child(_l("◆ %s — %s (EN %d, CD %d)" % [a.get("name", id), Data.card(id).get("name", id), int(a.get("energy", 0)), int(a.get("cooldown", 0))], 20))
@@ -431,7 +433,20 @@ func _inventory() -> void:
 		ev.add_child(row)
 	if inv_filter == "pets":
 		for p in Game.s.pets:
-			content.add_child(_l("🐾 %s (%s) — Happiness %d, Hunger %d" % [p.name, Data.pets.get(str(p.species_id), {}).get("name", p.species), int(p.happiness), int(p.hunger)], 20))
+			var pd: Dictionary = Data.pets.get(str(p.get("species_id", "")), {})
+			var evolved: bool = bool(Game.s.pet_evolved.get(str(p.name), false))
+			var nm := str(pd.get("evolves", {}).get("name", pd.get("name", p.species))) if evolved else str(pd.get("name", p.species))
+			content.add_child(_l("🐾 %s (%s) — Happiness %d, Hunger %d" % [p.name, nm, int(p.happiness), int(p.hunger)], 20))
+			if pd.has("evolves") and not evolved:
+				var pn := str(p.name)
+				var _cbev := func():
+					Game.s.pet_evolved[pn] = true
+					Game.notify("%s evolved into %s!" % [pn, pd.evolves.get("name", "")], "achievement")
+					Audio.play_sfx("card_rare")
+					refresh()
+				var eb := UI.holo_btn("Evolve (needs Happiness 80)", _cbev, GOLD, 56)
+				eb.disabled = int(p.happiness) < 80
+				content.add_child(eb)
 		if Game.s.pets.is_empty():
 			content.add_child(_l("No pets yet. Visit the Pet Shop.", 20, DIM))
 		return
@@ -730,3 +745,89 @@ func _aura_color(a: String) -> String:
 
 func on_back() -> bool:
 	return false
+
+
+# ---------------------------------------------------------------- weapons
+func _weapons() -> void:
+	var cur := str(Game.s.equipment.get("weapon", ""))
+	var head := _panel(GOLD)
+	head.add_child(_l("WEAPONS", 24, GOLD))
+	head.add_child(_l("Equipped: " + (str(Data.items.get(cur, {}).get("name", "—")) + "  +%d" % (Game.weapon_level(cur) - 1) if cur != "" else "none"), 20))
+	head.add_child(_l("Buy at Orin's Armoury (Downtown), craft at the Forge, or win them from bosses and quests. Upgrade with coins + materials.", 17, DIM))
+	var owned: Array = []
+	for id in Game.s.inventory.keys():
+		if str(Data.items.get(id, {}).get("cat", "")) == "weapon":
+			owned.append(id)
+	if cur != "" and not (cur in owned):
+		owned.append(cur)
+	if owned.is_empty():
+		content.add_child(_l("You don't own any weapons yet.", 20, DIM))
+	for id in owned:
+		var it: Dictionary = Data.items[id]
+		var lv := Game.weapon_level(id)
+		var v := _panel(Data.RARITY_COLORS.get(str(it.get("rarity", "common")), BLUE))
+		v.add_child(_l("%s  +%d   [%s • %s]" % [it.get("name", id), lv - 1, it.get("weapon_type", ""), str(it.get("rarity", "")).capitalize()], 22, Data.RARITY_COLORS.get(str(it.get("rarity", "common")), TXT)))
+		var st: Dictionary = it.get("stats", {})
+		var p: Array = []
+		for k in st.keys():
+			p.append("%+d %s" % [int(round(float(st[k]) * (1.0 + 0.15 * (lv - 1)))), Game.STAT_NAMES.get(k, k)])
+		v.add_child(_l(", ".join(p), 18))
+		var ws: Dictionary = it.get("weapon_skill", {})
+		v.add_child(_l("Skill: %s — power ×%.1f, EN %d, effect: %s" % [ws.get("name", "-"), float(ws.get("power", 0)) * (1.0 + 0.1 * (lv - 1)), int(ws.get("energy", 0)), ws.get("effect", "none")], 17, DIM))
+		var row := UI.hbox()
+		v.add_child(row)
+		var on := cur == id
+		var _cbe := func():
+			if on:
+				Game.unequip("weapon")
+			else:
+				Game.equip(id)
+			refresh()
+		row.add_child(UI.holo_btn("Unequip" if on else "Equip", _cbe, GOLD if on else BLUE, 56))
+		var mat := str(it.get("upgrade_material", "ore_iron"))
+		var cost := int(it.get("price", 500)) / 4 * lv + 200 * lv
+		var _cbu := func():
+			Game.upgrade_weapon(id)
+			refresh()
+		var ub := UI.holo_btn("Upgrade ◈%d + %d× %s" % [cost, lv, Data.items.get(mat, {}).get("name", mat)] if lv < 10 else "MAX +9", _cbu, PURPLE, 56)
+		ub.disabled = lv >= 10
+		row.add_child(ub)
+
+
+# ---------------------------------------------------------------- crew
+func _crew() -> void:
+	var head := _panel(GOLD)
+	head.add_child(_l("CREW — %s" % ("Dawnbreakers" if Game.has_flag("crew_founded") else "no crew yet"), 24, GOLD))
+	head.add_child(_l("Up to 3 active members fight beside you in battles. Recruit by tapping a character and choosing ‘Ask to Join Crew’.", 17, DIM))
+	if Game.s.crew.is_empty():
+		content.add_child(_l("No crew members yet.", 20, DIM))
+	for id in Game.s.crew:
+		var v := _panel(BLUE)
+		var row := UI.hbox(10)
+		v.add_child(row)
+		var pv := PortraitView.new()
+		pv.custom_minimum_size = Vector2(120, 140)
+		pv.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+		pv.set_char(str(id), "normal")
+		row.add_child(pv)
+		var info := UI.vbox(4)
+		info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		row.add_child(info)
+		var prof := Game.char_combat(str(id))
+		info.add_child(_l("%s  •  Lv.%d" % [Data.char_name(str(id)), Game.char_level(str(id))], 22))
+		info.add_child(_l("%s\nATK %d  HP %d  •  Friendship %d  Trust %d" % [Data.character(str(id)).get("role", ""), int(prof.atk), int(prof.hp), Game.rel_get(str(id), "friendship"), Game.rel_get(str(id), "trust")], 17, DIM))
+		var active: bool = id in Game.s.crew_active
+		var cid := str(id)
+		var _cba := func():
+			if cid in Game.s.crew_active:
+				Game.s.crew_active.erase(cid)
+			elif Game.s.crew_active.size() < 3:
+				Game.s.crew_active.append(cid)
+			else:
+				Game.notify("Only 3 crew members can be active.", "warn")
+			refresh()
+		info.add_child(UI.holo_btn("Active in battle ✓" if active else "Set active", _cba, GOLD if active else BLUE, 54))
+	if Game.has_flag("aria_born"):
+		var f := _panel(Color("fff4c2"))
+		f.add_child(_l("FAMILY", 22, Color("fff4c2")))
+		f.add_child(_l("Spouse: Lena Parker (née Hoshino) • Daughter: Aria — ability: Genesis Echo", 19))

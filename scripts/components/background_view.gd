@@ -9,6 +9,7 @@ var bg_id := ""
 var tex: Texture2D = null
 var drift := true
 var tint_by_time := false
+var fit_wide := false   # story CGs: show the whole wide image over a dimmed backdrop
 var _t := 0.0
 
 
@@ -38,6 +39,11 @@ func _draw() -> void:
 		var dsz := ts * sc
 		var off := Vector2(sin(_t * 0.05) * 0.5 + 0.5, cos(_t * 0.04) * 0.5 + 0.5) * (dsz - size)
 		draw_texture_rect(tex, Rect2(-off, dsz), false)
+		if fit_wide and size.y > size.x and ts.x / ts.y > 1.2:
+			draw_rect(Rect2(Vector2.ZERO, size), Color(0, 0, 0, 0.6))
+			var sc2: float = size.x / ts.x
+			var d2 := ts * sc2
+			draw_texture_rect(tex, Rect2(Vector2(0, (size.y - d2.y) * 0.32), d2), false)
 	else:
 		_paint_fallback()
 	if tint_by_time and Game.active:

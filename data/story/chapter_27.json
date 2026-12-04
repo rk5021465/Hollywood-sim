@@ -1,0 +1,86 @@
+{
+ "scenes": [
+  {
+   "id": "c27",
+   "title": "Father",
+   "bg": "p1_cosmic_void",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 27\nFather"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "A chamber of frozen time. Inside a pillar of light stands a tall man in a torn crimson suit."
+    },
+    {
+     "s": "mother",
+     "e": "sad",
+     "t": "Richard…"
+    },
+    {
+     "s": "narrator",
+     "t": "Peter places his hand on the pillar. The White Light flows. The chains crack."
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "father",
+     "e": "surprised",
+     "t": "Elena…? I… how long?"
+    },
+    {
+     "s": "mother",
+     "e": "sad",
+     "t": "Seventeen years, you idiot."
+    },
+    {
+     "s": "father",
+     "e": "sad",
+     "t": "And this young man…"
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "Hi, Dad."
+    },
+    {
+     "s": "narrator",
+     "t": "Richard Parker — once the strongest man alive — falls to his knees and pulls his son into his arms."
+    },
+    {
+     "s": "father",
+     "e": "sad",
+     "t": "You grew up without me. I'm so sorry, Peter. I'm so, so sorry."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "father_found"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "contact",
+     "npc": "father"
+    }
+   ],
+   "next": "c28",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c26"
+   },
+   "hint": "Travel to Vinculum from the World Map."
+  }
+ ]
+}

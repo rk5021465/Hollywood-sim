@@ -1,0 +1,75 @@
+{
+ "scenes": [
+  {
+   "id": "c74",
+   "title": "Aria",
+   "bg": "hospital_lobby",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 74\nAria"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "planets_tier_7"
+     ],
+     "unset": []
+    },
+    {
+     "s": "narrator",
+     "t": "A cry fills the hospital room — and a soft golden glow."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Her name is Aria."
+    },
+    {
+     "s": "system",
+     "t": "UNKNOWN ABILITY DETECTED: GENESIS ECHO. Successor potential: ████████"
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "System…?"
+    },
+    {
+     "s": "father",
+     "e": "happy",
+     "t": "Grandfather. I'm a grandfather."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "aria_born"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "contact",
+     "npc": "aria"
+    },
+    {
+     "cmd": "card",
+     "id": "genesis_echo"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c74"
+    }
+   ],
+   "next": "c75",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "scenes": [
+  {
+   "id": "c19",
+   "title": "Siege of the Black Spire",
+   "bg": "villain_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 19\nSiege of the Black Spire"
+    },
+    {
+     "cmd": "music",
+     "id": "battle"
+    },
+    {
+     "s": "narrator",
+     "t": "Dawn. Every hero Nexa has left stands at the foot of the Black Spire."
+    },
+    {
+     "s": "bruce",
+     "e": "serious",
+     "t": "Frostfire, left flank. Iron Fang, the gate."
+    },
+    {
+     "s": "mother",
+     "e": "serious",
+     "t": "And the Parkers take the front."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Mom?!"
+    },
+    {
+     "s": "mother",
+     "e": "happy",
+     "t": "You didn't think I'd let you have all the fun, did you?"
+    },
+    {
+     "s": "narrator",
+     "t": "Elena's barrier blazes across the sky — the second-strongest hero of Nexa, back in the fight."
+    },
+    {
+     "cmd": "label",
+     "name": "retry5"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "zero_captain",
+     "win": "win5",
+     "lose": "lose5",
+     "replay": "win5",
+     "allies": [
+      "mother",
+      "bruce"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose5"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry5"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win5"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win5"
+    },
+    {
+     "s": "narrator",
+     "t": "The gate falls. Bruce takes a blast meant for John and goes down hard."
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "BRUCE!"
+    },
+    {
+     "s": "bruce",
+     "e": "hurt",
+     "t": "…Go, Parker. Finish it. Then come back and say something nice at my hospital bed."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c19"
+    }
+   ],
+   "next": "c20",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c18"
+   },
+   "hint": "Train and win battles to prepare for the siege."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "scenes": [
+  {
+   "id": "c63",
+   "title": "Warlords",
+   "bg": "planet_img_pyrox",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 63\nWarlords"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "brutus",
+     "e": "happy",
+     "t": "Fight me!"
+    },
+    {
+     "s": "malevolt",
+     "e": "happy",
+     "t": "Or save the children in my lab on Novatech. You can't do both in time!"
+    },
+    {
+     "choice": [
+      {
+       "t": "Save the children first.",
+       "goto": "c63a",
+       "flags": [
+        "saved_children"
+       ]
+      },
+      {
+       "t": "Stop Brutus first.",
+       "goto": "c63b",
+       "flags": [
+        "stopped_brutus"
+       ]
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "c63a"
+    },
+    {
+     "s": "narrator",
+     "t": "You save every child. Brutus burns half of Pyrox's capital before you arrive."
+    },
+    {
+     "cmd": "goto",
+     "label": "c63e"
+    },
+    {
+     "cmd": "label",
+     "name": "c63b"
+    },
+    {
+     "s": "narrator",
+     "t": "You stop Brutus. Malevolt escapes with three test subjects."
+    },
+    {
+     "cmd": "label",
+     "name": "c63e"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c63"
+    }
+   ],
+   "next": "c64",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c62",
+    "planets_cleared_gt": 9
+   },
+   "hint": "Defeat at least 10 planet bosses."
+  }
+ ]
+}

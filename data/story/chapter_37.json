@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "id": "c37",
+   "title": "Signals from the Void",
+   "bg": "hero_hq_interior",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 37\nSignals from the Void"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "system",
+     "t": "Interplanetary signal received."
+    },
+    {
+     "s": "haro",
+     "e": "surprised",
+     "t": "It's not a language. It's… a list. Planet names. Hundreds of them. And Nexa is on it."
+    },
+    {
+     "s": "narrator",
+     "t": "A cold voice crackles through the speakers: ‘The Hollow Concord sees you, Light-bearer.’"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "concord_known"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c37"
+    }
+   ],
+   "next": "c38",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c36"
+   },
+   "hint": "Teach a class, talk to Rinn and work a job."
+  }
+ ]
+}

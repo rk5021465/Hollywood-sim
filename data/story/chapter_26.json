@@ -1,0 +1,104 @@
+{
+ "scenes": [
+  {
+   "id": "c26",
+   "title": "The Chained Star",
+   "bg": "planet_img_noctis",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 26\nThe Chained Star"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "system",
+     "t": "Three Warden Keys detected. Vinculum unlocked on the World Map."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "vinculum_found"
+     ],
+     "unset": []
+    },
+    {
+     "s": "narrator",
+     "t": "A star wrapped in chains of light. At its heart, a prison."
+    },
+    {
+     "s": "vaxion",
+     "e": "serious",
+     "t": "Zero's last command was simple: no one leaves Vinculum. Not even his own jailers."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Then I'll be the first."
+    },
+    {
+     "cmd": "location",
+     "id": "pl_vinculum"
+    },
+    {
+     "cmd": "label",
+     "name": "retry8"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "vaxion",
+     "win": "win8",
+     "lose": "lose8",
+     "replay": "win8",
+     "allies": [
+      "mother"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose8"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry8"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win8"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win8"
+    },
+    {
+     "s": "narrator",
+     "t": "Vaxion falls. The prison's inner doors grind open."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c26"
+    }
+   ],
+   "next": "c27",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

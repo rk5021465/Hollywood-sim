@@ -1,0 +1,56 @@
+{
+ "scenes": [
+  {
+   "id": "c71",
+   "title": "The Proposal",
+   "bg": "city_park",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 71\nThe Proposal"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "Central Park. The fountain where Richard once proposed to Elena."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Lena Hoshino. You fixed my knees when I was nothing. You fixed my heart when I was everything else. Will you marry me?"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "…Yes. Yes, you idiot. Yes."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "engaged"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "news",
+     "key": "engaged"
+    }
+   ],
+   "next": "c72",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c70",
+    "rel_gt": [
+     "lena",
+     "trust",
+     60
+    ]
+   },
+   "hint": "Build trust with Lena (trust above 60): talk, message and hang out."
+  }
+ ]
+}

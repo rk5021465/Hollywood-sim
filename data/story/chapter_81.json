@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "id": "c81",
+   "title": "The Sovereign's Truth",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 81\nThe Sovereign's Truth"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "null_sovereign",
+     "e": "sad",
+     "t": "Lumen's grandson. Do you know how many worlds I watched suffer? Wars. Harvests. Children crying in the dark."
+    },
+    {
+     "s": "null_sovereign",
+     "e": "sad",
+     "t": "If nothing is written, nothing can hurt."
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "If nothing is written, nothing can heal either."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "sovereign_spoke",
+      "planets_tier_9"
+     ],
+     "unset": []
+    }
+   ],
+   "next": "c82",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c80",
+    "planets_cleared_gt": 19
+   },
+   "hint": "Defeat at least 20 planet bosses."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "scenes": [
+  {
+   "id": "c85",
+   "title": "John's Ultimate Copy",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 85\nJohn's Ultimate Copy"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "john",
+     "e": "serious",
+     "t": "Peter — the General's Unmaking. I can resonate with it. Just for a second."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "It'll tear you apart!"
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "That's what friends are for."
+    },
+    {
+     "cmd": "label",
+     "name": "retry20"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "null_general",
+     "win": "win20",
+     "lose": "lose20",
+     "replay": "win20",
+     "allies": [
+      "john",
+      "bruce"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose20"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry20"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win20"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win20"
+    },
+    {
+     "s": "narrator",
+     "t": "John resonates with the Unmaking — and turns it back on its master. He collapses, alive, grinning."
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "Told you. Bravest person you know."
+    }
+   ],
+   "next": "c86",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c84"
+   },
+   "hint": "Travel to Origin and keep fighting."
+  }
+ ]
+}

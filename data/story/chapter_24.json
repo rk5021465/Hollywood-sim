@@ -1,0 +1,104 @@
+{
+ "scenes": [
+  {
+   "id": "c24",
+   "title": "The Fire Key",
+   "bg": "planet_img_emberfall",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 24\nThe Fire Key"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Magmor's key is ours."
+    },
+    {
+     "s": "john",
+     "e": "normal",
+     "t": "And Glacia's. That's three."
+    },
+    {
+     "s": "narrator",
+     "t": "John says it with a smile. But on the way home he is quiet, staring at his own hands."
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "Hey, Peter… do you ever think I'm just… a copy of whoever's standing next to me?"
+    },
+    {
+     "choice": [
+      {
+       "t": "\"You're the bravest person I know.\"",
+       "goto": "c24a",
+       "rel": {
+        "john": {
+         "trust": 5
+        }
+       }
+      },
+      {
+       "t": "\"Not now, John — we're close to Dad.\"",
+       "goto": "c24b",
+       "rel": {
+        "john": {
+         "trust": -8
+        }
+       },
+       "flags": [
+        "john_neglected"
+       ]
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "c24a"
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "…Thanks. I needed that."
+    },
+    {
+     "cmd": "goto",
+     "label": "c24end"
+    },
+    {
+     "cmd": "label",
+     "name": "c24b"
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "Right. Sorry. Your dad. Of course."
+    },
+    {
+     "cmd": "label",
+     "name": "c24end"
+    },
+    {
+     "cmd": "card",
+     "id": "inferno_heart"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c24"
+    }
+   ],
+   "next": "c25",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c23"
+   },
+   "hint": "Open the World Map, travel to Emberfall and Crystalis, hunt twice, then defeat their bosses."
+  }
+ ]
+}

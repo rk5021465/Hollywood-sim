@@ -1,0 +1,73 @@
+{
+ "scenes": [
+  {
+   "id": "c33",
+   "title": "Lena",
+   "bg": "cafe",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 33\nLena"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "You restored four hundred people today and didn't eat lunch. Sit."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Yes, doctor."
+    },
+    {
+     "s": "lena",
+     "e": "normal",
+     "t": "When we were kids, you'd show up behind the gym with a split lip and pretend nothing happened."
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "You never asked. You just fixed it."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Because you needed someone who didn't ask. Now I'm asking. Are you okay, Peter?"
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "…Not always."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Good. That's honest. Let's start there."
+    },
+    {
+     "cmd": "rel",
+     "npc": "lena",
+     "add": {
+      "friendship": 10,
+      "trust": 10
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c33"
+    }
+   ],
+   "next": "c34",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c32"
+   },
+   "hint": "Use Restore Powers at the Reconstruction Office."
+  }
+ ]
+}

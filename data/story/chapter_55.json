@@ -1,0 +1,73 @@
+{
+ "scenes": [
+  {
+   "id": "c55",
+   "title": "John Returns",
+   "bg": "planet_img_aetheria",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 55\nJohn Returns"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "The Masque lied. The cure was a leash. And Aetheria… I helped them find the gate."
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "Mei's safe. Lena cured her."
+    },
+    {
+     "s": "narrator",
+     "t": "John breaks down completely."
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "Why would you still help me?"
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Because that's what friends do. You taught me that, behind the gym, ten years ago."
+    },
+    {
+     "cmd": "crew_add",
+     "id": "john"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "john_returned"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "rel",
+     "npc": "john",
+     "add": {
+      "trust": 25,
+      "friendship": 10
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c55"
+    }
+   ],
+   "next": "c56",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

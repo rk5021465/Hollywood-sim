@@ -1,0 +1,40 @@
+{
+ "scenes": [
+  {
+   "id": "c61",
+   "title": "Overlord Nexus",
+   "bg": "planet_img_mechatron",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 61\nOverlord Nexus"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "overlord_nexus",
+     "e": "normal",
+     "t": "ONE MIND. ONE WILL. JOIN."
+    },
+    {
+     "s": "ronin",
+     "e": "serious",
+     "t": "My mind is my own."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c61"
+    }
+   ],
+   "next": "c62",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c60"
+   },
+   "hint": "Defeat Eclipse on Eclipsar."
+  }
+ ]
+}

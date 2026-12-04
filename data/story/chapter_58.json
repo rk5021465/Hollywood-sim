@@ -1,0 +1,57 @@
+{
+ "scenes": [
+  {
+   "id": "c58",
+   "title": "The Concord's True Masters",
+   "bg": "planet_img_cosmora",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 58\nThe Concord's True Masters"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "astra",
+     "e": "serious",
+     "t": "The Concord isn't the top. They serve something beyond the multiverse. The Null Sovereign."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Zero's words. ‘You opened the gate.’"
+    },
+    {
+     "s": "astra",
+     "e": "sad",
+     "t": "Every harvest goes to the Null. It doesn't want power. It wants silence. It wants to unwrite everything."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "null_known",
+      "planets_tier_4"
+     ],
+     "unset": []
+    },
+    {
+     "s": "system",
+     "t": "Planetary Tier 4 unlocked."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c58"
+    }
+   ],
+   "next": "c59",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

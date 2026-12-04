@@ -1,0 +1,130 @@
+{
+ "scenes": [
+  {
+   "id": "c20",
+   "title": "Zero Falls",
+   "bg": "gg_zero_confront",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 20\nZero Falls"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "narrator",
+     "t": "The summit. Storm clouds. Zero waits on a throne of black glass."
+    },
+    {
+     "s": "zero",
+     "e": "normal",
+     "t": "Do you know why I conquered Nexa, Peter? Not for power. Power was a tithe. I was collecting."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "For who?"
+    },
+    {
+     "s": "zero",
+     "e": "happy",
+     "t": "Win, and maybe I'll tell you."
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "label",
+     "name": "retry6"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "zero_final",
+     "win": "win6",
+     "lose": "lose6",
+     "replay": "win6"
+    },
+    {
+     "cmd": "label",
+     "name": "lose6"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry6"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win6"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win6"
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "narrator",
+     "t": "The White Light pierces Zero's armour. The silver power he stole tears loose — and sinks back into the stone of the Spire, sealed with him."
+    },
+    {
+     "s": "zero",
+     "e": "hurt",
+     "t": "Heh… you think I was the strongest? I was a gatekeeper, boy. And you just opened the gate."
+    },
+    {
+     "s": "narrator",
+     "t": "Zero is sealed inside a prison of white light. Nexa is free."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "zero_defeated"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "news",
+     "key": "zero_falls"
+    },
+    {
+     "cmd": "reward",
+     "r": {
+      "exp": 30000,
+      "coins": 100000,
+      "title": "liberator"
+     }
+    },
+    {
+     "s": "system",
+     "t": "MAIN STORYLINE ‘THE ZERO WAR’ COMPLETE. New storyline unlocked."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c20"
+    }
+   ],
+   "next": "c21",
+   "chain": false,
+   "transition": "white",
+   "requires": {
+    "quest_done": "story_c19"
+   },
+   "hint": "Win battles and eat before the final fight."
+  }
+ ]
+}

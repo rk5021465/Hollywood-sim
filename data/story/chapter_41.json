@@ -1,0 +1,45 @@
+{
+ "scenes": [
+  {
+   "id": "c41",
+   "title": "The Plague Doctor",
+   "bg": "planet_img_xenora",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 41\nThe Plague Doctor"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "vane",
+     "e": "normal",
+     "t": "A sickness that erases quirks. So efficient. No more harvest needed — just… delete."
+    },
+    {
+     "s": "lena",
+     "e": "angry",
+     "t": "You're killing people's identities!"
+    },
+    {
+     "s": "vane",
+     "e": "happy",
+     "t": "Identities are inventory, healer."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c41"
+    }
+   ],
+   "next": "c42",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c40"
+   },
+   "hint": "Defeat Seraphina on Elysium and restore more citizens."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c92",
+   "title": "Astra's Trial",
+   "bg": "hero_hq_interior",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 92\nAstra's Trial"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "Astra is pardoned. She becomes the new hero of Aetheria."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c92"
+    }
+   ],
+   "next": "c93",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c91"
+   },
+   "hint": "Teach 2 classes"
+  }
+ ]
+}

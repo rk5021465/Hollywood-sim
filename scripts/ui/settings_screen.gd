@@ -41,6 +41,7 @@ func refresh() -> void:
 	_toggle("Autosave", "autosave")
 	if Game.active:
 		body.add_child(UI.btn("Save / Load", func(): main.push("saves", {"mode": "save"})))
+		body.add_child(UI.btn("Redeem Code", _redeem_dialog))
 	body.add_child(UI.btn("Reset all settings", func(): UI.confirm(self, "Reset every setting to default?", _reset, "Reset")))
 	var missing := Assets.missing.size()
 	body.add_child(UI.label("Artwork: %d image IDs are using built-in fallback art this session (see Output log)." % missing, 17, UI.muted()))
@@ -97,3 +98,22 @@ func _set_choice(key: String, v) -> void:
 func _toggle(label_t: String, key: String) -> void:
 	var on := bool(Settings.get_v(key))
 	body.add_child(UI.btn("%s: %s" % [label_t, "ON" if on else "OFF"], _set_choice.bind(key, not on), 60, 20))
+
+
+func _redeem_dialog() -> void:
+	var m := UI.modal(self, "Redeem Code", 620)
+	m.body.add_child(UI.label("Enter a code. Each code works once per save.", 19, UI.muted()))
+	var le := LineEdit.new()
+	le.placeholder_text = "XXXX-XXXX-XXXX-XXXX"
+	le.custom_minimum_size = Vector2(0, 70)
+	le.add_theme_font_size_override("font_size", Settings.font_size(24))
+	m.body.add_child(le)
+	var res := UI.label("", 20, Color("ffd36a"))
+	m.body.add_child(res)
+	var _go := func():
+		var r := Game.redeem(le.text)
+		res.text = r
+		if r.begins_with("Code redeemed"):
+			Audio.play_sfx("card_rare")
+			SaveManager.autosave()
+	m.body.add_child(UI.btn("Redeem", _go, 64))

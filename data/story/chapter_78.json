@@ -1,0 +1,57 @@
+{
+ "scenes": [
+  {
+   "id": "c78",
+   "title": "Aria's First Echo",
+   "bg": "academy_wide",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 78\nAria's First Echo"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "rinn",
+     "e": "sad",
+     "t": "Everyone in my class has a power except me…"
+    },
+    {
+     "s": "aria",
+     "e": "happy",
+     "t": "Can I try something?"
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "narrator",
+     "t": "Aria touches Rinn's hand. A spark of light — and Rinn's dormant power wakes."
+    },
+    {
+     "s": "rinn",
+     "e": "surprised",
+     "t": "I… I can make light?!"
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Genesis Echo… she can do what the White Light does. Maybe more."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c78"
+    }
+   ],
+   "next": "c79",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c77"
+   },
+   "hint": "Talk to Aria and spend time with family."
+  }
+ ]
+}

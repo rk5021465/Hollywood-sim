@@ -1,0 +1,41 @@
+{
+ "scenes": [
+  {
+   "id": "c76",
+   "title": "Bruce's Oath",
+   "bg": "mansion_living",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 76\nBruce's Oath"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "bruce",
+     "e": "serious",
+     "t": "I'll be her guardian. Whatever happens. I swear it on my flame and my frost."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Uncle Bruce."
+    },
+    {
+     "s": "bruce",
+     "e": "happy",
+     "t": "…Don't call me that. Okay, call me that."
+    }
+   ],
+   "next": "c77",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c75"
+   },
+   "hint": "Train and defeat planet bosses."
+  }
+ ]
+}

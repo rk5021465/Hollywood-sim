@@ -59,6 +59,451 @@
    "n": 11,
    "title": "The Grand Power Competition",
    "file": "chapter_11.json"
+  },
+  {
+   "n": 12,
+   "title": "Shadows Over the Academy",
+   "file": "chapter_12.json"
+  },
+  {
+   "n": 13,
+   "title": "Mother's Truth",
+   "file": "chapter_13.json"
+  },
+  {
+   "n": 14,
+   "title": "A Crew of My Own",
+   "file": "chapter_14.json"
+  },
+  {
+   "n": 15,
+   "title": "Bruce's Choice",
+   "file": "chapter_15.json"
+  },
+  {
+   "n": 16,
+   "title": "The Four Crews United",
+   "file": "chapter_16.json"
+  },
+  {
+   "n": 17,
+   "title": "Zero's Archive",
+   "file": "chapter_17.json"
+  },
+  {
+   "n": 18,
+   "title": "The Absorbed Light",
+   "file": "chapter_18.json"
+  },
+  {
+   "n": 19,
+   "title": "Siege of the Black Spire",
+   "file": "chapter_19.json"
+  },
+  {
+   "n": 20,
+   "title": "Zero Falls",
+   "file": "chapter_20.json"
+  },
+  {
+   "n": 21,
+   "title": "Ashes and Dawn",
+   "file": "chapter_21.json"
+  },
+  {
+   "n": 22,
+   "title": "The Corrupted Archive",
+   "file": "chapter_22.json"
+  },
+  {
+   "n": 23,
+   "title": "Keys of the Wardens",
+   "file": "chapter_23.json"
+  },
+  {
+   "n": 24,
+   "title": "The Fire Key",
+   "file": "chapter_24.json"
+  },
+  {
+   "n": 25,
+   "title": "John's Silence",
+   "file": "chapter_25.json"
+  },
+  {
+   "n": 26,
+   "title": "The Chained Star",
+   "file": "chapter_26.json"
+  },
+  {
+   "n": 27,
+   "title": "Father",
+   "file": "chapter_27.json"
+  },
+  {
+   "n": 28,
+   "title": "Escape from Vinculum",
+   "file": "chapter_28.json"
+  },
+  {
+   "n": 29,
+   "title": "Home",
+   "file": "chapter_29.json"
+  },
+  {
+   "n": 30,
+   "title": "The Hero Without Powers",
+   "file": "chapter_30.json"
+  },
+  {
+   "n": 31,
+   "title": "A New Council",
+   "file": "chapter_31.json"
+  },
+  {
+   "n": 32,
+   "title": "Light for the Powerless",
+   "file": "chapter_32.json"
+  },
+  {
+   "n": 33,
+   "title": "Lena",
+   "file": "chapter_33.json"
+  },
+  {
+   "n": 34,
+   "title": "The Barrier Project",
+   "file": "chapter_34.json"
+  },
+  {
+   "n": 35,
+   "title": "Lord Kaizer's Trial",
+   "file": "chapter_35.json"
+  },
+  {
+   "n": 36,
+   "title": "Top 10 Heroes",
+   "file": "chapter_36.json"
+  },
+  {
+   "n": 37,
+   "title": "Signals from the Void",
+   "file": "chapter_37.json"
+  },
+  {
+   "n": 38,
+   "title": "Starlight Date",
+   "file": "chapter_38.json"
+  },
+  {
+   "n": 39,
+   "title": "The Hollow Concord",
+   "file": "chapter_39.json"
+  },
+  {
+   "n": 40,
+   "title": "Elysium's Plea",
+   "file": "chapter_40.json"
+  },
+  {
+   "n": 41,
+   "title": "The Plague Doctor",
+   "file": "chapter_41.json"
+  },
+  {
+   "n": 42,
+   "title": "Cyber Ronin",
+   "file": "chapter_42.json"
+  },
+  {
+   "n": 43,
+   "title": "Captain Void's Fleet",
+   "file": "chapter_43.json"
+  },
+  {
+   "n": 44,
+   "title": "The Royalis Gambit",
+   "file": "chapter_44.json"
+  },
+  {
+   "n": 45,
+   "title": "The Archivist",
+   "file": "chapter_45.json"
+  },
+  {
+   "n": 46,
+   "title": "Bonds",
+   "file": "chapter_46.json"
+  },
+  {
+   "n": 47,
+   "title": "Demon Lord Ragnar",
+   "file": "chapter_47.json"
+  },
+  {
+   "n": 48,
+   "title": "The Barrier Holds",
+   "file": "chapter_48.json"
+  },
+  {
+   "n": 49,
+   "title": "The Open Vault",
+   "file": "chapter_49.json"
+  },
+  {
+   "n": 50,
+   "title": "John's Reason",
+   "file": "chapter_50.json"
+  },
+  {
+   "n": 51,
+   "title": "Fractured Crew",
+   "file": "chapter_51.json"
+  },
+  {
+   "n": 52,
+   "title": "Mirror of a Friend",
+   "file": "chapter_52.json"
+  },
+  {
+   "n": 53,
+   "title": "The Harvest of Aetheria",
+   "file": "chapter_53.json"
+  },
+  {
+   "n": 54,
+   "title": "Lena's Courage",
+   "file": "chapter_54.json"
+  },
+  {
+   "n": 55,
+   "title": "John Returns",
+   "file": "chapter_55.json"
+  },
+  {
+   "n": 56,
+   "title": "The Masque's Face",
+   "file": "chapter_56.json"
+  },
+  {
+   "n": 57,
+   "title": "Brothers Again",
+   "file": "chapter_57.json"
+  },
+  {
+   "n": 58,
+   "title": "The Concord's True Masters",
+   "file": "chapter_58.json"
+  },
+  {
+   "n": 59,
+   "title": "Shadows Answer",
+   "file": "chapter_59.json"
+  },
+  {
+   "n": 60,
+   "title": "Goddess Eclipse",
+   "file": "chapter_60.json"
+  },
+  {
+   "n": 61,
+   "title": "Overlord Nexus",
+   "file": "chapter_61.json"
+  },
+  {
+   "n": 62,
+   "title": "The Genesis Forge",
+   "file": "chapter_62.json"
+  },
+  {
+   "n": 63,
+   "title": "Warlords",
+   "file": "chapter_63.json"
+  },
+  {
+   "n": 64,
+   "title": "The Null Vanguard",
+   "file": "chapter_64.json"
+  },
+  {
+   "n": 65,
+   "title": "Zero Stirs",
+   "file": "chapter_65.json"
+  },
+  {
+   "n": 66,
+   "title": "Rival from the Stars",
+   "file": "chapter_66.json"
+  },
+  {
+   "n": 67,
+   "title": "Assassin's Mercy",
+   "file": "chapter_67.json"
+  },
+  {
+   "n": 68,
+   "title": "The Fall of Darkholm",
+   "file": "chapter_68.json"
+  },
+  {
+   "n": 69,
+   "title": "Victory at a Price",
+   "file": "chapter_69.json"
+  },
+  {
+   "n": 70,
+   "title": "A Quiet Morning",
+   "file": "chapter_70.json"
+  },
+  {
+   "n": 71,
+   "title": "The Proposal",
+   "file": "chapter_71.json"
+  },
+  {
+   "n": 72,
+   "title": "Wedding on Nexa",
+   "file": "chapter_72.json"
+  },
+  {
+   "n": 73,
+   "title": "A New Light",
+   "file": "chapter_73.json"
+  },
+  {
+   "n": 74,
+   "title": "Aria",
+   "file": "chapter_74.json"
+  },
+  {
+   "n": 75,
+   "title": "The Hunted Child",
+   "file": "chapter_75.json"
+  },
+  {
+   "n": 76,
+   "title": "Bruce's Oath",
+   "file": "chapter_76.json"
+  },
+  {
+   "n": 77,
+   "title": "Six Years",
+   "file": "chapter_77.json"
+  },
+  {
+   "n": 78,
+   "title": "Aria's First Echo",
+   "file": "chapter_78.json"
+  },
+  {
+   "n": 79,
+   "title": "The First Light's Message",
+   "file": "chapter_79.json"
+  },
+  {
+   "n": 80,
+   "title": "The Creator of Systems",
+   "file": "chapter_80.json"
+  },
+  {
+   "n": 81,
+   "title": "The Sovereign's Truth",
+   "file": "chapter_81.json"
+  },
+  {
+   "n": 82,
+   "title": "Zero's Redemption",
+   "file": "chapter_82.json"
+  },
+  {
+   "n": 83,
+   "title": "The Gathering",
+   "file": "chapter_83.json"
+  },
+  {
+   "n": 84,
+   "title": "Siege of Origin",
+   "file": "chapter_84.json"
+  },
+  {
+   "n": 85,
+   "title": "John's Ultimate Copy",
+   "file": "chapter_85.json"
+  },
+  {
+   "n": 86,
+   "title": "Father and Son",
+   "file": "chapter_86.json"
+  },
+  {
+   "n": 87,
+   "title": "Peter vs the Null Sovereign",
+   "file": "chapter_87.json"
+  },
+  {
+   "n": 88,
+   "title": "The Last Choice",
+   "file": "chapter_88.json"
+  },
+  {
+   "n": 89,
+   "title": "Morning After the Universe",
+   "file": "chapter_89.json"
+  },
+  {
+   "n": 90,
+   "title": "Rebuilding the Stars",
+   "file": "chapter_90.json"
+  },
+  {
+   "n": 91,
+   "title": "The Hero's Academy",
+   "file": "chapter_91.json"
+  },
+  {
+   "n": 92,
+   "title": "Astra's Trial",
+   "file": "chapter_92.json"
+  },
+  {
+   "n": 93,
+   "title": "Solaris Memorial",
+   "file": "chapter_93.json"
+  },
+  {
+   "n": 94,
+   "title": "Kyra's Request",
+   "file": "chapter_94.json"
+  },
+  {
+   "n": 95,
+   "title": "Bruce Becomes No. 1",
+   "file": "chapter_95.json"
+  },
+  {
+   "n": 96,
+   "title": "John and Mei",
+   "file": "chapter_96.json"
+  },
+  {
+   "n": 97,
+   "title": "Grandparents' Day",
+   "file": "chapter_97.json"
+  },
+  {
+   "n": 98,
+   "title": "Lumen's Gift",
+   "file": "chapter_98.json"
+  },
+  {
+   "n": 99,
+   "title": "The Hundred-and-First World",
+   "file": "chapter_99.json"
+  },
+  {
+   "n": 100,
+   "title": "Transcendent",
+   "file": "chapter_100.json"
   }
  ]
 }

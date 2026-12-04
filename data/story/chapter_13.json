@@ -1,0 +1,98 @@
+{
+ "scenes": [
+  {
+   "id": "c13",
+   "title": "Mother's Truth",
+   "bg": "home_living",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 13\nMother's Truth"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "bg",
+     "id": "home_living",
+     "tr": "fade"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "mother",
+     "e": "serious",
+     "t": "No more jungles, Peter. The truth."
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "…There was a cave. A System only I can see. Cards. Quests. I went to other planets. I trained for ten years."
+    },
+    {
+     "s": "mother",
+     "e": "surprised",
+     "t": "Other planets."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "A White Lantern ring chose me. I learned from heroes in other universes."
+    },
+    {
+     "s": "narrator",
+     "t": "For a long moment she says nothing. Then she laughs — a wet, shaky laugh."
+    },
+    {
+     "s": "mother",
+     "e": "happy",
+     "t": "Your father would have loved this. He always said you'd surprise us all."
+    },
+    {
+     "s": "mother",
+     "e": "serious",
+     "t": "Peter… there's something I never told you. The night your father fought Zero, I felt his heartbeat through my barrier. It didn't stop. It just… went far away."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "You think Dad is alive?"
+    },
+    {
+     "s": "mother",
+     "e": "sad",
+     "t": "I think I've been afraid to hope for seventeen years."
+    },
+    {
+     "cmd": "rel",
+     "npc": "mother",
+     "add": {
+      "trust": 15,
+      "friendship": 5
+     }
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "mother_knows"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c13"
+    }
+   ],
+   "next": "c14",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c12"
+   },
+   "hint": "Defeat the Enforcer Captain and win battles."
+  }
+ ]
+}

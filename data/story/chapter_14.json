@@ -1,0 +1,80 @@
+{
+ "scenes": [
+  {
+   "id": "c14",
+   "title": "A Crew of My Own",
+   "bg": "gg_powerful_students",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 14\nA Crew of My Own"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "So. Zero attacks, the crews hide, and you save everyone. Again."
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "Zero will come back with more. I can't protect a whole planet alone."
+    },
+    {
+     "s": "john",
+     "e": "serious",
+     "t": "Then don't. Start a crew. A real one. Not for power — for people."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "A crew… The Dawnbreakers."
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "I'm in. Obviously. Member number one."
+    },
+    {
+     "cmd": "crew_add",
+     "id": "john"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "crew_founded"
+     ],
+     "unset": []
+    },
+    {
+     "s": "system",
+     "t": "CREW SYSTEM UNLOCKED. Tap any character and choose ‘Ask to Join Crew’. Some will need trust, respect or a fight first."
+    },
+    {
+     "s": "mira",
+     "e": "normal",
+     "t": "If you're recruiting, I'm not saying yes. But I'm not saying no."
+    },
+    {
+     "s": "arin",
+     "e": "happy",
+     "t": "Dawnbreakers! Can I design the logo? Please? It'll glow!"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c14"
+    }
+   ],
+   "next": "c15",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c13"
+   },
+   "hint": "Talk to your mother and train."
+  }
+ ]
+}

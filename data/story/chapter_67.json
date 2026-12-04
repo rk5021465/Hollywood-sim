@@ -1,0 +1,87 @@
+{
+ "scenes": [
+  {
+   "id": "c67",
+   "title": "Assassin's Mercy",
+   "bg": "city_street_night",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 67\nAssassin's Mercy"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "violet",
+     "e": "normal",
+     "t": "My contract is your daughter-to-be. The Null wants the Light's bloodline ended."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "Daughter? I don't have—"
+    },
+    {
+     "s": "violet",
+     "e": "happy",
+     "t": "Not yet."
+    },
+    {
+     "cmd": "label",
+     "name": "retry16"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "violet_duel",
+     "win": "win16",
+     "lose": "lose16",
+     "replay": "win16"
+    },
+    {
+     "cmd": "label",
+     "name": "lose16"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry16"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win16"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win16"
+    },
+    {
+     "s": "narrator",
+     "t": "Violet escapes, laughing. Her words echo: not yet."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c67"
+    }
+   ],
+   "next": "c68",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

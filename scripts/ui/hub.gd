@@ -231,7 +231,7 @@ func _build_npcs(l: Dictionary) -> void:
 		pv.custom_minimum_size = Vector2(0, 150)
 		pv.set_char(npc_id, "normal")
 		card.add_child(pv)
-		var b := _act_btn(Data.char_name(npc_id), _talk.bind(npc_id))
+		var b := _act_btn(Data.char_name(npc_id), _npc_menu.bind(npc_id))
 		b.custom_minimum_size = Vector2(0, 60)
 		card.add_child(b)
 		row.add_child(card)
@@ -274,6 +274,88 @@ func _sleep() -> void:
 	tw.tween_callback(func(): Game.sleep())
 	tw.tween_property(r, "color:a", 0.0, Settings.anim(0.6))
 	tw.tween_callback(r.queue_free)
+
+
+func _npc_menu(npc_id: String) -> void:
+	## Tapping a character: exactly four options.
+	var m := UI.modal(self, Data.char_name(npc_id), 600)
+	var shade: ColorRect = m.shade
+	var pv := PortraitView.new()
+	pv.custom_minimum_size = Vector2(0, 260)
+	pv.set_char(npc_id, "normal")
+	m.body.add_child(pv)
+	m.body.add_child(UI.label(str(Data.character(npc_id).get("role", "")), 19, Color("c5d0ee")))
+	var _t := func():
+		shade.queue_free()
+		_talk(npc_id)
+	m.body.add_child(UI.holo_btn("Talk", _t, UI.HOLO_BLUE, 70))
+	var _f := func():
+		shade.queue_free()
+		_fight(npc_id)
+	m.body.add_child(UI.holo_btn("Fight", _f, Color("ff6b81"), 70))
+	var _j := func():
+		_ask_join(npc_id, shade)
+	var jb := UI.holo_btn("In your crew ✓" if Game.in_crew(npc_id) else "Ask to Join Crew", _j, UI.HOLO_GOLD, 70)
+	jb.disabled = Game.in_crew(npc_id)
+	m.body.add_child(jb)
+	var _s := func():
+		shade.queue_free()
+		_view_stats(npc_id)
+	m.body.add_child(UI.holo_btn("View Stats", _s, UI.HOLO_PURPLE, 70))
+
+
+func _fight(npc_id: String) -> void:
+	var c := Data.character(npc_id)
+	if npc_id in ["mother", "father", "aria", "lena", "nurse", "class_teacher", "professor"] and not (npc_id == "father" and Game.has_flag("father_power_restored")):
+		if npc_id != "lena" or str(Game.s.era) != "adult":
+			main.push("story", {"lines": [{"s": npc_id, "e": "happy", "t": "Fight? With me? Let's keep it to training, {player}."}], "bg": str(loc().get("bg", "")), "inline": true})
+			return
+	if not Game.use_energy(15):
+		Game.notify("Too tired to fight. Rest first.", "warn")
+		return
+	var prof := Game.char_combat(npc_id)
+	prof["exp"] = int(prof.get("exp", 30))
+	var _done := func(won: bool):
+		Game.rel_add(npc_id, "respect", 6 if won else 2)
+		Game.rel_add(npc_id, "rivalry", 2)
+		if won:
+			Events.fire("win:spar_" + npc_id)
+	main.push("combat", {"enemy": "spar_" + npc_id, "enemy_data": prof, "story": false, "on_done": _done})
+
+
+func _ask_join(npc_id: String, shade: Control) -> void:
+	var c := Data.character(npc_id)
+	if not Game.has_flag("crew_founded"):
+		Game.notify("You haven't founded a crew yet (story).", "warn")
+		return
+	var rc: Dictionary = c.get("recruit", {})
+	shade.queue_free()
+	if rc.is_empty():
+		main.push("story", {"lines": [{"s": npc_id, "e": "normal", "t": "Me? Join a crew? Thanks, but that's not my life."}], "bg": str(loc().get("bg", "")), "inline": true})
+		return
+	if Game.check_cond(rc.get("if", {})):
+		Game.add_crew(npc_id)
+		main.push("story", {"lines": [{"s": npc_id, "e": "happy", "t": "Alright, {player}. I'm in. Let's do this."}], "bg": str(loc().get("bg", "")), "inline": true})
+	else:
+		main.push("story", {"lines": [{"s": npc_id, "e": "normal", "t": str(rc.get("refuse", "Not yet."))}], "bg": str(loc().get("bg", "")), "inline": true})
+
+
+func _view_stats(npc_id: String) -> void:
+	var c := Data.character(npc_id)
+	var m := UI.modal(self, Data.char_name(npc_id) + " — Stats", 640)
+	m.body.add_child(UI.label("%s\n%s" % [c.get("role", ""), c.get("bio", "")], 19, Color("dfe6ff")))
+	m.body.add_child(UI.label("Level %d  •  Powers: %s" % [Game.char_level(npc_id), ", ".join(c.get("powers", ["Unknown"]))], 19, UI.HOLO_GOLD))
+	var st: Dictionary = c.get("stats", {})
+	for k in st.keys():
+		var row := UI.hbox(8)
+		row.add_child(UI.label(str(Game.STAT_NAMES.get(k, k)), 18, Color("cdd8f5"), false))
+		row.add_child(UI.bar(int(st[k]), max(100, int(st[k])), UI.HOLO_BLUE, 10))
+		m.body.add_child(row)
+	var rel := ""
+	for k in Game.REL_KEYS:
+		rel += "%s %d   " % [str(k).capitalize(), Game.rel_get(npc_id, k)]
+	m.body.add_child(UI.label(rel, 17, Color("ffb3d9")))
+	m.body.add_child(UI.label("Crew: " + ("Dawnbreakers (yours)" if Game.in_crew(npc_id) else str(Data.crews.get(str(c.get("crew", "")), {}).get("name", "—"))), 17, Color("cdd8f5")))
 
 
 func _talk(npc_id: String) -> void:
@@ -357,6 +439,9 @@ func _do_activity(a: Dictionary) -> void:
 		"phone_app":
 			main.push("phone", {"app": str(a.app)})
 			return
+		"screen":
+			main.push(str(a.screen), a.get("args", {}))
+			return
 	# Instant activities
 	if en > 0 and not Game.use_energy(en):
 		Game.notify("Not enough energy. Rest, eat or sleep.", "warn")
@@ -386,6 +471,12 @@ func _do_activity(a: Dictionary) -> void:
 			Game.notify(str(a.get("result", "You helped someone. They thank you warmly.")), "info")
 		"explore":
 			_explore(a)
+		"gather":
+			var gi := str(a.get("item", "ore_iron"))
+			var gq := int(a.get("qty", 1)) + Game.get_stat("stamina") / 200
+			Game.add_item(gi, gq)
+			Game.notify("Gathered %d× %s" % [gq, Data.items.get(gi, {}).get("name", gi)], "info")
+			Events.fire("gather")
 		"event":
 			pass
 	if a.has("rel"):

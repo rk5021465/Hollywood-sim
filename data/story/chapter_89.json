@@ -1,0 +1,44 @@
+{
+ "scenes": [
+  {
+   "id": "c89",
+   "title": "Morning After the Universe",
+   "bg": "nexa_capital",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 89\nMorning After the Universe"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "Nexa wakes to a sky full of stars that were missing for a thousand years."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "We did it."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "We did. Now come home for breakfast."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c89"
+    }
+   ],
+   "next": "c90",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

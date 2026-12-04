@@ -237,14 +237,10 @@
     },
     {
      "cmd": "hide_all"
-    },
-    {
-     "cmd": "chapter",
-     "t": "TO BE CONTINUED\nThe Zero Arc — coming in the next update"
     }
    ],
-   "next": "",
-   "chain": false,
+   "next": "c12_portal",
+   "chain": true,
    "transition": "fade",
    "location_after": "school_gate"
   }

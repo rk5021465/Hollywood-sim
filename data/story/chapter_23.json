@@ -1,0 +1,110 @@
+{
+ "scenes": [
+  {
+   "id": "c23",
+   "title": "Keys of the Wardens",
+   "bg": "ancient_temple",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 23\nKeys of the Wardens"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "The cave from ten years ago. The statues stand where they always stood."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "They were never guarding a treasure. They were guarding a door."
+    },
+    {
+     "s": "narrator",
+     "t": "One statue turns its head — slowly, almost kindly."
+    },
+    {
+     "s": "narrator",
+     "e": "normal",
+     "t": "WARDEN: ‘The Light's heir returns. Prove the light is yours.’"
+    },
+    {
+     "cmd": "label",
+     "name": "retry7"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "stone_warden",
+     "win": "win7",
+     "lose": "lose7",
+     "replay": "win7"
+    },
+    {
+     "cmd": "label",
+     "name": "lose7"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry7"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win7"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win7"
+    },
+    {
+     "s": "narrator",
+     "t": "The statue kneels and opens its stone palm. A key of white crystal glows inside."
+    },
+    {
+     "cmd": "reward",
+     "r": {
+      "items": {
+       "warden_key": 1
+      }
+     }
+    },
+    {
+     "s": "system",
+     "t": "WARDEN KEY 1/3. The remaining keys lie on Emberfall and Crystalis. PLANETARY TRAVEL UNLOCKED (Tier 1)."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "planets_tier_1",
+      "can_teleport"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c23"
+    }
+   ],
+   "next": "c24",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c22"
+   },
+   "hint": "Go back to the jungle and search near the cave."
+  }
+ ]
+}

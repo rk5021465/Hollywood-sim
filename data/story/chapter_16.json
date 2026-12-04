@@ -1,0 +1,146 @@
+{
+ "scenes": [
+  {
+   "id": "c16",
+   "title": "The Four Crews United",
+   "bg": "hero_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 16\nThe Four Crews United"
+    },
+    {
+     "cmd": "music",
+     "id": "battle"
+    },
+    {
+     "s": "dante",
+     "e": "serious",
+     "t": "Iron Fang doesn't take orders from anyone."
+    },
+    {
+     "s": "sora",
+     "e": "normal",
+     "t": "Phantom Veil doesn't either. But the wind is shifting."
+    },
+    {
+     "s": "ken",
+     "e": "normal",
+     "t": "Storm Hounds go where the fight is."
+    },
+    {
+     "s": "kai",
+     "e": "angry",
+     "t": "And Frostfire goes where Bruce goes. Apparently that's with YOU now."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "I'm not asking you to follow me. I'm asking you to stand together — once — for everyone Zero ever crushed."
+    },
+    {
+     "s": "narrator",
+     "t": "One by one, the crew leaders of a decade ago step forward."
+    },
+    {
+     "s": "bruce",
+     "e": "happy",
+     "t": "Four crews. One fight."
+    },
+    {
+     "s": "narrator",
+     "t": "Zero's army arrives at Hero Headquarters that night."
+    },
+    {
+     "cmd": "label",
+     "name": "retry3"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "regime_enforcer",
+     "win": "win3",
+     "lose": "lose3",
+     "replay": "win3",
+     "allies": [
+      "bruce",
+      "john"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose3"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry3"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win3"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win3"
+    },
+    {
+     "s": "narrator",
+     "t": "The enforcers break. For the first time in seventeen years, Nexa's heroes win a battle against Zero."
+    },
+    {
+     "cmd": "news",
+     "key": "crews_united"
+    },
+    {
+     "cmd": "rel",
+     "npc": "dante",
+     "add": {
+      "respect": 15
+     }
+    },
+    {
+     "cmd": "rel",
+     "npc": "sora",
+     "add": {
+      "friendship": 10
+     }
+    },
+    {
+     "cmd": "rel",
+     "npc": "ken",
+     "add": {
+      "respect": 10
+     }
+    },
+    {
+     "cmd": "rel",
+     "npc": "kai",
+     "add": {
+      "respect": 10
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c16"
+    }
+   ],
+   "next": "c17",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c15"
+   },
+   "hint": "Talk to Bruce and keep training."
+  }
+ ]
+}

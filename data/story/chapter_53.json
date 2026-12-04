@@ -1,0 +1,66 @@
+{
+ "scenes": [
+  {
+   "id": "c53",
+   "title": "The Harvest of Aetheria",
+   "bg": "planet_img_aetheria",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 53\nThe Harvest of Aetheria"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "planets_tier_3"
+     ],
+     "unset": []
+    },
+    {
+     "s": "narrator",
+     "t": "Floating islands. Waterfalls into the clouds. And above them, a Concord harvester the size of a moon."
+    },
+    {
+     "s": "captain_solaris",
+     "e": "serious",
+     "t": "I'll hold the evacuation line. Get the children to the gates!"
+    },
+    {
+     "cmd": "shake"
+    },
+    {
+     "s": "narrator",
+     "t": "Half of Aetheria's islands go dark as the harvester feeds."
+    },
+    {
+     "s": "captain_solaris",
+     "e": "hurt",
+     "t": "Peter… tell your mother… I'm sorry I was afraid… for so long."
+    },
+    {
+     "s": "narrator",
+     "t": "Captain Solaris holds the line until the last ship escapes. He does not."
+    },
+    {
+     "cmd": "news",
+     "key": "solaris_falls"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c53"
+    }
+   ],
+   "next": "c54",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c52"
+   },
+   "hint": "Travel to Aetheria (World Map)."
+  }
+ ]
+}

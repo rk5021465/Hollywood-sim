@@ -1,0 +1,72 @@
+{
+ "scenes": [
+  {
+   "id": "c62",
+   "title": "The Genesis Forge",
+   "bg": "planet_img_ancientia",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 62\nThe Genesis Forge"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "mila",
+     "e": "happy",
+     "t": "The Genesis Forge. Lumen's workshop. It can restore a power without touching its prison."
+    },
+    {
+     "s": "father",
+     "e": "surprised",
+     "t": "My power… without freeing Zero?"
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Let's find out."
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "narrator",
+     "t": "Silver light pours into Richard Parker. His eyes flash with Ultra Instinct for the first time in seventeen years."
+    },
+    {
+     "s": "father",
+     "e": "happy",
+     "t": "Oh. Oh, I missed this."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "father_power_restored"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "card",
+     "id": "father_strike"
+    },
+    {
+     "cmd": "news",
+     "key": "father_power"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c62"
+    }
+   ],
+   "next": "c63",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c61"
+   },
+   "hint": "Defeat Overlord Nexus on Mechatron."
+  }
+ ]
+}

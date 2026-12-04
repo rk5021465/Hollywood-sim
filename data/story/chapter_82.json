@@ -1,0 +1,61 @@
+{
+ "scenes": [
+  {
+   "id": "c82",
+   "title": "Zero's Redemption",
+   "bg": "villain_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 82\nZero's Redemption"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "zero",
+     "e": "normal",
+     "t": "The gate to Origin is held by the Null's last lock. A gatekeeper can open it. From the inside."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "You'd be unwritten."
+    },
+    {
+     "s": "zero",
+     "e": "happy",
+     "t": "I took everything from your family, boy. Let me give one thing back."
+    },
+    {
+     "s": "narrator",
+     "t": "Zero walks into the lock. The gate to Origin opens. Zero does not return."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "zero_sacrifice",
+      "origin_found"
+     ],
+     "unset": []
+    },
+    {
+     "s": "system",
+     "t": "ORIGIN unlocked on the World Map."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c82"
+    }
+   ],
+   "next": "c83",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

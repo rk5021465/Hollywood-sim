@@ -1,0 +1,79 @@
+{
+ "scenes": [
+  {
+   "id": "c65",
+   "title": "Zero Stirs",
+   "bg": "villain_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 65\nZero Stirs"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "zero",
+     "e": "normal",
+     "t": "(from his prison) You need me, boy. I've fought the Null's soldiers. I know how they think."
+    },
+    {
+     "choice": [
+      {
+       "t": "\"Tell me what you know.\"",
+       "goto": "c65a",
+       "flags": [
+        "zero_trusted"
+       ]
+      },
+      {
+       "t": "\"I'll never trust you.\"",
+       "goto": "c65b",
+       "flags": [
+        "zero_refused"
+       ]
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "c65a"
+    },
+    {
+     "s": "zero",
+     "e": "happy",
+     "t": "Wise. They cannot unwrite what remembers itself."
+    },
+    {
+     "cmd": "goto",
+     "label": "c65e"
+    },
+    {
+     "cmd": "label",
+     "name": "c65b"
+    },
+    {
+     "s": "zero",
+     "e": "sad",
+     "t": "Then you'll learn the hard way."
+    },
+    {
+     "cmd": "label",
+     "name": "c65e"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c65"
+    }
+   ],
+   "next": "c66",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c64"
+   },
+   "hint": "Upgrade the barrier and facilities."
+  }
+ ]
+}

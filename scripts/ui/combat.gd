@@ -37,13 +37,25 @@ var log_label: RichTextLabel
 var actions: GridContainer
 var fx: Control
 var log_lines: Array = []
+var copied: Array = []        # skills copied this battle [{name, power, effect}]
+var weapon_cd := 0
+var copy_lv := 1
 
 
 func setup(args: Dictionary) -> void:
 	enemy_id = str(args.get("enemy", ""))
 	enemy = Data.enemies.get(enemy_id, {"name": "Unknown", "hp": 50, "atk": 8, "def": 2, "spd": 5, "agi": 5})
+	if args.has("enemy_data"):
+		enemy = args.enemy_data
 	story = bool(args.get("story", false))
-	allies = args.get("allies", [])
+	allies = (args.get("allies", []) as Array).duplicate()
+	if not story or allies.size() > 0:
+		for c in Game.s.get("crew_active", []):
+			if not (c in allies):
+				allies.append(c)
+	copy_lv = Cards.level("copy_ability")
+	for cs in Game.s.get("copied_skills", []):
+		copied.append(cs)
 	on_done = args.get("on_done", Callable())
 	p_max = Game.max_hp()
 	p_hp = max(1, Game.hp())
@@ -122,7 +134,12 @@ func _build() -> void:
 	en_bar = UI.bar(p_en, p_en_max, Color("3ddc97"), 14)
 	r.add_child(en_bar)
 	actions = UI.grid(2)
-	root.add_child(actions)
+	var asc := ScrollContainer.new()
+	asc.custom_minimum_size = Vector2(0, 270)
+	asc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	actions.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	asc.add_child(actions)
+	root.add_child(asc)
 
 
 func _p_atk() -> float:
@@ -159,8 +176,20 @@ func _refresh() -> void:
 		var b := _abtn(t, _skill.bind(id), Data.RARITY_COLORS.get(str(Data.card(id).get("rarity", "common")), Color.WHITE))
 		b.disabled = cd > 0 or p_en < en
 		actions.add_child(b)
-	if Game.s.formation.size() > 0 and Cards.owns("arise"):
-		var sb := _abtn("Summon Shadows" + (" (CD %d)" % shadow_cd if shadow_cd > 0 else ""), _shadows, UI.HOLO_PURPLE)
+	var wid := str(Game.s.equipment.get("weapon", ""))
+	if wid != "" and Data.items.get(wid, {}).has("weapon_skill"):
+		var ws: Dictionary = Data.items[wid].weapon_skill
+		var wen := int(ws.get("energy", 10))
+		var wb := _abtn("⚔ %s\nEN %d%s" % [ws.get("name", "Weapon Skill"), wen, ("  CD %d" % weapon_cd) if weapon_cd > 0 else ""], _weapon_skill, Data.RARITY_COLORS.get(str(Data.items[wid].get("rarity", "common")), Color.WHITE))
+		wb.disabled = weapon_cd > 0 or p_en < wen
+		actions.add_child(wb)
+	for i in copied.size():
+		var cs: Dictionary = copied[i]
+		var cb_ := _abtn("◇ %s (copied)\nEN 10" % cs.get("name", "?"), _use_copied.bind(i), Color("7fe7ff"))
+		cb_.disabled = p_en < 10
+		actions.add_child(cb_)
+	if Game.s.shadows.size() > 0 and Cards.owns("arise"):
+		var sb := _abtn("ARISE — choose shadows" + (" (CD %d)" % shadow_cd if shadow_cd > 0 else ""), _arise_picker, UI.HOLO_PURPLE)
 		sb.disabled = shadow_cd > 0
 		actions.add_child(sb)
 	var pots := 0
@@ -282,7 +311,10 @@ func _skill(id: String) -> void:
 			var d3 := _damage_enemy(_p_atk() * power, true)
 			_log("%s pierces defences for %d." % [sk_name, d3])
 		"summon":
-			_shadows()
+			_arise_picker()
+			return
+		"copy":
+			_copy_picker()
 			return
 		_:
 			var d4 := _damage_enemy(_p_atk() * power)
@@ -290,10 +322,130 @@ func _skill(id: String) -> void:
 	_end_player_turn()
 
 
-func _shadows() -> void:
-	var total := 0
+func _arise_picker() -> void:
+	## Shadow selection UI: pick which shadows rise for this attack.
+	if shadow_cd > 0:
+		_log("Your shadows are still recovering.")
+		return
+	var m := UI.modal(self, "ARISE — Select Shadows", 640)
+	var picked: Dictionary = {}
 	for sid in Game.s.formation:
-		total += Game.shadow_power(sid)
+		picked[sid] = true
+	var list := UI.vbox(6)
+	m.body.add_child(list)
+	for sid in Game.s.shadows.keys():
+		var d: Dictionary = Data.shadows.get(sid, {})
+		var cb := CheckBox.new()
+		cb.text = "%s  •  Lv.%d  •  Power %d" % [d.get("name", sid), int(Game.s.shadows[sid].get("level", 1)), Game.shadow_power(sid)]
+		cb.button_pressed = picked.has(sid)
+		cb.add_theme_font_size_override("font_size", Settings.font_size(20))
+		cb.custom_minimum_size = Vector2(0, 56)
+		var _tog := func(on: bool):
+			if on:
+				picked[sid] = true
+			else:
+				picked.erase(sid)
+		cb.toggled.connect(_tog)
+		list.add_child(cb)
+	var shade: ColorRect = m.shade
+	var go := func():
+		if picked.is_empty():
+			Game.notify("Select at least one shadow.", "warn")
+			return
+		shade.queue_free()
+		_shadows(picked.keys())
+	m.body.add_child(UI.holo_btn("ARISE!", go, UI.HOLO_PURPLE, 72))
+
+
+func _copy_picker() -> void:
+	## Mind-Drain / Copy: choose one of the enemy's abilities to copy.
+	var skills: Array = (enemy.get("skills", []) as Array).duplicate()
+	if skills.is_empty():
+		skills = [{"name": str(enemy.get("name", "Enemy")) + "'s Strike", "power": 1.4}]
+	var m := UI.modal(self, "COPY — choose an ability", 640)
+	m.body.add_child(UI.label("Copied abilities can be used for the rest of this battle." + ("\nCopy Lv.5+: the ability is learned permanently." if copy_lv >= 5 else "\nReach Copy Lv.5 to learn abilities permanently."), 19, Color("cdd8f5")))
+	var shade: ColorRect = m.shade
+	for sk in skills:
+		var skd: Dictionary = sk
+		var pick := func():
+			shade.queue_free()
+			var c := {"name": str(skd.get("name", "Ability")), "power": float(skd.get("power", 1.5)) + 0.2, "effect": str(skd.get("effect", "none"))}
+			var have := false
+			for x in copied:
+				if str(x.name) == c.name:
+					have = true
+			if not have:
+				copied.append(c)
+				if copy_lv >= 5:
+					var perm: Array = Game.s.copied_skills
+					var known := false
+					for x in perm:
+						if str(x.get("name", "")) == c.name:
+							known = true
+					if not known:
+						perm.append(c)
+						Game.notify("Learned permanently: %s" % c.name, "system")
+			_log("[color=#7fe7ff]You copied %s![/color]" % c.name)
+			_end_player_turn()
+		m.body.add_child(UI.holo_btn("%s  (power ×%.1f)" % [skd.get("name", "?"), float(skd.get("power", 1.5))], pick, Color("7fe7ff"), 66))
+
+
+func _use_copied(i: int) -> void:
+	if p_en < 10:
+		return
+	p_en -= 10
+	var c: Dictionary = copied[i]
+	var d := _damage_enemy(_p_atk() * float(c.get("power", 1.5)))
+	_log("You unleash the copied [b]%s[/b] for %d!" % [c.get("name", ""), d])
+	_end_player_turn()
+
+
+func _weapon_skill() -> void:
+	var wid := str(Game.s.equipment.get("weapon", ""))
+	var ws: Dictionary = Data.items.get(wid, {}).get("weapon_skill", {})
+	var en := int(ws.get("energy", 10))
+	if p_en < en:
+		return
+	p_en -= en
+	weapon_cd = int(ws.get("cooldown", 1)) + 1
+	var lvm := 1.0 + 0.1 * (Game.weapon_level(wid) - 1)
+	var power := float(ws.get("power", 1.5)) * lvm
+	var nm := str(ws.get("name", "Weapon Skill"))
+	match str(ws.get("effect", "none")):
+		"pierce":
+			_log("%s pierces for %d!" % [nm, _damage_enemy(_p_atk() * power, true)])
+		"multi":
+			var t := 0
+			for k in 3:
+				t += _damage_enemy(_p_atk() * power)
+			_log("%s hits three times for %d!" % [nm, t])
+		"stun":
+			var d := _damage_enemy(_p_atk() * power)
+			if d > 0 and randf() < float(ws.get("value", 0.3)) + 0.2:
+				enemy_stunned = true
+			_log("%s deals %d%s" % [nm, d, " and stuns!" if enemy_stunned else "."])
+		"drain":
+			var d2 := _damage_enemy(_p_atk() * power)
+			var h := int(d2 * float(ws.get("value", 0.3)))
+			p_hp = min(p_max, p_hp + h)
+			_log("%s deals %d and drains %d HP." % [nm, d2, h])
+		"reflect":
+			reflect = float(ws.get("value", 0.6))
+			_log("%s — the next hit will be reflected." % nm)
+		"summon":
+			_log("%s — shadows surge with your blade!" % nm)
+			_damage_enemy(_p_atk() * power, true)
+		_:
+			_log("%s deals %d!" % [nm, _damage_enemy(_p_atk() * power)])
+	_end_player_turn()
+
+
+func _shadows(ids: Array = []) -> void:
+	if ids.is_empty():
+		ids = Game.s.formation
+	var total := 0
+	for sid in ids:
+		total += Game.shadow_power(str(sid))
 	shadow_cd = 3
 	var d := _damage_enemy(total * 1.2, true)
 	_log("[color=#c9a8ff]Your shadows rise and strike for %d![/color]" % d)
@@ -327,7 +479,8 @@ func _flee() -> void:
 func _end_player_turn() -> void:
 	for ally in allies:
 		if e_hp > 0:
-			var ad := 6 + int(Game.rel_get(str(ally), "friendship") / 10)
+			var prof := Game.char_combat(str(ally))
+			var ad := int(6 + Game.rel_get(str(ally), "friendship") / 10 + int(prof.get("atk", 10)) * 0.5 * (1.0 + Game.facility_level("heroes_hq") * 0.1))
 			e_hp -= ad
 			_log("%s helps out for %d damage!" % [Data.char_name(str(ally)), ad])
 	if e_hp <= 0:
@@ -344,6 +497,7 @@ func _end_player_turn() -> void:
 	for k in cooldowns.keys():
 		cooldowns[k] = max(0, int(cooldowns[k]) - 1)
 	shadow_cd = max(0, shadow_cd - 1)
+	weapon_cd = max(0, weapon_cd - 1)
 	buff_turns = max(0, buff_turns - 1)
 	if p_hp <= 0:
 		_finish(false)
@@ -414,6 +568,11 @@ func _finish(won: bool, fled: bool = false) -> void:
 		if bool(Game.s.ring.get("unlocked", false)):
 			Game.s.ring.mastery = min(100, int(Game.s.ring.mastery) + 3)
 		m.body.add_child(UI.label("You defeated %s!\n+%d EXP  +%d Coins" % [enemy.get("name", ""), exp_r, coins], 22))
+		var drops: Dictionary = enemy.get("drop", {})
+		for di in drops.keys():
+			Game.add_item(str(di), int(drops[di]))
+			m.body.add_child(UI.label("Loot: %s ×%d" % [Data.items.get(di, {}).get("name", di), int(drops[di])], 20, Color("ffd36a")))
+		Game.record_planet_win(enemy)
 		Events.fire("win:" + enemy_id)
 		Events.fire("win_battle")
 		var sh := str(enemy.get("shadow", ""))

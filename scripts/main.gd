@@ -19,6 +19,8 @@ const SCREENS := {
 	"saves": "res://scripts/ui/save_screen.gd",
 	"map": "res://scripts/ui/map_screen.gd",
 	"credits": "res://scripts/ui/credits.gd",
+	"world_map": "res://scripts/ui/world_map.gd",
+	"rebuild": "res://scripts/ui/rebuild.gd",
 }
 
 var screen_layer: Control

@@ -1,0 +1,132 @@
+{
+ "scenes": [
+  {
+   "id": "c12_portal",
+   "title": "Shadows Over the Academy",
+   "bg": "cg_portal_opening",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 12\nShadows Over the Academy"
+    },
+    {
+     "cmd": "music",
+     "id": "battle"
+    },
+    {
+     "s": "narrator",
+     "t": "The cheers of the Grand Arena are still echoing when the sky over Nexa Academy tears open."
+    },
+    {
+     "cmd": "shake"
+    },
+    {
+     "cmd": "bg",
+     "id": "cg_portal_opening",
+     "tr": "white"
+    },
+    {
+     "s": "narrator",
+     "t": "A vortex of blue and red light spins above the towers. Paper and rain whirl through the air. Black-armoured soldiers drop from the portal."
+    },
+    {
+     "s": "professor",
+     "e": "surprised",
+     "t": "Students — inside! NOW!"
+    },
+    {
+     "s": "john",
+     "e": "angry",
+     "t": "Those are Zero's enforcers!"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "John, get the first-years to the shelters. I'll hold the courtyard."
+    },
+    {
+     "s": "bruce",
+     "e": "serious",
+     "t": "…I'm not letting the runaway take all the credit. I'll take the east side."
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "label",
+     "name": "retry1"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "zero_captain",
+     "win": "win1",
+     "lose": "lose1",
+     "replay": "win1"
+    },
+    {
+     "cmd": "label",
+     "name": "lose1"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry1"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win1"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win1"
+    },
+    {
+     "s": "narrator",
+     "t": "The captain crashes into the fountain. The other soldiers retreat into the portal, which snaps shut."
+    },
+    {
+     "s": "mother",
+     "e": "surprised",
+     "t": "Peter…?",
+     "p": "right"
+    },
+    {
+     "s": "narrator",
+     "t": "Elena Parker stands at the academy gate. She saw everything."
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "Mom. I can explain."
+    },
+    {
+     "s": "mother",
+     "e": "serious",
+     "t": "Yes. You can. Tonight."
+    },
+    {
+     "cmd": "news",
+     "key": "zero_attack_academy"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c12"
+    }
+   ],
+   "next": "c13",
+   "chain": false,
+   "transition": "white"
+  }
+ ]
+}

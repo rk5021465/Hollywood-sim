@@ -1,0 +1,56 @@
+{
+ "scenes": [
+  {
+   "id": "c31",
+   "title": "A New Council",
+   "bg": "hero_hq_interior",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 31\nA New Council"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "captain_solaris",
+     "e": "sad",
+     "t": "The council wants you to lead Nexa, Peter."
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "No. Nexa needs to lead itself. Powered and powerless, together."
+    },
+    {
+     "s": "marcus",
+     "e": "happy",
+     "t": "Then let's build it. I've got blueprints for days."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "rebuild_open"
+     ],
+     "unset": []
+    },
+    {
+     "s": "system",
+     "t": "NEXA RECONSTRUCTION UNLOCKED. Visit the Reconstruction Office (New Nexa district) to build facilities and restore powers."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c31"
+    }
+   ],
+   "next": "c32",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

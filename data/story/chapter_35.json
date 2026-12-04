@@ -1,0 +1,62 @@
+{
+ "scenes": [
+  {
+   "id": "c35",
+   "title": "Lord Kaizer's Trial",
+   "bg": "hero_hq_interior",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 35\nLord Kaizer's Trial"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "lord_kaizer",
+     "e": "angry",
+     "t": "Bruce. Tell them I protected this family."
+    },
+    {
+     "s": "bruce",
+     "e": "sad",
+     "t": "You sold children to Zero, Father. I'll tell them that."
+    },
+    {
+     "s": "narrator",
+     "t": "The courtroom is silent as Bruce testifies against his own father."
+    },
+    {
+     "s": "bruce",
+     "e": "sad",
+     "t": "…Parker. Is it supposed to feel this bad, doing the right thing?"
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "Sometimes. That's how you know it mattered."
+    },
+    {
+     "cmd": "rel",
+     "npc": "bruce",
+     "add": {
+      "trust": 15,
+      "friendship": 10
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c35"
+    }
+   ],
+   "next": "c36",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c34"
+   },
+   "hint": "Build the Nexa Barrier at the Reconstruction Office (needs crystal shards & star ore from planets)."
+  }
+ ]
+}

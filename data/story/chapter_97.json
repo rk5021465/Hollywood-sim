@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c97",
+   "title": "Grandparents' Day",
+   "bg": "cg_family_dinner",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 97\nGrandparents' Day"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "Richard teaches Aria to punch. Elena teaches her to block. Lena teaches her when not to fight at all."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c97"
+    }
+   ],
+   "next": "c98",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c96"
+   },
+   "hint": "Visit John"
+  }
+ ]
+}

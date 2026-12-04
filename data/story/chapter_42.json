@@ -1,0 +1,54 @@
+{
+ "scenes": [
+  {
+   "id": "c42",
+   "title": "Cyber Ronin",
+   "bg": "planet_img_mechatron",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 42\nCyber Ronin"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "ronin",
+     "e": "serious",
+     "t": "Stand down, organic. I fight the Concord too."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "A machine samurai?"
+    },
+    {
+     "s": "ronin",
+     "e": "normal",
+     "t": "Mechatron's machines were built to serve. Overlord Nexus wants us to serve the Concord. I prefer to choose."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Then choose us."
+    },
+    {
+     "cmd": "crew_add",
+     "id": "ronin"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c42"
+    }
+   ],
+   "next": "c43",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c41"
+   },
+   "hint": "Defeat Vane on Xenora and gather resources."
+  }
+ ]
+}

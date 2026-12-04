@@ -1,0 +1,94 @@
+{
+ "scenes": [
+  {
+   "id": "c75",
+   "title": "The Hunted Child",
+   "bg": "nexa_capital",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 75\nThe Hunted Child"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "shake"
+    },
+    {
+     "s": "null_reaper",
+     "e": "normal",
+     "t": "The child rewrites what is written. The Sovereign cannot allow it."
+    },
+    {
+     "s": "mother",
+     "e": "angry",
+     "t": "Over my barrier."
+    },
+    {
+     "s": "father",
+     "e": "angry",
+     "t": "And my fist."
+    },
+    {
+     "cmd": "label",
+     "name": "retry18"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "null_vanguard",
+     "win": "win18",
+     "lose": "lose18",
+     "replay": "win18",
+     "allies": [
+      "father",
+      "mother"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose18"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry18"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win18"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win18"
+    },
+    {
+     "s": "narrator",
+     "t": "Richard and Elena Parker fight side by side for the first time in seventeen years. The Vanguard never stood a chance."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c75"
+    }
+   ],
+   "next": "c76",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c74"
+   },
+   "hint": "Talk to your parents."
+  }
+ ]
+}

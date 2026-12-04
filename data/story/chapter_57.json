@@ -1,0 +1,50 @@
+{
+ "scenes": [
+  {
+   "id": "c57",
+   "title": "Brothers Again",
+   "bg": "school_arena",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 57\nBrothers Again"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "My Copy changed. I don't just copy now — I resonate. Whatever you can do, I can amplify."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "Dawnbreakers back together."
+    },
+    {
+     "s": "bruce",
+     "e": "normal",
+     "t": "…Welcome back, Reyes. Don't do that again."
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "No promises. Kidding! Kidding."
+    },
+    {
+     "cmd": "card",
+     "id": "storm_fist"
+    }
+   ],
+   "next": "c58",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c56"
+   },
+   "hint": "Talk to John and win battles."
+  }
+ ]
+}

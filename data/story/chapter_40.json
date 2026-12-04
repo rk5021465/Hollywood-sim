@@ -1,0 +1,53 @@
+{
+ "scenes": [
+  {
+   "id": "c40",
+   "title": "Elysium's Plea",
+   "bg": "planet_img_elysium",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 40\nElysium's Plea"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "Elysium — a world of white towers and golden light, ruled by Empress Seraphina."
+    },
+    {
+     "s": "seraphina",
+     "e": "serious",
+     "t": "The Concord promised me eternal power. All I had to do was hand them my people's quirks."
+    },
+    {
+     "s": "peter",
+     "e": "angry",
+     "t": "And you said yes?"
+    },
+    {
+     "s": "seraphina",
+     "e": "sad",
+     "t": "I said yes… to save my own."
+    },
+    {
+     "s": "narrator",
+     "t": "If you haven't yet, defeat Seraphina on Elysium. Her people deserve their light back."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c40"
+    }
+   ],
+   "next": "c41",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c39"
+   },
+   "hint": "Defeat three more planet bosses on the World Map."
+  }
+ ]
+}

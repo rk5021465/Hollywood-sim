@@ -1,0 +1,90 @@
+{
+ "scenes": [
+  {
+   "id": "c46",
+   "title": "Bonds",
+   "bg": "school_arena",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 46\nBonds"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "john",
+     "e": "normal",
+     "t": "Teach me, Peter. Like you used to show me fighting stances behind the gym."
+    },
+    {
+     "choice": [
+      {
+       "t": "\"Let's train right now.\"",
+       "goto": "c46a",
+       "rel": {
+        "john": {
+         "trust": 10,
+         "friendship": 5
+        }
+       },
+       "flags": [
+        "john_trained"
+       ]
+      },
+      {
+       "t": "\"I've got a planet to save. Later?\"",
+       "goto": "c46b",
+       "rel": {
+        "john": {
+         "trust": -10
+        }
+       },
+       "flags": [
+        "john_neglected"
+       ]
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "c46a"
+    },
+    {
+     "s": "john",
+     "e": "happy",
+     "t": "Yes! Okay! Hit me — no, wait, not that hard!"
+    },
+    {
+     "cmd": "goto",
+     "label": "c46e"
+    },
+    {
+     "cmd": "label",
+     "name": "c46b"
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "…Sure. Later."
+    },
+    {
+     "cmd": "label",
+     "name": "c46e"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c46"
+    }
+   ],
+   "next": "c47",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c45"
+   },
+   "hint": "Visit Ancientia and explore."
+  }
+ ]
+}

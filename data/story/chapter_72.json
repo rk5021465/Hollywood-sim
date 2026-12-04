@@ -1,0 +1,70 @@
+{
+ "scenes": [
+  {
+   "id": "c72",
+   "title": "Wedding on Nexa",
+   "bg": "mansion_garden",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 72\nWedding on Nexa"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "Everyone comes. Bruce as best man, glaring at anyone who cries — then crying himself. John giving a speech that goes on too long."
+    },
+    {
+     "s": "narrator",
+     "t": "Lantern Kyra arrives from Oa with Guardian Oren. Ronin stands guard in a bow tie."
+    },
+    {
+     "s": "father",
+     "e": "happy",
+     "t": "Elena, they're perfect."
+    },
+    {
+     "s": "mother",
+     "e": "happy",
+     "t": "We're perfect too, Richard. Look at what we made."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "married"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "set_house",
+     "id": "mansion"
+    },
+    {
+     "cmd": "reward",
+     "r": {
+      "exp": 100000,
+      "coins": 500000
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c72"
+    }
+   ],
+   "next": "c73",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

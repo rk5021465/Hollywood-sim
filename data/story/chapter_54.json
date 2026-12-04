@@ -1,0 +1,66 @@
+{
+ "scenes": [
+  {
+   "id": "c54",
+   "title": "Lena's Courage",
+   "bg": "hospital_lobby",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 54\nLena's Courage"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "John's sister — Mei — her fever broke this morning. Her power is stable."
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "You did it."
+    },
+    {
+     "s": "lena",
+     "e": "normal",
+     "t": "We did it. You kept me hoping."
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "Lena, I…"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "I know. Me too. Now go tell John his sister is safe."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "mei_cured"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "rel",
+     "npc": "lena",
+     "add": {
+      "friendship": 10,
+      "trust": 10
+     }
+    }
+   ],
+   "next": "c55",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c53"
+   },
+   "hint": "Defeat planet bosses and restore citizens."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "scenes": [
+  {
+   "id": "c52",
+   "title": "Mirror of a Friend",
+   "bg": "mirror_realm",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 52\nMirror of a Friend"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "john",
+     "e": "angry",
+     "t": "I copied you, Peter. All of you. Ultra Instinct, ARISE, the Light. How does it feel to fight yourself?"
+    },
+    {
+     "cmd": "label",
+     "name": "retry12"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "john_mirror",
+     "win": "win12",
+     "lose": "lose12",
+     "replay": "win12"
+    },
+    {
+     "cmd": "label",
+     "name": "lose12"
+    },
+    {
+     "cmd": "label",
+     "name": "win12"
+    },
+    {
+     "s": "narrator",
+     "t": "You can't hit him. Not really. Every punch you pull short."
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "Why won't you fight back?!"
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "Because you're my brother, idiot."
+    },
+    {
+     "s": "narrator",
+     "t": "John hesitates — and the Masque's voice drags him away through a mirror."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c52"
+    }
+   ],
+   "next": "c53",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c51"
+   },
+   "hint": "Travel to the Mirror Realm in the multiverse."
+  }
+ ]
+}

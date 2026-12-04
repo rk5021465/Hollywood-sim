@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c98",
+   "title": "Lumen's Gift",
+   "bg": "ancient_temple",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 98\nLumen's Gift"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "Lumen leaves Peter the keys to the Wardengates: a hundred worlds and more beyond."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c98"
+    }
+   ],
+   "next": "c99",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c97"
+   },
+   "hint": "Family time"
+  }
+ ]
+}

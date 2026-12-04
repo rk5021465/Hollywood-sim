@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c90",
+   "title": "Rebuilding the Stars",
+   "bg": "planet_img_aetheria",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 90\nRebuilding the Stars"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "Aetheria's islands relight one by one as Aria's echo spreads."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c90"
+    }
+   ],
+   "next": "c91",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c89"
+   },
+   "hint": "Talk to 4 people"
+  }
+ ]
+}

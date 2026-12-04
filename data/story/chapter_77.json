@@ -1,0 +1,60 @@
+{
+ "scenes": [
+  {
+   "id": "c77",
+   "title": "Six Years",
+   "bg": "mansion_garden",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 77\nSix Years"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "timeskip",
+     "t": "SIX YEARS LATER",
+     "years": 6
+    },
+    {
+     "s": "aria",
+     "e": "happy",
+     "t": "Daddy! Watch! Watch!"
+    },
+    {
+     "s": "narrator",
+     "t": "Six-year-old Aria touches a wilted flower. It doesn't just bloom — it changes colour, then sings."
+    },
+    {
+     "s": "lena",
+     "e": "surprised",
+     "t": "She's rewriting it."
+    },
+    {
+     "cmd": "unlock",
+     "what": "aria"
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "aria_six"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c77"
+    }
+   ],
+   "next": "c78",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

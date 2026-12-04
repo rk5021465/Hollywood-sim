@@ -1,0 +1,47 @@
+{
+ "scenes": [
+  {
+   "id": "c86",
+   "title": "Father and Son",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 86\nFather and Son"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "father",
+     "e": "serious",
+     "t": "Together, Peter. Like I always dreamed."
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "On three."
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "narrator",
+     "t": "Ultra Instinct and the White Light move as one. The Null's fortress shatters."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c86"
+    }
+   ],
+   "next": "c87",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "min_day": 0
+   },
+   "hint": "Keep exploring."
+  }
+ ]
+}

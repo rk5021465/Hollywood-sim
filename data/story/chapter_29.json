@@ -1,0 +1,78 @@
+{
+ "scenes": [
+  {
+   "id": "c29",
+   "title": "Home",
+   "bg": "cg_family_dinner",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 29\nHome"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "The government apartment is too small for three people. Nobody minds."
+    },
+    {
+     "s": "father",
+     "e": "happy",
+     "t": "Elena, you still burn the rice."
+    },
+    {
+     "s": "mother",
+     "e": "happy",
+     "t": "You've been frozen in time for seventeen years and THAT'S your first complaint?"
+    },
+    {
+     "s": "peter",
+     "e": "happy",
+     "t": "It's not burnt. It's… crispy."
+    },
+    {
+     "s": "narrator",
+     "t": "They laugh until they cry, and then they just cry, and then they laugh again."
+    },
+    {
+     "s": "father",
+     "e": "serious",
+     "t": "Peter. Your mother told me everything. I'm proud of you. And I want to learn who you are."
+    },
+    {
+     "cmd": "rel",
+     "npc": "father",
+     "add": {
+      "friendship": 30,
+      "trust": 20,
+      "familiarity": 20
+     }
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "family_reunited"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c29"
+    }
+   ],
+   "next": "c30",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c28"
+   },
+   "hint": "Teleport home."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "scenes": [
+  {
+   "id": "c56",
+   "title": "The Masque's Face",
+   "bg": "planet_img_aetheria",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 56\nThe Masque's Face"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "astra",
+     "e": "sad",
+     "t": "You want to see my face? Fine."
+    },
+    {
+     "s": "narrator",
+     "t": "The mask falls. Underneath is a young woman with tired eyes."
+    },
+    {
+     "s": "astra",
+     "e": "sad",
+     "t": "My name was Astra. I was the No. 1 hero of a world called Lumora. The Concord harvested it while I watched."
+    },
+    {
+     "s": "astra",
+     "e": "angry",
+     "t": "I wanted someone else to feel what I felt. Is that so wrong?"
+    },
+    {
+     "s": "peter",
+     "e": "sad",
+     "t": "It's human. It's still wrong."
+    },
+    {
+     "cmd": "label",
+     "name": "retry13"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "astra",
+     "win": "win13",
+     "lose": "lose13",
+     "replay": "win13"
+    },
+    {
+     "cmd": "label",
+     "name": "lose13"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry13"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win13"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win13"
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "Come back with us. Help us stop them from doing it again."
+    },
+    {
+     "s": "astra",
+     "e": "sad",
+     "t": "…I'll stand trial on Nexa. Then we'll see."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "astra_redeemed"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c56"
+    }
+   ],
+   "next": "c57",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c55",
+    "planets_cleared_gt": 4
+   },
+   "hint": "Defeat at least 5 planet bosses."
+  }
+ ]
+}

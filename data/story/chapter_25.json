@@ -1,0 +1,66 @@
+{
+ "scenes": [
+  {
+   "id": "c25",
+   "title": "John's Silence",
+   "bg": "city_street_night",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 25\nJohn's Silence"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "Night. John walks alone through Downtown."
+    },
+    {
+     "s": "masque",
+     "e": "happy",
+     "t": "You've copied a hundred powers, John Reyes. And you've kept none of them."
+    },
+    {
+     "s": "john",
+     "e": "surprised",
+     "t": "Who are you?"
+    },
+    {
+     "s": "masque",
+     "e": "normal",
+     "t": "A friend. Your little sister's power is burning her alive, isn't it? The doctors can't help her. I can."
+    },
+    {
+     "s": "john",
+     "e": "sad",
+     "t": "…What do you want?"
+    },
+    {
+     "s": "masque",
+     "e": "happy",
+     "t": "Nothing. Yet."
+    },
+    {
+     "s": "narrator",
+     "t": "The masked figure vanishes. John stands in the rain for a long time."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "masque_met"
+     ],
+     "unset": []
+    }
+   ],
+   "next": "c26",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c24"
+   },
+   "hint": "Train and hang out with a friend."
+  }
+ ]
+}

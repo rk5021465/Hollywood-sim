@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c99",
+   "title": "The Hundred-and-First World",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 99\nThe Hundred-and-First World"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "A new signal: a world beyond the hundred, beyond the multiverse map. Uncharted."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c99"
+    }
+   ],
+   "next": "c100",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c98"
+   },
+   "hint": "Defeat 2 planet bosses"
+  }
+ ]
+}

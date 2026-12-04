@@ -151,6 +151,94 @@
    "headline": "Astronomers Detect White Light Over Distant Sector",
    "body": "A flare of unknown energy lit up a far star system.",
    "social": []
+  },
+  "zero_attack_academy": {
+   "headline": "Zero's Forces Attack Nexa Academy — Repelled by Peter Parker",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "Zero's Forces Attack Nexa Academy — Repelled by Peter Parker",
+     "likes": 50000
+    }
+   ]
+  },
+  "crews_united": {
+   "headline": "Former Crew Leaders Unite Against Zero",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "Former Crew Leaders Unite Against Zero",
+     "likes": 50000
+    }
+   ]
+  },
+  "zero_falls": {
+   "headline": "ZERO DEFEATED — NEXA IS FREE",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "ZERO DEFEATED — NEXA IS FREE",
+     "likes": 50000
+    }
+   ]
+  },
+  "father_returns": {
+   "headline": "Richard Parker Alive! Former No. 1 Hero Returns",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "Richard Parker Alive! Former No. 1 Hero Returns",
+     "likes": 50000
+    }
+   ]
+  },
+  "barrier_holds": {
+   "headline": "Nexa Barrier Stops Alien Siege Probe",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "Nexa Barrier Stops Alien Siege Probe",
+     "likes": 50000
+    }
+   ]
+  },
+  "solaris_falls": {
+   "headline": "Captain Solaris Dies a Hero on Aetheria",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "Captain Solaris Dies a Hero on Aetheria",
+     "likes": 50000
+    }
+   ]
+  },
+  "father_power": {
+   "headline": "Richard Parker's Power Restored",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "Richard Parker's Power Restored",
+     "likes": 50000
+    }
+   ]
+  },
+  "engaged": {
+   "headline": "Peter Parker Engaged to Hero-Medic Lena Hoshino",
+   "body": "",
+   "social": [
+    {
+     "author": "nexa_daily",
+     "t": "Peter Parker Engaged to Hero-Medic Lena Hoshino",
+     "likes": 50000
+    }
+   ]
   }
  },
  "daily": [

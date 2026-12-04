@@ -1,0 +1,96 @@
+{
+ "scenes": [
+  {
+   "id": "c48",
+   "title": "The Barrier Holds",
+   "bg": "nexa_capital",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 48\nThe Barrier Holds"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "cmd": "shake"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "narrator",
+     "t": "A Concord siege probe the size of a mountain descends on the capital."
+    },
+    {
+     "s": "haro",
+     "e": "serious",
+     "t": "Barrier at full power! Hold!"
+    },
+    {
+     "cmd": "label",
+     "name": "retry11"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "concord_probe",
+     "win": "win11",
+     "lose": "lose11",
+     "replay": "win11",
+     "allies": [
+      "bruce",
+      "mother"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose11"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry11"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win11"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win11"
+    },
+    {
+     "s": "narrator",
+     "t": "The barrier flickers — and holds. The probe shatters against it."
+    },
+    {
+     "cmd": "news",
+     "key": "barrier_holds"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c48"
+    }
+   ],
+   "next": "c49",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c47"
+   },
+   "hint": "Defeat Ragnar on Infernus."
+  }
+ ]
+}

@@ -80,6 +80,10 @@ func play_music(id: String, fade: float = 1.0) -> void:
 		return
 	current_music = id
 	var stream := _find_stream("music", id)
+	if stream == null and Data.music_alias.has(id) and str(Data.music_alias[id]) != "":
+		stream = _find_stream("music", str(Data.music_alias[id]))
+	if stream == null:
+		stream = _find_stream("music", "city")
 	var old := music_a if music_a.playing else music_b
 	var new_p := music_b if old == music_a else music_a
 	if stream == null:

@@ -1,0 +1,40 @@
+{
+ "scenes": [
+  {
+   "id": "c60",
+   "title": "Goddess Eclipse",
+   "bg": "planet_img_eclipsar",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 60\nGoddess Eclipse"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "eclipse",
+     "e": "normal",
+     "t": "Darkness is mercy, Light-bearer. No more suffering when there is nothing left to see."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "No more joy either."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c60"
+    }
+   ],
+   "next": "c61",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c59"
+   },
+   "hint": "Defeat Riftmaw on Umbra."
+  }
+ ]
+}

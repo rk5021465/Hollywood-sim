@@ -1,0 +1,75 @@
+{
+ "scenes": [
+  {
+   "id": "c17",
+   "title": "Zero's Archive",
+   "bg": "villain_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 17\nZero's Archive"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "narrator",
+     "t": "The Black Spire. Zero's fortress at the edge of the capital."
+    },
+    {
+     "s": "sora",
+     "e": "normal",
+     "t": "My illusions will cover us for ninety seconds. Don't waste them."
+    },
+    {
+     "s": "john",
+     "e": "serious",
+     "t": "I copied Ken's shadow-sprint. Archive's on level forty."
+    },
+    {
+     "s": "narrator",
+     "t": "Rows of crystal servers hum in the dark. Peter touches one. The System flickers."
+    },
+    {
+     "s": "system",
+     "t": "DATA DETECTED. Decrypting… 3% … Corruption detected. Fragments recovered: ‘PROJECT CHAIN’. ‘SUBJECT R-1 — STATUS: ALIVE’."
+    },
+    {
+     "s": "peter",
+     "e": "surprised",
+     "t": "R-1… Richard."
+    },
+    {
+     "s": "john",
+     "e": "surprised",
+     "t": "Peter — your dad?"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "We need the rest of that data. All of it."
+    },
+    {
+     "cmd": "reward",
+     "r": {
+      "items": {
+       "data_shard": 1
+      }
+     }
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c17"
+    }
+   ],
+   "next": "c18",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c16"
+   },
+   "hint": "Talk to Dante and Sora (school) and win battles."
+  }
+ ]
+}

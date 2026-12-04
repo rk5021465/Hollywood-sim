@@ -1,0 +1,111 @@
+{
+ "scenes": [
+  {
+   "id": "c38",
+   "title": "Starlight Date",
+   "bg": "cafe",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 38\nStarlight Date"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "So. Is this a team dinner or…"
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "…Or."
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Good answer."
+    },
+    {
+     "s": "narrator",
+     "t": "For one evening there are no quests, no villains, no Systems. Just moon tea and Lena's laugh."
+    },
+    {
+     "cmd": "shake"
+    },
+    {
+     "s": "jax",
+     "e": "happy",
+     "t": "Sorry to interrupt, lovebirds. I hear the Light-bearer's ring is worth a planet."
+    },
+    {
+     "cmd": "label",
+     "name": "retry10"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "pl_skyreach_boss",
+     "win": "win10",
+     "lose": "lose10",
+     "replay": "win10"
+    },
+    {
+     "cmd": "label",
+     "name": "lose10"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry10"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win10"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win10"
+    },
+    {
+     "s": "lena",
+     "e": "happy",
+     "t": "Next time, I pick the restaurant."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "lena_dating"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "rel",
+     "npc": "lena",
+     "add": {
+      "friendship": 10,
+      "trust": 10
+     }
+    }
+   ],
+   "next": "c39",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c37"
+   },
+   "hint": "Travel the World Map and defeat two planet bosses."
+  }
+ ]
+}

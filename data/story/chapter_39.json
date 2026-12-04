@@ -1,0 +1,70 @@
+{
+ "scenes": [
+  {
+   "id": "c39",
+   "title": "The Hollow Concord",
+   "bg": "planet_img_cosmora",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 39\nThe Hollow Concord"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "orion",
+     "e": "happy",
+     "t": "Greetings, Peter Parker. I represent the Hollow Concord. We… harvest."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Harvest what?"
+    },
+    {
+     "s": "orion",
+     "e": "happy",
+     "t": "Power. Every world grows it. We collect it. Zero was our collector on Nexa. You broke our collector."
+    },
+    {
+     "s": "orion",
+     "e": "normal",
+     "t": "One hundred worlds. Some have already been harvested. You can't save them all."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Watch me."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "planets_tier_2"
+     ],
+     "unset": []
+    },
+    {
+     "s": "system",
+     "t": "Planetary Tier 2 unlocked."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c39"
+    }
+   ],
+   "next": "c40",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "rel_gt": [
+     "lena",
+     "friendship",
+     40
+    ]
+   },
+   "hint": "Spend more time with Lena (friendship above 40) — hang out and talk."
+  }
+ ]
+}

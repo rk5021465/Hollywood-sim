@@ -1,0 +1,34 @@
+{
+ "scenes": [
+  {
+   "id": "c93",
+   "title": "Solaris Memorial",
+   "bg": "city_park",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 93\nSolaris Memorial"
+    },
+    {
+     "cmd": "music",
+     "id": "emotional"
+    },
+    {
+     "s": "narrator",
+     "t": "A statue rises for Captain Solaris. Elena lays the first flowers."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c93"
+    }
+   ],
+   "next": "c94",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c92"
+   },
+   "hint": "Win 3 battles"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "scenes": [
+  {
+   "id": "c66",
+   "title": "Rival from the Stars",
+   "bg": "school_arena",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 66\nRival from the Stars"
+    },
+    {
+     "cmd": "music",
+     "id": "battle"
+    },
+    {
+     "s": "kairo",
+     "e": "happy",
+     "t": "Peter Parker! Captain of the Red Comet crew. I want your #1 title."
+    },
+    {
+     "cmd": "label",
+     "name": "retry15"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "kairo_duel",
+     "win": "win15",
+     "lose": "lose15",
+     "replay": "win15"
+    },
+    {
+     "cmd": "label",
+     "name": "lose15"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry15"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win15"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win15"
+    },
+    {
+     "s": "kairo",
+     "e": "happy",
+     "t": "Ha! Fine. You're the real deal. The Red Comet will fight for the Alliance."
+    },
+    {
+     "cmd": "crew_add",
+     "id": "kairo"
+    }
+   ],
+   "next": "c67",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c65"
+   },
+   "hint": "Defeat Zorgath on Dunehold."
+  }
+ ]
+}

@@ -53,6 +53,7 @@ func setup(args: Dictionary) -> void:
 func _build_ui() -> void:
 	UI.screen_bg(self, Color.BLACK)
 	bg = BackgroundView.new()
+	bg.fit_wide = true
 	UI.full(bg)
 	add_child(bg)
 	portrait_layer = UI.full(Control.new())
@@ -499,6 +500,14 @@ func _effect_cmd(cmd: String, ln: Dictionary) -> void:
 			Game.s.houses.current = str(ln.id)
 		"autosave":
 			SaveManager.autosave()
+		"crew_add":
+			Game.add_crew(str(ln.id))
+		"crew_remove":
+			Game.s.crew.erase(str(ln.id))
+			Game.s.crew_active.erase(str(ln.id))
+			Game.notify("%s left your crew." % Data.char_name(str(ln.id)), "warn")
+		"unlock":
+			Game.unlock_character(str(ln.get("what", "")))
 
 
 func _on_battle_done(won: bool, ln: Dictionary) -> void:

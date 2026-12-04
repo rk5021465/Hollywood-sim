@@ -1,0 +1,47 @@
+{
+ "scenes": [
+  {
+   "id": "c34",
+   "title": "The Barrier Project",
+   "bg": "hero_hq_interior",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 34\nThe Barrier Project"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "haro",
+     "e": "serious",
+     "t": "Zero said he was a gatekeeper. Gatekeepers serve someone. If they come, Nexa needs a shield."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Build it."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "barrier_project"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c34"
+    }
+   ],
+   "next": "c35",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c33"
+   },
+   "hint": "Message Lena and invite her to hang out, then meet her."
+  }
+ ]
+}

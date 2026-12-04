@@ -321,7 +321,7 @@
    "name": "Copy Ability",
    "rarity": "legendary",
    "category": "Mind",
-   "desc": "Like John — you can briefly copy a power you've seen.",
+   "desc": "Choose one of your opponent's abilities and copy it for the rest of the battle. At Lv.5+, copied powers can be learned permanently.",
    "unlock": "Special quest: The Mirror Realm",
    "max_level": 10,
    "special": true,
@@ -329,11 +329,11 @@
     "power_mastery": 5
    },
    "active": {
-    "name": "Mimic",
-    "power": 1.8,
+    "name": "Copy Power",
+    "power": 1.0,
     "energy": 20,
     "cooldown": 3,
-    "effect": "pierce"
+    "effect": "copy"
    }
   },
   "ultra_instinct": {
@@ -587,6 +587,187 @@
     "cooldown": 4,
     "effect": "drain",
     "value": 0.8
+   }
+  },
+  "frost_dominion": {
+   "name": "Frost Dominion",
+   "rarity": "epic",
+   "category": "Body",
+   "desc": "Bruce taught you to hold ice in your palm.",
+   "unlock": "Story: Bruce's choice",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "durability": 8,
+    "energy": 6
+   },
+   "active": {
+    "name": "Absolute Zero",
+    "power": 2.6,
+    "energy": 22,
+    "cooldown": 3,
+    "effect": "stun",
+    "value": 0.5
+   }
+  },
+  "inferno_heart": {
+   "name": "Inferno Heart",
+   "rarity": "epic",
+   "category": "Combat",
+   "desc": "A fire that burns in your chest instead of your hands.",
+   "unlock": "Planet Emberfall boss",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "strength": 10
+   },
+   "active": {
+    "name": "Inferno Burst",
+    "power": 3.0,
+    "energy": 24,
+    "cooldown": 3,
+    "effect": "none"
+   }
+  },
+  "storm_fist": {
+   "name": "Storm Fist",
+   "rarity": "epic",
+   "category": "Speed",
+   "desc": "Lightning wrapped around your knuckles.",
+   "unlock": "Planet Zephyr",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "speed": 10
+   },
+   "active": {
+    "name": "Thunderclap",
+    "power": 2.0,
+    "energy": 18,
+    "cooldown": 2,
+    "effect": "multi"
+   }
+  },
+  "earth_titan": {
+   "name": "Earth Titan",
+   "rarity": "legendary",
+   "category": "Body",
+   "desc": "Stone skin and mountain strength.",
+   "unlock": "Dante's training",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "durability": 20,
+    "strength": 10
+   },
+   "active": {
+    "name": "Titan Wall",
+    "power": 0,
+    "energy": 20,
+    "cooldown": 4,
+    "effect": "reflect",
+    "value": 0.7
+   }
+  },
+  "dimension_cutter": {
+   "name": "Dimension Cutter",
+   "rarity": "mythical",
+   "category": "Cosmic",
+   "desc": "Slice through space itself.",
+   "unlock": "Defeat Riftmaw",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "agility": 20,
+    "power_mastery": 15
+   },
+   "active": {
+    "name": "Rift Slash",
+    "power": 3.5,
+    "energy": 30,
+    "cooldown": 3,
+    "effect": "pierce"
+   }
+  },
+  "barrier_of_nexa": {
+   "name": "Barrier of Nexa",
+   "rarity": "legendary",
+   "category": "Support",
+   "desc": "Your will reinforces Nexa's great barrier.",
+   "unlock": "Build the Nexa Barrier",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "durability": 25
+   },
+   "active": {
+    "name": "Planet Shield",
+    "power": 0,
+    "energy": 25,
+    "cooldown": 4,
+    "effect": "heal",
+    "value": 0.5
+   }
+  },
+  "void_walk": {
+   "name": "Void Walk",
+   "rarity": "mythical",
+   "category": "Shadow",
+   "desc": "Step through the space between worlds.",
+   "unlock": "Defeat Captain Void",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "speed": 25,
+    "agility": 15
+   },
+   "active": {
+    "name": "Void Step",
+    "power": 3.0,
+    "energy": 28,
+    "cooldown": 3,
+    "effect": "evade"
+   }
+  },
+  "father_strike": {
+   "name": "Father's Strike",
+   "rarity": "transcendent",
+   "category": "Combat",
+   "desc": "Richard Parker's one-punch, taught by the man himself.",
+   "unlock": "Story: Father's power restored",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "strength": 50,
+    "speed": 20
+   },
+   "active": {
+    "name": "Apex Strike",
+    "power": 6.0,
+    "energy": 45,
+    "cooldown": 4,
+    "effect": "pierce"
+   }
+  },
+  "genesis_echo": {
+   "name": "Genesis Echo",
+   "rarity": "beyond_transcendent",
+   "category": "Cosmic",
+   "desc": "A gift from your daughter: the echo of creation itself.",
+   "unlock": "Story: Aria",
+   "max_level": 10,
+   "special": true,
+   "passive": {
+    "energy": 100,
+    "power_mastery": 100
+   },
+   "active": {
+    "name": "Echo of Genesis",
+    "power": 8.0,
+    "energy": 60,
+    "cooldown": 4,
+    "effect": "drain",
+    "value": 1.0
    }
   }
  },

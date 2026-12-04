@@ -1,0 +1,83 @@
+{
+ "scenes": [
+  {
+   "id": "c69",
+   "title": "Victory at a Price",
+   "bg": "cosmic_dimension",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 69\nVictory at a Price"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "narrator",
+     "t": "The Null General leads a full assault on the Alliance worlds."
+    },
+    {
+     "cmd": "label",
+     "name": "retry17"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "null_general",
+     "win": "win17",
+     "lose": "lose17",
+     "replay": "win17",
+     "allies": [
+      "father",
+      "bruce",
+      "john",
+      "kairo"
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "lose17"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry17"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win17"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win17"
+    },
+    {
+     "s": "narrator",
+     "t": "The General falls. But across the cosmos, a voice like a closing book whispers one word: ‘Heir.’"
+    },
+    {
+     "s": "null_reaper",
+     "e": "normal",
+     "t": "The Sovereign has noticed you, Light-bearer's heir."
+    }
+   ],
+   "next": "c70",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c68"
+   },
+   "hint": "Upgrade the Alliance HQ and defeat planet bosses."
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "scenes": [
+  {
+   "id": "c15",
+   "title": "Bruce's Choice",
+   "bg": "villain_hq",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 15\nBruce's Choice"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "narrator",
+     "t": "The Kaizer estate. Cold marble. Colder silence."
+    },
+    {
+     "s": "lord_kaizer",
+     "e": "serious",
+     "t": "You fought Zero's soldiers. In public."
+    },
+    {
+     "s": "bruce",
+     "e": "angry",
+     "t": "They attacked my school. Children were—"
+    },
+    {
+     "s": "lord_kaizer",
+     "e": "angry",
+     "t": "Children are currency, Bruce. Zero pays us in power. You will apologise to him personally."
+    },
+    {
+     "s": "narrator",
+     "t": "A portal of violet light opens in the hall. Zero steps through."
+    },
+    {
+     "s": "zero",
+     "e": "happy",
+     "t": "Little Kaizer. You've grown teeth."
+    },
+    {
+     "cmd": "bg",
+     "id": "cg_bruce_vs_zero",
+     "tr": "white"
+    },
+    {
+     "cmd": "music",
+     "id": "boss"
+    },
+    {
+     "s": "bruce",
+     "e": "angry",
+     "t": "I'm done being your currency."
+    },
+    {
+     "s": "narrator",
+     "t": "Fire and ice explode across the marble. For three heartbeats, Bruce Kaizer fights the conqueror of Nexa alone."
+    },
+    {
+     "s": "narrator",
+     "t": "On the fourth, Zero catches his fist."
+    },
+    {
+     "s": "zero",
+     "e": "normal",
+     "t": "Brave. Pointless."
+    },
+    {
+     "cmd": "flash"
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Not pointless."
+    },
+    {
+     "s": "narrator",
+     "t": "A white light slams between them. Zero is thrown through the wall — and laughs as he vanishes into his portal."
+    },
+    {
+     "s": "bruce",
+     "e": "surprised",
+     "t": "…Parker. Why?"
+    },
+    {
+     "s": "peter",
+     "e": "normal",
+     "t": "Because you stood up. That's all anyone needs to do."
+    },
+    {
+     "cmd": "flag",
+     "set": [
+      "bruce_redeemed"
+     ],
+     "unset": []
+    },
+    {
+     "cmd": "rel",
+     "npc": "bruce",
+     "add": {
+      "rivalry": -20,
+      "respect": 25,
+      "trust": 15
+     }
+    },
+    {
+     "cmd": "label",
+     "name": "retry2"
+    },
+    {
+     "cmd": "combat",
+     "enemy": "lord_kaizer",
+     "win": "win2",
+     "lose": "lose2",
+     "replay": "win2"
+    },
+    {
+     "cmd": "label",
+     "name": "lose2"
+    },
+    {
+     "s": "narrator",
+     "t": "You fall… but the System pulls you back to your feet. [ HP RESTORED ]"
+    },
+    {
+     "cmd": "restore"
+    },
+    {
+     "choice": [
+      {
+       "t": "Try the battle again",
+       "goto": "retry2"
+      },
+      {
+       "t": "Push through (skip this battle — no battle rewards)",
+       "goto": "win2"
+      }
+     ]
+    },
+    {
+     "cmd": "label",
+     "name": "win2"
+    },
+    {
+     "s": "lord_kaizer",
+     "e": "angry",
+     "t": "Zero will burn this city for what you've done!"
+    },
+    {
+     "s": "bruce",
+     "e": "serious",
+     "t": "Let him try. Parker… I'm in. Don't make it weird."
+    },
+    {
+     "cmd": "crew_add",
+     "id": "bruce"
+    },
+    {
+     "cmd": "card",
+     "id": "frost_dominion"
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c15"
+    }
+   ],
+   "next": "c16",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c14"
+   },
+   "hint": "Recruit two more crew members: tap a character → Ask to Join Crew."
+  }
+ ]
+}

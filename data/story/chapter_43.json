@@ -1,0 +1,44 @@
+{
+ "scenes": [
+  {
+   "id": "c43",
+   "title": "Captain Void's Fleet",
+   "bg": "planet_img_voidara",
+   "lines": [
+    {
+     "cmd": "chapter",
+     "t": "CHAPTER 43\nCaptain Void's Fleet"
+    },
+    {
+     "cmd": "music",
+     "id": "city"
+    },
+    {
+     "s": "captain_void",
+     "e": "happy",
+     "t": "My fleet swallows starlight. Your little ring is a candle."
+    },
+    {
+     "s": "peter",
+     "e": "serious",
+     "t": "Candles start fires."
+    },
+    {
+     "s": "system",
+     "t": "New vehicles available: Scout Spaceship and Star Cruiser (Nexa Motors)."
+    },
+    {
+     "cmd": "quest",
+     "id": "story_c43"
+    }
+   ],
+   "next": "c44",
+   "chain": false,
+   "transition": "fade",
+   "requires": {
+    "quest_done": "story_c42"
+   },
+   "hint": "Travel to Mechatron and fight its rogue machines."
+  }
+ ]
+}
