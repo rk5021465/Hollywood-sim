@@ -776,7 +776,7 @@ func _weapons() -> void:
 		v.add_child(_l("Skill: %s — power ×%.1f, EN %d, effect: %s" % [ws.get("name", "-"), float(ws.get("power", 0)) * (1.0 + 0.1 * (lv - 1)), int(ws.get("energy", 0)), ws.get("effect", "none")], 17, DIM))
 		var row := UI.hbox()
 		v.add_child(row)
-		var on := cur == id
+		var on: bool = cur == id
 		var _cbe := func():
 			if on:
 				Game.unequip("weapon")
