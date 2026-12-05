@@ -10,6 +10,7 @@ var bgv: BackgroundView
 
 
 func setup(_args: Dictionary) -> void:
+	tab = str(_args.get("tab", "home"))
 	bgv = BackgroundView.new()
 	UI.full(bgv)
 	add_child(bgv)
@@ -24,6 +25,7 @@ func setup(_args: Dictionary) -> void:
 	root.add_child(tabs)
 	tabs.add_child(UI.holo_btn("Rooms", func(): _tab("home"), UI.HOLO_BLUE, 60))
 	tabs.add_child(UI.holo_btn("Pets (%d)" % Game.s.pets.size(), func(): _tab("pets"), UI.HOLO_PURPLE, 60))
+	tabs.add_child(UI.holo_btn("Garage (%d)" % Game.s.vehicles.size(), func(): _tab("garage"), Color("7fe7ff"), 60))
 	tabs.add_child(UI.holo_btn("Properties", func(): _tab("props"), UI.HOLO_GOLD, 60))
 	body = UI.vbox(10)
 	root.add_child(UI.scroll(body))
@@ -51,6 +53,7 @@ func refresh() -> void:
 		room = str(rooms[0])
 	bgv.set_bg("%s_%s" % [house_id(), room])
 	match tab:
+		"garage": _garage()
 		"pets": _pets()
 		"props": _props()
 		_: _rooms()
@@ -98,12 +101,6 @@ func _rooms() -> void:
 		body.add_child(UI.label("Place from inventory", 20, Color.WHITE))
 		for id in placeable:
 			body.add_child(UI.btn("Place %s (×%d)" % [Data.items[id].get("name", id), int(Game.s.inventory[id])], _place.bind(id), 60, 19))
-	if room == "garage":
-		body.add_child(UI.label("Vehicles", 22, Color.WHITE))
-		if Game.s.vehicles.is_empty():
-			body.add_child(UI.label("Your garage is empty. Visit the Car Showroom.", 18, Color("c5d0ee")))
-		for vid in Game.s.vehicles:
-			body.add_child(UI.label("🚗 " + str(Data.items.get(vid, {}).get("name", vid)), 20, Color("e6ecff")))
 	body.add_child(UI.holo_btn("Rest here (restore HP/EN, uses time)", _rest, UI.HOLO_BLUE, 70))
 
 
@@ -229,3 +226,43 @@ func _walk(pet: Dictionary) -> void:
 	Events.fire("pet_care")
 	Game.advance_slot()
 	refresh()
+
+
+func _garage() -> void:
+	body.add_child(UI.label("GARAGE", 24, Color("7fe7ff")))
+	body.add_child(UI.label("Vehicles let you fast-travel anywhere on Nexa without using time, and cruising restores your mood.", 18, Color("c5d0ee")))
+	if Game.s.vehicles.is_empty():
+		body.add_child(UI.label("Your garage is empty. Buy a vehicle at Nexa Motors (Car Showroom, Commercial District).", 19, Color("ffd36a")))
+		return
+	for vid in Game.s.vehicles:
+		var it: Dictionary = Data.items.get(vid, {})
+		var p := UI.panel(Color(0.04, 0.06, 0.16, 0.88), 12, Color("7fe7ff"), 2, 12)
+		body.add_child(p)
+		var v := UI.vbox(6)
+		p.add_child(v)
+		var tex := Assets.image("vehicles", str(vid))
+		if tex:
+			var tr := TextureRect.new()
+			tr.texture = tex
+			tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+			tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+			tr.custom_minimum_size = Vector2(0, 260)
+			v.add_child(tr)
+		var active := str(Game.s.get("active_vehicle", "")) == str(vid)
+		v.add_child(UI.label(str(it.get("name", vid)) + ("   ★ ACTIVE" if active else ""), 22, Color.WHITE))
+		v.add_child(UI.label(str(it.get("desc", "")), 17, Color("c5d0ee")))
+		var row := UI.hbox(8)
+		v.add_child(row)
+		var _sel := func():
+			Game.s["active_vehicle"] = str(vid)
+			Game.notify("%s is now your ride." % it.get("name", vid), "info")
+			refresh()
+		row.add_child(UI.holo_btn("Use this vehicle", _sel, Color("7fe7ff"), 60))
+		var _cruise := func():
+			Game.s["active_vehicle"] = str(vid)
+			Game.restore(0, 15)
+			Game.add_exp(10, "cruising")
+			Game.advance_slot()
+			Game.notify("You cruised around Nexa in your %s. Energy +15." % it.get("name", vid), "event")
+			refresh()
+		row.add_child(UI.holo_btn("Cruise around", _cruise, UI.HOLO_GOLD, 60))

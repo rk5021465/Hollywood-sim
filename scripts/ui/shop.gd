@@ -60,7 +60,7 @@ func _thumb(folder: String, id: String, fallback_color: Color) -> Control:
 		tr.texture = tex
 		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		tr.custom_minimum_size = Vector2(110, 110)
+		tr.custom_minimum_size = Vector2(170, 150)
 		return tr
 	var c := ColorRect.new()
 	c.color = fallback_color
@@ -78,8 +78,9 @@ func _buy_btn(price: int, cb: Callable, owned: bool = false) -> Button:
 
 func _item_row(id: String) -> void:
 	var it: Dictionary = Data.items.get(id, {})
-	if it.is_empty() or not Game.check_cond(it.get("if", {})):
+	if it.is_empty():
 		return
+	var locked := not Game.check_cond(it.get("if", {}))
 	var h := _row_panel()
 	var cat := str(it.get("cat", ""))
 	var folder: String = {"vehicles": "vehicles", "costume": "costumes", "furniture": "houses"}.get(cat, "shops")
@@ -92,7 +93,11 @@ func _item_row(id: String) -> void:
 		extra += "  +%d %s" % [int(it.stats[st]), Game.STAT_NAMES.get(st, st)]
 	v.add_child(UI.label(str(it.get("desc", "")) + extra, 17, Color("b8c6e6")))
 	var owned: bool = (cat == "vehicles" and id in Game.s.vehicles) or (bool(it.get("unique", false)) and Game.has_item(id))
-	h.add_child(_buy_btn(int(it.get("price", 0)), _buy_item.bind(id), owned))
+	var bb := _buy_btn(int(it.get("price", 0)), _buy_item.bind(id), owned)
+	if locked and not owned:
+		bb.text = "🔒 Later in story"
+		bb.disabled = true
+	h.add_child(bb)
 
 
 func _buy_item(id: String) -> void:
@@ -101,6 +106,8 @@ func _buy_item(id: String) -> void:
 		return
 	if str(it.get("cat", "")) == "vehicles":
 		Game.s.vehicles.append(id)
+		Game.s["active_vehicle"] = id
+		Game.notify("Use it with the 🚗 Drive button or in My Home → Garage.", "info")
 	else:
 		Game.add_item(id)
 	Audio.play_sfx("quest")
@@ -113,8 +120,9 @@ func _buy_item(id: String) -> void:
 
 func _pet_row(id: String) -> void:
 	var pd: Dictionary = Data.pets.get(id, {})
-	if pd.is_empty() or not Game.check_cond(pd.get("if", {})):
+	if pd.is_empty():
 		return
+	var locked := not Game.check_cond(pd.get("if", {}))
 	var h := _row_panel()
 	var pv := PortraitView.new()
 	pv.custom_minimum_size = Vector2(120, 120)
@@ -125,7 +133,11 @@ func _pet_row(id: String) -> void:
 	h.add_child(v)
 	v.add_child(UI.label(str(pd.get("name", id)), 22, Color.WHITE))
 	v.add_child(UI.label(str(pd.get("desc", "")), 17, Color("b8c6e6")))
-	h.add_child(_buy_btn(int(pd.get("price", 0)), _adopt.bind(id)))
+	var pb := _buy_btn(int(pd.get("price", 0)), _adopt.bind(id))
+	if locked:
+		pb.text = "🔒 Later in story"
+		pb.disabled = true
+	h.add_child(pb)
 
 
 func _adopt(id: String) -> void:
@@ -181,7 +193,16 @@ func _buy_house(id: String) -> void:
 	if not Game.spend_coins(int(hd.get("price", 0)), "bought property: " + str(hd.get("name", id))):
 		return
 	Game.s.houses.owned.append(id)
-	Game.notify("You now own %s! Move in from My Home." % hd.get("name", id), "event")
+	Game.notify("You now own %s!" % hd.get("name", id), "event")
+	var m := UI.modal(self, "You bought %s!" % hd.get("name", id), 600)
+	var shade: ColorRect = m.shade
+	var _move := func():
+		Game.s.houses.current = id
+		Events.fire("move_house")
+		shade.queue_free()
+		main.push("housing", {"tab": "home"})
+	m.body.add_child(UI.holo_btn("Move in now", _move, UI.HOLO_GOLD, 70))
+	m.body.add_child(UI.holo_btn("Later", func(): shade.queue_free(), UI.HOLO_BLUE, 60))
 	Game.add_news("player_bought_property", false)
 	Events.fire("buy_house")
 	Game.check_achievements()

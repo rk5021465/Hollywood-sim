@@ -95,7 +95,9 @@ func card_art(card_id: String) -> Texture2D:
 
 func image(folder: String, id: String) -> Texture2D:
 	## Generic lookup for pets/, houses/, shops/, vehicles/, costumes/, maps/, icons/, effects/
-	var p := _registry(id)
+	var p := _registry(folder + "/" + id)
+	if p == "":
+		p = _registry(id)
 	if p == "":
 		p = _find("res://assets/%s/%s" % [folder, id])
 	if p == "":

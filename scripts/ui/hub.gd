@@ -190,10 +190,88 @@ func _build_body() -> void:
 	var residential: bool = str(l.get("district", "")) == "residential"
 	if residential or bool(l.get("home", false)) or str(l.get("district", "")) in ["oa", "multiverse"]:
 		g.add_child(_act_btn("Sleep (end day)", _sleep))
-	if residential:
-		g.add_child(_act_btn("My Home", func(): main.push("housing")))
+	var on_nexa := not Game.has_flag("offworld") and not str(l.get("district", "")) in ["planets", "oa", "multiverse"]
+	if on_nexa:
+		g.add_child(_act_btn("🏠 My Home", func(): main.push("housing", {"tab": "home"})))
+		g.add_child(_act_btn("🐾 My Pets (%d)" % Game.s.pets.size(), func(): main.push("housing", {"tab": "pets"})))
+		g.add_child(_act_btn("🚗 Drive (%d)" % Game.s.vehicles.size(), _drive))
+		if str(Game.s.location) != "training_center":
+			g.add_child(_act_btn("🏋 Go to Gym", _go_gym))
+	elif Game.has_flag("offworld"):
+		body.add_child(_info("You are away from Nexa right now (story). Your home, pets, garage, gym and Nexa shops come back when you return to Nexa."))
 	if not Game.is_night():
 		g.add_child(_act_btn("Wait (%s → next)" % Game.slot_name(), func(): Game.advance_slot()))
+
+
+func _go_gym() -> void:
+	Game.s.location = "training_center"
+	refresh()
+	_first_visit_fire()
+
+
+func _drive() -> void:
+	if Game.s.vehicles.is_empty():
+		Game.notify("You don't own a vehicle yet. Buy one at Nexa Motors (Car Showroom).", "warn")
+		var _go := func():
+			Game.s.location = "car_showroom" if Data.locations.has("car_showroom") else "garage_shop"
+			refresh()
+		var m0 := UI.modal(self, "No vehicle yet", 600)
+		var sh0: ColorRect = m0.shade
+		var _go2 := func():
+			sh0.queue_free()
+			_go.call()
+		m0.body.add_child(UI.holo_btn("Go to the Car Showroom", _go2, UI.HOLO_GOLD, 66))
+		return
+	var vid := str(Game.s.get("active_vehicle", ""))
+	if vid == "" or not (vid in Game.s.vehicles):
+		vid = str(Game.s.vehicles[0])
+	var m := UI.modal(self, "Drive — %s" % Data.items.get(vid, {}).get("name", vid), 640)
+	m.body.add_child(UI.label("Fast travel anywhere on Nexa. Driving takes no time.", 18, Color("c5d0ee")))
+	var shade: ColorRect = m.shade
+	var sc := ScrollContainer.new()
+	sc.custom_minimum_size = Vector2(0, 640)
+	var list := UI.vbox(6)
+	list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	sc.add_child(list)
+	m.body.add_child(sc)
+	for lid in Data.locations.keys():
+		var ld: Dictionary = Data.locations[lid]
+		var dist := str(ld.get("district", ""))
+		if bool(ld.get("hidden", false)) or dist in ["planets", "oa", "multiverse", "wilds", "civic"]:
+			continue
+		if not Game.check_cond(Data.districts.get(dist, {}).get("if", {})) or not Game.check_cond(ld.get("if", {})):
+			continue
+		var target := str(lid)
+		var _t := func():
+			shade.queue_free()
+			Game.s.location = target
+			Audio.play_sfx("quest")
+			Events.fire("drive")
+			refresh()
+			_first_visit_fire()
+		list.add_child(UI.holo_btn(str(ld.get("name", lid)), _t, UI.HOLO_BLUE, 56))
+
+
+func _training_result(label: String, gains: Dictionary) -> void:
+	var m := UI.modal(self, "Training complete!", 600)
+	var tex := Assets.background(str(loc().get("bg", "training_center")))
+	if tex:
+		var tr := TextureRect.new()
+		tr.texture = tex
+		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+		tr.custom_minimum_size = Vector2(0, 220)
+		tr.clip_contents = true
+		m.body.add_child(tr)
+	m.body.add_child(UI.label(label, 22, Color.WHITE))
+	for st in gains.keys():
+		var lab := UI.label("%s +%d  →  %d" % [Game.STAT_NAMES.get(st, st), int(gains[st]), int(Game.s.stats.get(st, 0))], 24, UI.HOLO_GOLD)
+		m.body.add_child(lab)
+		lab.modulate.a = 0.0
+		var tw := lab.create_tween()
+		tw.tween_property(lab, "modulate:a", 1.0, Settings.anim(0.4))
+	m.body.add_child(UI.label("Energy left: %d / %d" % [Game.energy_now(), Game.max_energy()], 18, Color("c5d0ee")))
+	Audio.play_sfx("levelup")
 
 
 func _info(t: String) -> PanelContainer:
@@ -454,10 +532,14 @@ func _do_activity(a: Dictionary) -> void:
 			var bonus := Cards.training_bonus(kind)
 			var stats: Dictionary = a.get("stats", {})
 			var first := true
+			var gains: Dictionary = {}
 			for st in stats.keys():
-				Game.add_stat(st, int(stats[st]) + (bonus if first else 0), str(a.get("label", t)))
+				var amt := int(stats[st]) + (bonus if first else 0)
+				Game.add_stat(st, amt, str(a.get("label", t)))
+				gains[st] = amt
 				first = false
 			Events.fire(t)
+			_training_result(str(a.get("label", "Training")), gains)
 		"rest":
 			Game.restore(-1 if bool(a.get("full", false)) else Game.max_hp() / 3, Game.max_energy() / 2)
 			Game.notify("You feel rested.", "info")
