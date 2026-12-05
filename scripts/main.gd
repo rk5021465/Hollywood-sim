@@ -29,6 +29,8 @@ var toast_box: VBoxContainer
 var stack: Array = []
 var reveal_queue: Array = []
 var reveal_busy := false
+var banner_queue: Array = []
+var banner_busy := false
 signal reveals_done
 
 
@@ -48,6 +50,7 @@ func _ready() -> void:
 	overlay_layer.add_child(toast_box)
 	Events.notify.connect(_on_notify)
 	Events.card_granted.connect(_on_card)
+	Events.system_banner.connect(_on_banner)
 	Events.settings_changed.connect(_on_settings)
 	get_tree().set_auto_accept_quit(false)
 	go("menu")
@@ -166,6 +169,33 @@ func _on_notify(text: String, kind: String) -> void:
 	while toast_box.get_child_count() > 4:
 		toast_box.get_child(0).queue_free()
 		break
+
+
+# ---------------------------------------------------------------- System pop-ups
+func _on_banner(kind: String, data: Dictionary) -> void:
+	if kind == "level_up":
+		for i in range(banner_queue.size() - 1, -1, -1):
+			if str(banner_queue[i][0]) == "level_up":
+				banner_queue.remove_at(i)
+	banner_queue.append([kind, data])
+	if not banner_busy:
+		_next_banner.call_deferred()
+
+
+func _next_banner() -> void:
+	if banner_queue.is_empty():
+		banner_busy = false
+		return
+	if reveal_busy:
+		await reveals_done
+	banner_busy = true
+	var item: Array = banner_queue.pop_front()
+	var b = load("res://scripts/ui/system_banner.gd").new()
+	UI.full(b)
+	b.main = self
+	overlay_layer.add_child(b)
+	b.finished.connect(_next_banner)
+	b.play(str(item[0]), item[1])
 
 
 # ---------------------------------------------------------------- card reveals

@@ -202,6 +202,24 @@ func _expansion(h: Control) -> void:
 	await _wait()
 	_close_modals(h)
 	print("SMOKE gym + drive ok, map tex: ", Assets.image("maps", "map_school") != null, " pet tex: ", Assets.image("pets", "robo_pup") != null, " car tex: ", Assets.image("vehicles", "city_car") != null)
+	for kind in ["awaken", "level_up", "quest", "mission"]:
+		Events.system_banner.emit(kind, {"name": "Test Mission", "label": "MAIN QUEST", "difficulty": "S", "objectives": [{"text": "Do a thing"}], "rewards": {"exp": 100, "coins": 50, "items": {"ore_iron": 1}}, "level": 5})
+	await _wait(30)
+	for r in main.overlay_layer.get_children():
+		if r.has_method("play") and "closing" in r:
+			print("SMOKE banner shown")
+			r.close()
+	await _wait(30)
+	main.push("phone", {})
+	await _wait()
+	var ph: Control = main.stack.back()
+	for a in ["messages", "contacts", "bank", "news", "calendar", "jobs", "gallery", "notifications", "social", "calls"]:
+		ph.open_app(a)
+		await _wait()
+	ph.open_app("")
+	print("SMOKE phone home + apps ok")
+	main.pop()
+	await _wait()
 	print("SMOKE build facility: ", Game.build_facility("government_hq"), " lvl=", Game.facility_level("government_hq"))
 	Game.restore_powers(250)
 	print("SMOKE restored: ", Game.s.restored)

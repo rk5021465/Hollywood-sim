@@ -9,6 +9,8 @@ var tab_bar: HBoxContainer
 var content: VBoxContainer
 var quest_filter := "main"
 var inv_filter := "all"
+var inv_sel := ""
+var info_bar: HBoxContainer
 
 const BLUE := UI.HOLO_BLUE
 const PURPLE := UI.HOLO_PURPLE
@@ -23,23 +25,16 @@ func setup(args: Dictionary) -> void:
 		tab = "inventory"
 	Audio.play_sfx("system")
 	UI.screen_bg(self, UI.HOLO_BG)
-	var grid_fx := Control.new()
-	UI.full(grid_fx)
-	grid_fx.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var _cb1 := func():
-		for i in range(0, 2000, 60):
-			grid_fx.draw_line(Vector2(i, 0), Vector2(i, 3000), Color(0.25, 0.5, 1.0, 0.05), 1)
-			grid_fx.draw_line(Vector2(0, i), Vector2(2000, i), Color(0.25, 0.5, 1.0, 0.05), 1)
-	grid_fx.draw.connect(_cb1)
-	add_child(grid_fx)
-	var root := UI.vbox(10)
+	var root := UI.vbox(8)
 	add_child(UI.margin(root, 16))
-	root.add_child(UI.header("SYSTEM" if Game.has_flag("system_active") else "Bag", func(): main.pop(), BLUE))
+	root.add_child(UI.header("Player Status Screen" if Game.has_flag("system_active") else "Bag", func(): main.pop(), BLUE))
+	info_bar = UI.info_bar([])
+	root.add_child(info_bar)
 	var ts := ScrollContainer.new()
 	ts.vertical_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
-	ts.custom_minimum_size = Vector2(0, 74)
+	ts.custom_minimum_size = Vector2(0, 62)
 	root.add_child(ts)
-	tab_bar = UI.hbox(8)
+	tab_bar = UI.hbox(2)
 	ts.add_child(tab_bar)
 	content = UI.vbox(12)
 	root.add_child(UI.scroll(content))
@@ -73,12 +68,28 @@ func _tabs() -> Array:
 
 func refresh() -> void:
 	UI.clear(tab_bar)
+	UI.clear(info_bar)
+	for part in ["USER: " + Game.player_name().to_upper(), "LV. %d" % int(Game.s.level), "CP: %s" % _fmt(Game.power_score()), "◈ %s" % _fmt(int(Game.s.coins))]:
+		var il := UI.label(part, 17, Color("ffd36a") if part.begins_with("◈") else Color("cfe7ff"), false)
+		il.size_flags_horizontal = Control.SIZE_SHRINK_END
+		info_bar.add_child(il)
 	for t in _tabs():
-		var col := GOLD if t[0] == tab else BLUE
-		var b := UI.holo_btn(t[1], _set_tab.bind(t[0]), col, 64)
-		b.custom_minimum_size = Vector2(150, 64)
-		b.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
-		b.add_theme_font_size_override("font_size", Settings.font_size(20))
+		var active: bool = t[0] == tab
+		var b := Button.new()
+		b.text = "[ %s ]" % str(t[1]).to_upper()
+		b.custom_minimum_size = Vector2(0, 56)
+		b.add_theme_font_size_override("font_size", Settings.font_size(19))
+		var st_n := StyleBoxFlat.new()
+		st_n.bg_color = Color(1, 0.8, 0.3, 0.08) if active else Color(0, 0, 0, 0)
+		st_n.border_color = GOLD if active else Color(0.4, 0.7, 1.0, 0.25)
+		st_n.border_width_bottom = 3 if active else 1
+		st_n.set_content_margin_all(10)
+		b.add_theme_stylebox_override("normal", st_n)
+		b.add_theme_stylebox_override("hover", st_n)
+		b.add_theme_stylebox_override("pressed", st_n)
+		b.add_theme_color_override("font_color", GOLD if active else Color("bfe3ff"))
+		b.add_theme_color_override("font_hover_color", Color.WHITE)
+		b.pressed.connect(_set_tab.bind(t[0]))
 		tab_bar.add_child(b)
 	UI.clear(content)
 	match tab:
@@ -116,62 +127,141 @@ func _l(t: String, size: int = 22, c: Color = TXT) -> Label:
 	return UI.label(t, size, c)
 
 
+func _fmt(n: int) -> String:
+	var s := str(abs(n))
+	var out := ""
+	while s.length() > 3:
+		out = "," + s.substr(s.length() - 3) + out
+		s = s.substr(0, s.length() - 3)
+	return ("-" if n < 0 else "") + s + out
+
+
+func _stat_row(parent: Control, label_t: String, value: int, max_v: int, col: Color, right: String = "") -> void:
+	var row := UI.hbox(8)
+	parent.add_child(row)
+	var l := _l(label_t, 18, Color("cfe7ff"))
+	l.custom_minimum_size = Vector2(150, 0)
+	l.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	row.add_child(l)
+	var b := UI.bar(value, max(1, max_v), col, 12)
+	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	row.add_child(b)
+	var r := _l(right if right != "" else _fmt(value), 18, TXT)
+	r.custom_minimum_size = Vector2(150, 0)
+	r.size_flags_horizontal = Control.SIZE_SHRINK_END
+	r.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	row.add_child(r)
+
+
 # ---------------------------------------------------------------- status
 func _status() -> void:
 	var v := _panel(BLUE)
+	v.add_child(UI.section("User Status & Attributes"))
 	var top := UI.hbox(14)
 	v.add_child(top)
+	var frame := UI.panel(Color(0.02, 0.05, 0.12, 0.9), 6, Color("6fd6ff"), 2, 6)
+	frame.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	top.add_child(frame)
 	var pv := PortraitView.new()
-	pv.custom_minimum_size = Vector2(180, 220)
-	pv.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	pv.custom_minimum_size = Vector2(230, 320)
 	pv.set_char("peter", "serious")
-	top.add_child(pv)
+	frame.add_child(pv)
 	var info := UI.vbox(4)
 	top.add_child(info)
-	info.add_child(_l("Name: " + Game.player_name(), 24, GOLD))
-	info.add_child(_l("Age: %d" % int(Game.s.player.age)))
-	info.add_child(_l("Level: %d" % int(Game.s.level)))
-	info.add_child(_l("Rank: %s" % Game.rank_name(), 22, PURPLE))
-	info.add_child(_l("Power: %d" % Game.power_score()))
-	info.add_child(_l("Nexa Coins: %d" % int(Game.s.coins), 22, Color("ffd36a")))
+	info.add_child(_l(Game.player_name().to_upper(), 30, Color.WHITE))
 	var t := str(Game.s.titles.get("equipped", ""))
-	if t != "":
-		info.add_child(_l("Title: " + str(Data.titles.get(t, {}).get("name", t)), 20, GOLD))
-	v.add_child(_l("EXP %d / %d" % [int(Game.s.exp), Game.exp_to_next()], 18, DIM))
-	v.add_child(UI.bar(int(Game.s.exp), Game.exp_to_next(), BLUE, 14))
-	v.add_child(_l("HP %d / %d     Energy %d / %d" % [Game.hp(), Game.max_hp(), Game.energy_now(), Game.max_energy()], 18, DIM))
+	info.add_child(_l("TITLE: " + (str(Data.titles.get(t, {}).get("name", t)).to_upper() if t != "" else "—"), 16, GOLD))
+	info.add_child(_l("RANK: %s   •   LV. %d" % [Game.rank_name().to_upper(), int(Game.s.level)], 18, Color("c9a8ff")))
+	info.add_child(UI.spacer(6))
+	info.add_child(_l("COMBAT POWER (CP)", 16, Color("8fd8ff")))
+	var cp := _l(_fmt(Game.power_score()), 44, GOLD)
+	info.add_child(cp)
+	info.add_child(_l("AGE %d   •   ◈ %s" % [int(Game.s.player.age), _fmt(int(Game.s.coins))], 17, DIM))
+	var bars := UI.vbox(6)
+	v.add_child(bars)
+	_stat_row(bars, "HP", Game.hp(), Game.max_hp(), Color("3ddc97"), "%s / %s" % [_fmt(Game.hp()), _fmt(Game.max_hp())])
+	_stat_row(bars, "ENERGY", Game.energy_now(), Game.max_energy(), Color("4fb4ff"), "%s / %s" % [_fmt(Game.energy_now()), _fmt(Game.max_energy())])
+	_stat_row(bars, "EXP", int(Game.s.exp), Game.exp_to_next(), Color("c9a8ff"), "%d%%" % int(100.0 * int(Game.s.exp) / max(1, Game.exp_to_next())))
 
 	var sv := _panel(PURPLE)
 	var sp := int(Game.s.stat_points)
-	sv.add_child(_l("STATS" + ("   (%d points available)" % sp if sp > 0 else ""), 24, PURPLE))
+	sv.add_child(UI.section("Attributes" + ("   (+%d points)" % sp if sp > 0 else "")))
+	var radar := Control.new()
+	radar.custom_minimum_size = Vector2(0, 300)
+	var vals: Array = []
+	var top_v := 10
 	for st in Game.STATS:
-		var row := UI.hbox(8)
+		top_v = max(top_v, Game.get_stat(st))
+	for st in Game.STATS:
+		vals.append(float(Game.get_stat(st)) / float(top_v))
+	var _draw_radar := func():
+		var c := radar.size * 0.5
+		var R: float = min(radar.size.x, radar.size.y) * 0.4
+		var n := Game.STATS.size()
+		for ring in [0.25, 0.5, 0.75, 1.0]:
+			var pts := PackedVector2Array()
+			for i in n + 1:
+				var a := -PI / 2 + TAU * i / n
+				pts.append(c + Vector2(cos(a), sin(a)) * R * ring)
+			radar.draw_polyline(pts, Color(0.4, 0.75, 1.0, 0.35), 1.5)
+		var poly := PackedVector2Array()
+		for i in n:
+			var a2 := -PI / 2 + TAU * i / n
+			radar.draw_line(c, c + Vector2(cos(a2), sin(a2)) * R, Color(0.4, 0.75, 1.0, 0.25), 1)
+			poly.append(c + Vector2(cos(a2), sin(a2)) * R * max(0.05, float(vals[i])))
+			var lp := c + Vector2(cos(a2), sin(a2)) * (R + 26) - Vector2(30, 10)
+			radar.draw_string(radar.get_theme_default_font(), lp, str(Game.STAT_NAMES[Game.STATS[i]]).substr(0, 3).to_upper(), HORIZONTAL_ALIGNMENT_CENTER, 60, 16, Color("cfe7ff"))
+		radar.draw_colored_polygon(poly, Color(0.35, 0.75, 1.0, 0.3))
+		var closed := poly.duplicate()
+		closed.append(poly[0])
+		radar.draw_polyline(closed, Color("6fd6ff"), 2.5)
+	radar.draw.connect(_draw_radar)
+	sv.add_child(radar)
+	for st in Game.STATS:
 		var base := Game.base_stat(st)
 		var total := Game.get_stat(st)
 		var bonus := total - base
-		row.add_child(_l(Game.STAT_NAMES[st], 22))
-		var val := _l("%d%s" % [total, ("  (+%d)" % bonus) if bonus > 0 else ""], 22, GOLD if bonus > 0 else TXT)
+		var row := UI.hbox(8)
+		sv.add_child(row)
+		var nl := _l(str(Game.STAT_NAMES[st]).to_upper(), 18, Color("cfe7ff"))
+		nl.custom_minimum_size = Vector2(180, 0)
+		nl.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+		row.add_child(nl)
+		var b := UI.bar(total, top_v, Color("6fd6ff"), 10)
+		b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		row.add_child(b)
+		var val := _l("%d%s" % [total, ("  [+%d]" % bonus) if bonus > 0 else ""], 18, GOLD if bonus > 0 else TXT)
+		val.custom_minimum_size = Vector2(120, 0)
+		val.size_flags_horizontal = Control.SIZE_SHRINK_END
 		val.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 		row.add_child(val)
 		if sp > 0:
 			var _cb2 := func():
 				Game.spend_stat_point(st)
 				refresh()
-			var b := UI.holo_btn("+", _cb2, GOLD, 56)
-			b.custom_minimum_size = Vector2(70, 56)
-			b.size_flags_horizontal = Control.SIZE_SHRINK_END
-			row.add_child(b)
-		sv.add_child(row)
-	sv.add_child(_l("Skill points: %d   (spend in Cards → Upgrade)" % int(Game.s.skill_points), 18, DIM))
+			var pb := UI.holo_btn("+", _cb2, GOLD, 50)
+			pb.custom_minimum_size = Vector2(60, 50)
+			pb.size_flags_horizontal = Control.SIZE_SHRINK_END
+			row.add_child(pb)
+	sv.add_child(_l("Skill points: %d   (spend in Cards → Upgrade)" % int(Game.s.skill_points), 17, DIM))
+
+	var gv := _panel(GOLD)
+	gv.add_child(UI.section("Equipped Gear Summary"))
+	var gg := UI.grid(3)
+	gv.add_child(gg)
+	for slot in Game.s.equipment.keys():
+		var iid := str(Game.s.equipment[slot])
+		var cell := UI.panel(Color(0.02, 0.05, 0.12, 0.9), 6, Color(0.43, 0.84, 1.0, 0.6), 1, 8)
+		gg.add_child(cell)
+		var cv := UI.vbox(2)
+		cell.add_child(cv)
+		cv.add_child(_l(str(slot).to_upper(), 14, Color("8fd8ff")))
+		cv.add_child(_l(str(Data.items.get(iid, {}).get("name", "—")) if iid != "" else "—", 17, TXT))
 
 	var rv := _panel(BLUE)
-	rv.add_child(_l("REPUTATION", 22, BLUE))
+	rv.add_child(UI.section("Reputation"))
 	for k in Game.REP_KEYS:
-		var row := UI.hbox(8)
-		row.add_child(_l(k.capitalize(), 20))
-		row.add_child(UI.bar(clampi(int(Game.s.reputation.get(k, 0)) + 100, 0, 1100), 1100, PURPLE, 12))
-		row.add_child(_l(str(int(Game.s.reputation.get(k, 0))), 20, DIM))
-		rv.add_child(row)
+		_stat_row(rv, str(k).to_upper(), clampi(int(Game.s.reputation.get(k, 0)) + 100, 0, 1100), 1100, PURPLE, str(int(Game.s.reputation.get(k, 0))))
 	if Cards.owns("stat_inspection"):
 		content.add_child(UI.holo_btn("Inspect another person (Stat Inspection)", _inspect_menu, GOLD))
 	else:
@@ -456,34 +546,98 @@ func _inventory() -> void:
 		if Game.s.vehicles.is_empty():
 			content.add_child(_l("No vehicles yet. Visit the showroom.", 20, DIM))
 		return
-	var shown := 0
+	var ids: Array = []
 	for id in Game.s.inventory.keys():
-		var it: Dictionary = Data.items.get(id, {})
-		var cat := str(it.get("cat", "material"))
-		if inv_filter != "all" and cat != inv_filter:
-			continue
-		shown += 1
-		var v := _panel(BLUE)
-		var row := UI.hbox()
-		v.add_child(row)
-		row.add_child(_l("%s  ×%d" % [it.get("name", id), int(Game.s.inventory[id])], 21))
-		if cat == "consumable":
-			var b := UI.holo_btn("Use", _use_item.bind(id), GOLD, 54)
-			b.custom_minimum_size = Vector2(120, 54)
-			b.size_flags_horizontal = Control.SIZE_SHRINK_END
-			row.add_child(b)
-		elif it.has("slot"):
-			var on: bool = str(Game.s.equipment.get(str(it.slot), "")) == id
-			var _cb14 := func():
-				Game.equip(id)
-				refresh()
-			var b2 := UI.holo_btn("Equipped" if on else "Equip", _cb14, GOLD if on else BLUE, 54)
-			b2.custom_minimum_size = Vector2(150, 54)
-			b2.size_flags_horizontal = Control.SIZE_SHRINK_END
-			row.add_child(b2)
-		v.add_child(_l(str(it.get("desc", "")) + _stat_text(it.get("stats", {})), 18, DIM))
-	if shown == 0:
+		var cat0 := str(Data.items.get(id, {}).get("cat", "material"))
+		if inv_filter == "all" or cat0 == inv_filter:
+			ids.append(id)
+	content.add_child(_l("CAPACITY: %d ITEMS" % ids.size(), 16, Color("8fd8ff")))
+	if ids.is_empty():
 		content.add_child(_l("Nothing here yet.", 20, DIM))
+		return
+	if inv_sel == "" or not (inv_sel in ids):
+		inv_sel = str(ids[0])
+	# detail panel for the selected item (PDF: right-hand inspector)
+	var it: Dictionary = Data.items.get(inv_sel, {})
+	var cat := str(it.get("cat", "material"))
+	var rc: Color = Data.RARITY_COLORS.get(str(it.get("rarity", "common")), BLUE)
+	var dv := _panel(rc)
+	var drow := UI.hbox(12)
+	dv.add_child(drow)
+	drow.add_child(_item_icon(inv_sel, 130))
+	var dinfo := UI.vbox(4)
+	drow.add_child(dinfo)
+	dinfo.add_child(_l(str(it.get("name", inv_sel)).to_upper(), 24, Color.WHITE))
+	dinfo.add_child(_l("[ %s • %s ]  ×%d" % [cat.to_upper(), str(it.get("rarity", "common")).to_upper(), int(Game.s.inventory.get(inv_sel, 0))], 15, rc))
+	dinfo.add_child(_l(str(it.get("desc", "")) + _stat_text(it.get("stats", {})), 17, DIM))
+	if cat == "consumable":
+		dv.add_child(UI.holo_btn("Use", _use_item.bind(inv_sel), GOLD, 58))
+	elif it.has("slot"):
+		var on: bool = str(Game.s.equipment.get(str(it.slot), "")) == inv_sel
+		var sel := inv_sel
+		var _cb14 := func():
+			if on:
+				Game.unequip(str(it.slot))
+			else:
+				Game.equip(sel)
+			refresh()
+		dv.add_child(UI.holo_btn("Unequip" if on else "Equip", _cb14, GOLD if on else BLUE, 58))
+	var g2 := UI.grid(4)
+	content.add_child(g2)
+	for id in ids:
+		var cell := Button.new()
+		cell.custom_minimum_size = Vector2(150, 160)
+		cell.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var rcol: Color = Data.RARITY_COLORS.get(str(Data.items.get(id, {}).get("rarity", "common")), Color("6fd6ff"))
+		var sb := UI.holo_box(GOLD if str(id) == inv_sel else rcol.darkened(0.2), Color(0.03, 0.06, 0.15, 0.92), 2 if str(id) == inv_sel else 1, 4, 0.3 if str(id) == inv_sel else 0.1)
+		cell.add_theme_stylebox_override("normal", sb)
+		cell.add_theme_stylebox_override("hover", sb)
+		cell.add_theme_stylebox_override("pressed", sb)
+		var cv := UI.vbox(2)
+		cv.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		UI.full(cv)
+		cell.add_child(cv)
+		var ic := _item_icon(str(id), 96)
+		ic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		ic.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+		cv.add_child(ic)
+		var nl := _l("%s ×%d" % [str(Data.items.get(id, {}).get("name", id)), int(Game.s.inventory[id])], 13, TXT)
+		nl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		nl.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		cv.add_child(nl)
+		var sid := str(id)
+		var _pick := func():
+			inv_sel = sid
+			Audio.ui("click")
+			refresh()
+		cell.pressed.connect(_pick)
+		g2.add_child(cell)
+
+
+func _item_icon(id: String, sz: int) -> Control:
+	var it: Dictionary = Data.items.get(id, {})
+	var cat := str(it.get("cat", ""))
+	var folder: String = {"vehicles": "vehicles", "costume": "costumes", "furniture": "houses"}.get(cat, "shops")
+	var tex := Assets.image(folder, id)
+	if tex:
+		var tr := TextureRect.new()
+		tr.texture = tex
+		tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		tr.custom_minimum_size = Vector2(sz, sz)
+		tr.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+		return tr
+	var c := Control.new()
+	c.custom_minimum_size = Vector2(sz, sz)
+	c.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+	var glyph: String = {"weapon": "⚔", "consumable": "✚", "material": "◆", "collectible": "★", "costume": "◈", "clothes": "◈", "accessory": "◎"}.get(cat, "◆")
+	var rcol: Color = Data.RARITY_COLORS.get(str(it.get("rarity", "common")), Color("6fd6ff"))
+	var _dr := func():
+		c.draw_rect(Rect2(Vector2(6, 6), c.size - Vector2(12, 12)), Color(rcol.r, rcol.g, rcol.b, 0.15))
+		c.draw_rect(Rect2(Vector2(6, 6), c.size - Vector2(12, 12)), Color(rcol.r, rcol.g, rcol.b, 0.7), false, 2)
+		c.draw_string(c.get_theme_default_font(), Vector2(0, c.size.y * 0.66), glyph, HORIZONTAL_ALIGNMENT_CENTER, c.size.x, int(c.size.y * 0.45), rcol)
+	c.draw.connect(_dr)
+	return c
 
 
 func _stat_text(st: Dictionary) -> String:

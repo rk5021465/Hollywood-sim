@@ -111,6 +111,8 @@ func player_name() -> String:
 # ---------------------------------------------------------------- flags & conditions
 func set_flag(f: String, v: bool = true) -> void:
 	if v:
+		if f == "system_active" and not has_flag(f):
+			Events.system_banner.emit("awaken", {})
 		s.flags[f] = true
 	else:
 		s.flags.erase(f)
@@ -225,7 +227,7 @@ func add_exp(amount: int, reason: String) -> void:
 		log_history("LEVEL UP -> Lv.%d (+3 stat points, +1 skill point)" % int(s.level))
 		Audio.play_sfx("levelup")
 		Events.level_up.emit(int(s.level))
-		notify("LEVEL UP! You reached Lv.%d" % int(s.level), "system")
+		Events.system_banner.emit("level_up", {"level": int(s.level)})
 	Events.stats_changed.emit()
 	check_achievements()
 

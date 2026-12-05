@@ -79,9 +79,12 @@ func offer(tpl_id: String, auto_accept: bool = false) -> String:
 	q().list[inst_id] = inst
 	Audio.play_sfx("system")
 	var label: String = {"main": "MAIN QUEST", "special": "SPECIAL QUEST", "emergency": "EMERGENCY QUEST", "daily": "DAILY QUEST", "side": "QUEST"}.get(inst.type, "QUEST")
+	if inst.type in ["main", "special", "emergency"]:
+		Events.system_banner.emit("quest", {"label": label, "name": inst.name, "difficulty": inst.difficulty, "objectives": objs, "rewards": inst.rewards})
 	if auto_accept or daily or bool(t.get("auto_accept", false)):
 		accept(inst_id, true)
-		Game.notify("[%s] %s" % [label, inst.name], "quest")
+		if not (inst.type in ["main", "special", "emergency"]):
+			Game.notify("[%s] %s" % [label, inst.name], "quest")
 	else:
 		Game.notify("[%s offered] %s — open the System to accept." % [label, inst.name], "quest")
 	Events.quest_updated.emit()
@@ -148,7 +151,10 @@ func complete(inst_id: String) -> void:
 	q().done[str(inst.tpl)] = int(Game.s.date.day_index)
 	Game.s.stats_counters.quests_done = int(Game.s.stats_counters.quests_done) + 1
 	Audio.play_sfx("quest")
-	Game.notify("QUEST COMPLETE: %s" % inst.name, "quest_done")
+	if str(inst.type) in ["main", "special", "emergency"]:
+		Events.system_banner.emit("mission", {"name": inst.name, "rewards": inst.rewards})
+	else:
+		Game.notify("QUEST COMPLETE: %s" % inst.name, "quest_done")
 	Game.log_history("Quest completed: " + str(inst.name))
 	Game.grant_rewards(inst.rewards, "quest: " + str(inst.name))
 	if q().tracked == inst_id:

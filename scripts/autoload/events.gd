@@ -15,6 +15,7 @@ signal message_received(npc_id: String)
 signal game_event(event_name: String, data: Dictionary)
 signal settings_changed
 signal achievement_unlocked(ach_id: String)
+signal system_banner(kind: String, data: Dictionary)
 
 
 ## Fire a gameplay event (e.g. "attend_class", "visit:library").

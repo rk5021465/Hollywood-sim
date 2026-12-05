@@ -110,8 +110,19 @@ func font_size(base: int) -> int:
 	return int(round(base * float(values.text_size)))
 
 
+var _nexa_font: Font = null
+
+
 func custom_font() -> Font:
 	var key := str(values.font)
+	if key == "default":
+		if _nexa_font == null and ResourceLoader.exists("res://assets/fonts/nexa_ui.ttf"):
+			var fv := FontVariation.new()
+			fv.base_font = load("res://assets/fonts/nexa_ui.ttf")
+			var ts := TextServerManager.get_primary_interface()
+			fv.variation_opentype = {ts.name_to_tag("wdth"): 82.0, ts.name_to_tag("wght"): 560.0}
+			_nexa_font = fv
+		return _nexa_font
 	if FONT_PATHS.has(key) and ResourceLoader.exists(FONT_PATHS[key]):
 		return load(FONT_PATHS[key])
 	return null
