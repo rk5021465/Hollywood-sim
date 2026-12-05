@@ -224,7 +224,7 @@ func _home() -> void:
 		w.add_child(wv)
 		wv.add_child(UI.label(UI.SYS_NAME, 20, Color("6fd6ff")))
 		wv.add_child(UI.label("USER: %s • LV. %d • CP: %d" % [Game.player_name().to_upper(), int(Game.s.level), Game.power_score()], 18, Color.WHITE))
-		var alerts := Game.s.notifications.size()
+		var alerts: int = Game.s.notifications.size()
 		wv.add_child(UI.label("Status: System Connected • %d Pending Alerts" % min(alerts, 99), 17, Color("dfe9ff")))
 		var dq := _daily_progress()
 		wv.add_child(UI.bar(dq.x, max(1, dq.y), Color("6fd6ff"), 6))
